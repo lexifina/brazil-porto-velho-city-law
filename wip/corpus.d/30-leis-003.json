@@ -1,0 +1,2035 @@
+{
+ "country": {
+  "code": "BR-RO-PORTO-VELHO",
+  "name": "Porto Velho",
+  "slug": "brazil-porto-velho-city",
+  "lang": "pt",
+  "tz": "America/Porto_Velho",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Porto Velho (SAPL)",
+   "email": "sapl@portovelho.ro.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Porto Velho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.portovelho.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Porto Velho, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Porto Velho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.portovelho.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "26 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-03429": {
+   "label": "Lei nº 3.429, de 4 de maio de 2026",
+   "title": "Institui o \"Dia do Produtor de Conteúdos Digitais\", a ser celebrado em 30 de novembro, no âmbito do Município de Porto Velho.",
+   "kind": "law",
+   "enacted": "2026-05-04",
+   "published": "2026-05-05",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29162",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03428": {
+   "label": "Lei nº 3.428, de 4 de maio de 2026",
+   "title": "Altera o art. 2º-A, §16º, e art. 2ºC, III, §2, V, ambos da Lei nº 1.858, de 22 de dezembro de 2009.",
+   "kind": "law",
+   "enacted": "2026-05-04",
+   "published": "2026-05-05",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29161",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03427": {
+   "label": "Lei nº 3.427, de 4 de maio de 2026",
+   "title": "Institui o mês de conscientização e enfrentamento da ciberpedofilia, a ser realizado em novembro, no município de Porto Velho.",
+   "kind": "law",
+   "enacted": "2026-05-04",
+   "published": "2026-05-05",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29160",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03426": {
+   "label": "Lei nº 3.426, de 4 de maio de 2026",
+   "title": "Estabelece diretrizes gerais de cooperação e incentivo à identificação biométrica de recém-nascidos nas maternidades públicas e conveniadas ao Sistema Único de Saúde (SUS) no Município de Porto Velho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-04",
+   "published": "2026-05-05",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29159",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03425": {
+   "label": "Lei nº 3.425, de 4 de maio de 2026",
+   "title": "\"Institui a Política Municipal de Conscientização e Atenção Integral à Saúde das Mulheres no Climatério e na Menopausa e dá outras providências, no município de Porto Velho/RO.\"",
+   "kind": "law",
+   "enacted": "2026-05-04",
+   "published": "2026-05-05",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29158",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03424": {
+   "label": "Lei nº 3.424, de 4 de maio de 2026",
+   "title": "Estabelece diretrizes de prevenção e proteção aos profissionais da educação em situações de violência no âmbito das instituições de ensino do Município de Porto Velho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-04",
+   "published": "2026-05-05",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29157",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03419": {
+   "label": "Lei nº 3.419, de 17 de abril de 2026",
+   "title": "Institui o programa \"Adote uma Praça\" no Município de Porto Velho e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-17",
+   "published": "2026-04-20",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29133",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03418": {
+   "label": "Lei nº 3.418, de 17 de abril de 2026",
+   "title": "Institui o Programa \"Amigo da Praça\" no Município de Porto Velho e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-17",
+   "published": "2026-04-20",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29129",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03417": {
+   "label": "Lei nº 3.417, de 17 de abril de 2026",
+   "title": "Institui, no âmbito do Município de Porto Velho, o Programa \"Praças Limpas\", autoriza parcerias com empresas do setor de bebidas para a instalação de lixeiras temáticas em espaços públicos, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-17",
+   "published": "2026-04-20",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29128",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03416": {
+   "label": "Lei nº 3.416, de 17 de abril de 2026",
+   "title": "Autoriza o município de Porto Velho a celebrar convênio com o Estado de Rondônia, por intermédio da Secretaria de Estado de Justiça SEJUS, para o aproveitamento de mão de obra de apenados e reeducandos egressos do sistema penitenciário estadual, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-17",
+   "published": "2026-04-20",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29127",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03415": {
+   "label": "Lei nº 3.415, de 17 de abril de 2026",
+   "title": "Dispõe sobre a distribuição, pela Secretaria Municipal de Turismo, Esporte e Lazer SEMTEL, de materiais e equipamentos esportivos e de lazer à pessoa física ou jurídica, de direito público ou privado, proponentes de projetos ou eventos que beneficiem diretamente a população do Município de Porto Velho, por meio do Projeto Esporte e Lazer Equipado, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-17",
+   "published": "2026-04-20",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29122",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03414": {
+   "label": "Lei nº 3.414, de 17 de abril de 2026",
+   "title": "Dispõe sobre a criação do Projeto de Incentivo ao Esporte e Lazer no Município de Porto Velho, denominado Bandeirantes do Esporte, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-17",
+   "published": "2026-04-20",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29120",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03412": {
+   "label": "Lei nº 3.412, de 17 de abril de 2026",
+   "title": "Institui os Jogos Escolares do Município de Porto Velho e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-17",
+   "published": "2026-04-20",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29115",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03411": {
+   "label": "Lei nº 3.411, de 17 de abril de 2026",
+   "title": "Dispõe sobre a autorização para a doação de imóvel do Município ao Estado de Rondônia, sob a gestão do Tribunal de Justiça do Estado de Rondônia, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-17",
+   "published": "2026-04-20",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29114",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03409": {
+   "label": "Lei nº 3.409, de 17 de abril de 2026",
+   "title": "\"Denomina Rua Desembargador Darci Ferreira a atual Rua Tabajara, no trecho compreendido entre a Avenida Lauro Sodré e a Rua Major Amarante, no Município de Porto Velho, e dá outras providências\".",
+   "kind": "law",
+   "enacted": "2026-04-17",
+   "published": "2026-04-20",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29112",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03408": {
+   "label": "Lei nº 3.408, de 17 de abril de 2026",
+   "title": "\"Denomina Rua Desembargador Francisco César Soares Montenegro a atual Rua José Camacho, no trecho compreendido entre a Avenida Lauro Sodré e a Rua Major Amarante, no Município de Porto Velho, e dá outras providências\".",
+   "kind": "law",
+   "enacted": "2026-04-17",
+   "published": "2026-04-20",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29105",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-01056": {
+   "label": "Lei Complementar nº 1.056, de 17 de abril de 2026",
+   "title": "Acrescenta o Capítulo VI-A, com os arts. 124-A e 124-B, à Lei Complementar nº 385, de 1º de julho de 2010, para dispor sobre a atuação do servidor público municipal em ações de capacitação institucional.",
+   "kind": "law",
+   "enacted": "2026-04-17",
+   "published": "2026-04-20",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29110",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03401": {
+   "label": "Lei nº 3.401, de 6 de abril de 2026",
+   "title": "\"Dispõe sobre a obrigatoriedade da fixação de móveis em ambientes frequentados por crianças em estabelecimentos de ensino e espaços de uso infantil no Município de Porto Velho\"",
+   "kind": "law",
+   "enacted": "2026-04-06",
+   "published": "2026-04-16",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29097",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03399": {
+   "label": "Lei nº 3.399, de 19 de março de 2026",
+   "title": "Dispõe sobre a desafetação de imóvel público municipal destinado a equipamento comunitário, convertendo-o em bem dominical para fins de implantação de empreendimento habitacional de interesse social no âmbito do Programa Minha Casa, MinhaVida Modalidade FAR, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-03-19",
+   "published": "2026-03-20",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28982",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03398": {
+   "label": "Lei nº 3.398, de 19 de março de 2026",
+   "title": "Dispõe sobre a desafetação de imóvel público municipal destinado a equipamento comunitário, convertendo-o em bem dominical para fins de implantação de empreendimento habitacional de interesse social no âmbito do Programa Minha Casa, Minha Vida Modalidade FAR, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-03-19",
+   "published": "2026-03-20",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28981",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-01050": {
+   "label": "Lei Complementar nº 1.050, de 5 de março de 2026",
+   "title": "Cria e regulamenta o funcionamento do conselho municipal de segurança alimentar e nutricional de Porto Velho-COMSEAN-PVH, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-03-05",
+   "published": "2026-03-06",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28930",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03371": {
+   "label": "Lei nº 3.371, de 5 de janeiro de 2026",
+   "title": "Dispõe sobre a vedação ao acorrentamento e ao confinamento inadequado de cães e gatos no Município de Porto Velho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-01-05",
+   "published": "2026-01-06",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28758",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03370": {
+   "label": "Lei nº 3.370, de 5 de janeiro de 2026",
+   "title": "Altera a Lei Municipal nº 2.505, de 04 de abril de 2018, que estabelece normas para o serviço de transporte individual de passageiros em táxi no Município de Porto Velho, a fim de modernizar o sistema de autorizações, reduzir burocracias e atualizar regras operacionais.",
+   "kind": "law",
+   "enacted": "2026-01-05",
+   "published": "2026-01-06",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28757",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03369": {
+   "label": "Lei nº 3.369, de 5 de janeiro de 2026",
+   "title": "Institui a semana municipal de prevenção às doenças sexualmente transmissíveis (DST´s), no município de porto velho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-01-05",
+   "published": "2026-01-06",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28756",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03367": {
+   "label": "Lei nº 3.367, de 26 de dezembro de 2025",
+   "title": "Intitui o Processo de Seleção por Competência para atuação no Cargo em Comissão de Diretor e Vice-Diretor das Unidades Escolares da Educação Básica da Rede municipal de Educação de Porto Velho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-12-26",
+   "published": "2025-12-29",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28731",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-01048": {
+   "label": "Lei Complementar nº 1.048, de 26 de dezembro de 2025",
+   "title": "Dispõe sobre o Programa de Estímulo à Regularização Fiscal de Contribuintes do Município de Porto Velho - REFIS MUNICIPAL 2026, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-12-26",
+   "published": "2025-12-29",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28750",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-03429",
+   "short": "Lei 3429/2026",
+   "title": "Lei nº 3.429, de 4 de maio de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29162",
+   "first_law": "lei-2026-03429",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-05",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/29162/lei_no_3.429_de_04.05.2026.sanc.pdf",
+     "sha256": "41bedcf30c22a1949959b1b19955137d0f982f57081997845a4af1fd0fd877d8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.429, DE 4 DE MAIO DE 2026.\nInstitui o \"Dia do Produtor de Conteúdos Digitais\", a ser celebrado em 30 de novembro, no âmbito do Município de Porto Velho.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Porto Velho, o Dia do Produtor de Conteúdos Digitais, a ser celebrado anualmente no dia 30 de novembro.\nParágrafo único. A data mencionada passará a constar no Calendário Oficial de eventos do Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A data tem por objetivo reconhecer, valorizar e incentivar o trabalho dos profissionais que atuam na produção de conteúdo, divulgação, marketing digital, gestão de redes sociais, entretenimento e demais formas de comunicação por meios digitais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo, se assim entender oportuno e conveniente, poderá apoiar ou promover, nesta data, ações educativas, culturais e de valorização desses profissionais, em parceria com instituições de ensino, entidades representativas, empresas e organizações da sociedade civil.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4913/2025.\nAutoria: Dr. Breno Mendes.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 06/05/2026, às 11:54, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.429, de 4 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03428",
+   "short": "Lei 3428/2026",
+   "title": "Lei nº 3.428, de 4 de maio de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29161",
+   "first_law": "lei-2026-03428",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-05",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/29161/lei_no_3.428_de_04.05.2026.sanc.pdf",
+     "sha256": "9fa57767c06efe13e52b68a9d6f8dfeaa88cfa17783a09d4cad96e19097b0249",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.428, DE 4 DE MAIO DE 2026.\nAltera o art. 2º-A, §16º, e art. 2ºC, III, §2, V, ambos da Lei nº 1.858, de 22 de dezembro de 2009.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Alterar o art. 2º-A, §16º, e art. 2º-C, §1º, III, §2º, V, ambos da Lei nº 1.858, de 22 de dezembro de 2009, passa a vigorar com a seguinte redação:\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º-A (...)\n§ 16º Circuito Cultural Zona Norte/Centro, Bloco Leva Eu, compreende inicialmente a concentração na Rua Pinheiro Machado, entre as Ruas Presidente Dutra e Jose de Alencar, seguindo pelas Ruas Pinheiro Machado, Joaquim Nabuco, Carlos Gomes e Rogério Weber.\n(...)\n"
+      },
+      "art-0002-c": {
+       "label": "Art. 2º-C",
+       "kind": "article",
+       "text": "Art. 2º-C\n§ 1º (...)\nIII - Domingo: Bloco Furacão da Zona Sul.\n§ 2º (...)\nV - Segunda-feira: Bloco JatuaranaSul, Bloco Arco-Íris e Bloco Leva Eu.\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4931/2025.\nAutoria: Vereadora Ellis Regina.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 06/05/2026, às 11:54, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.428, de 4 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03427",
+   "short": "Lei 3427/2026",
+   "title": "Lei nº 3.427, de 4 de maio de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29160",
+   "first_law": "lei-2026-03427",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-05",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/29160/lei_no_3.427_de_04.05.2026.sanc..pdf",
+     "sha256": "5df4f07b8d4a05f5fcb27fec14a32c5aebfcfda8fd9dd8fff9ab8fb1fe005b04",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.427, DE 4 DE MAIO DE 2026.\nInstitui o mês de conscientização e enfrentamento da ciberpedofilia, a ser realizado em novembro, no município de Porto Velho.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o mês de conscientização e enfrentamento da ciberpedofilia no município de Porto Velho.\nParágrafo único. As ações relativas ao mês de conscientização e enfrentamento da ciberpedofilia serão realizadas anualmente no mês de novembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O mês de conscientização e enfretamento da ciberpedofilia tem como objetivo conscientizar a população, por meio de informativos, debates, palestras, audiências públicas e campanhas publicitárias, sobre o tema e as formas de prevenção, denúncia e combate deste crime.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O mês de conscientização e enfrentamento da ciberpedofilia passará a integrar o calendário oficial da Cidade de Porto Velho.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A programação do mês de conscientização e enfrentamento da ciberpedofilia poderá ser organizada por instituições de ensino, entidades representativas de classes e pelas organizações da sociedade civil, isoladamente ou em parcerias, por meio da realização de atividades para conscientização sobre o combate ao abuso e à exploração sexual de crianças e adolescentes, podendo ocorrer em parceria com os órgãos públicos competentes.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4912/2025.\nAutoria: Dr. Breno Mendes.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 06/05/2026, às 11:54, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.427, de 4 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03426",
+   "short": "Lei 3426/2026",
+   "title": "Lei nº 3.426, de 4 de maio de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29159",
+   "first_law": "lei-2026-03426",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-05",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/29159/lei_no_3.426_de_04.05.2026.sanc.pdf",
+     "sha256": "50f8ea235c03ab1152985d23ab8c788974c4c40f3ede13ed0c471c220b86baa1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.426, DE 4 DE MAIO DE 2026.\nEstabelece diretrizes gerais de cooperação e incentivo à identificação biométrica de recém nascidos nas maternidades públicas e conveniadas ao Sistema Único de Saúde (SUS) no Município de Porto Velho, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecido, no âmbito do Município de Porto Velho, o interesse público na implantação de ações e programas de incentivo à identificação biométrica de recém-nascidos, nas maternidades públicas municipais e nas unidades conveniadas ao Sistema Único de Saúde (SUS).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As ações referidas nesta Lei terão por finalidade:\nI - garantir o direito à identidade civil desde o nascimento;\nII - prevenir o sub-registro de nascimento e facilitar a emissão da certidão de nascimento;\nIII - reforçar os mecanismos de segurança da primeira infância; e\nIV - colaborar com políticas públicas de proteção integral à criança.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A implementação e a adesão a programas ou projetos de identificação biométrica dependerão de ato regulamentar do Poder Executivo, que avaliará a viabilidade técnica, operacional e orçamentária, podendo estabelecer cooperação com órgãos públicos federais, estaduais e entidades da sociedade civil.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei possui caráter de diretriz orientadora de política pública, não criando, por si só, obrigações administrativas nem despesas diretas ao erário municipal, observada a legislação orçamentária e financeira vigente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo poderá, por meio de decreto regulamentar, estabelecer as condições, procedimentos e critérios para a execução das diretrizes fixadas nesta Lei, em conformidade com a legislação federal e estadual sobre o tema.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4936/2025.\nAutoria: Vereador Dr. Breno Mendes.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 06/05/2026, às 11:54, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.426, de 4 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03425",
+   "short": "Lei 3425/2026",
+   "title": "Lei nº 3.425, de 4 de maio de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29158",
+   "first_law": "lei-2026-03425",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-05",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/29158/lei_no_3.425_de_04.05.2026.sanc.pdf",
+     "sha256": "c2c75171878c89950009a36b81da3222d0fbe2765176f0112eb5fa405f00674f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.425, DE 4 DE MAIO DE 2026.\nInstitui a Política Municipal de Conscientização e Atenção Integral à Saúde das Mulheres no Climatério e na Menopausa e dá outras providências, no município de Porto Velho/RO.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no âmbito do Município de Porto Velho, a Política Pública Municipal de Conscientização e Atenção Integral à Saúde das Mulheres no Climatério e na Menopausa, com o objetivo de propor diretrizes para a humanização e a qualidade do atendimento, garantindo assistência e amparo à saúde física e mental das mulheres neste período.\nParágrafo único. Para os efeitos desta Lei, consideram-se:\nI - climatério: fase de evolução biológica da mulher, em que ocorre o processo de transição entre o período reprodutivo e o não reprodutivo;\nII - menopausa: último ciclo menstrual, reconhecido após 12 (doze) meses de sua ocorrência.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Política Municipal ora instituída atenderá especialmente às seguintes diretrizes:\nI - estimular a realização de campanhas, palestras e atividades educativas sobre o climatério e a menopausa, com foco na conscientização sobre sintomas, diagnósticos e orientações;\nII - promover a participação da comunidade na formulação de políticas públicas voltadas às mulheres, compreendendo as principais alterações esperadas nesse período;\nIII - incentivar o atendimento multiprofissional para identificação precoce e tratamento de doenças comuns no climatério, prevenindo agravos e manejando sintomas;\nIV - capacitar e sensibilizar profissionais de saúde para o atendimento especializado à mulher nessa fase;\nV - adotar estratégias de acolhimento, escuta qualificada e acompanhamento contínuo, garantindo promoção de saúde integral;\nVI - incentivar pesquisas e estudos regionais sobre os impactos da menopausa e os benefícios de diferentes formas de tratamento;\nVII - disseminar informações sobre o climatério e a menopausa junto à sociedade civil e, especialmente, no âmbito das servidoras públicas municipais, de modo a assegurar conhecimento, prevenção e acompanhamento adequados.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São objetivos da Política Municipal de Conscientização e Atenção Integral à Saúde das Mulheres no Climatério e na Menopausa:\nI - ampliar o acesso gratuito a medicamentos hormonais e não hormonais, por meio da rede municipal de saúde;\nII - assegurar a realização de exames diagnósticos necessários;\nIII - garantir acompanhamento psicológico e multiprofissional às mulheres;\nIV - disponibilizar tratamento contínuo e individualizado conforme cada caso.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para a execução dos objetivos previstos nesta Lei, o Poder Público Municipal poderá celebrar convênios ou termos de cooperação com órgãos estaduais, federais, universidades e entidades privadas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica instituída a Semana Municipal de Conscientização para Mulheres no Climatério e na Menopausa, a ser realizada anualmente, no mês de outubro, em conjunto com as atividades do Outubro Rosa, integrando o Calendário Oficial do Município.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º VETADO.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4881/2025.\nAutoria: Vereadora Ellis Regina.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 06/05/2026, às 11:54, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.425, de 4 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03424",
+   "short": "Lei 3424/2026",
+   "title": "Lei nº 3.424, de 4 de maio de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29157",
+   "first_law": "lei-2026-03424",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-05",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/29157/lei_no_3.424_de_04.05.2026.sanc.pdf",
+     "sha256": "bdf7d9b477b386301921be388c758361bf8a8bde1c62add4477f95a86b8d55de",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.424, DE 4 DE MAIO DE 2026.\nEstabelece diretrizes de prevenção e proteção aos profissionais da educação em situações de violência no âmbito das instituições de ensino do Município de Porto Velho, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecido, no âmbito do Município de Porto Velho, o interesse público na adoção de medidas de prevenção e proteção aos profissionais da educação que sejam vítimas de violência no exercício de suas funções, ocorrida em unidades de ensino públicas ou privadas situadas no território municipal.\nParágrafo único. Para os fins desta Lei, consideram-se profissionais da educação todos os trabalhadores que exerçam atividades docentes, de apoio pedagógico, técnico, administrativo ou operacional nas instituições de ensino, mantidas pelo poder público ou pela iniciativa privada.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São objetivos desta Lei:\nI - promover um ambiente escolar seguro, respeitoso e colaborativo;\nII - valorizar e proteger os profissionais da educação, garantindo condições adequadas para o desempenho de suas funções;\nIII - estimular ações preventivas e educativas que visem reduzir os casos de violência escolar;\nIV - assegurar acompanhamento psicossocial e jurídico aos profissionais vítimas de violência, observada a regulamentação específica; e\nV - fomentar a cooperação entre órgãos municipais, estaduais e federais nas ações de prevenção, acolhimento e orientação dos envolvidos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo poderá, a critério próprio, regulamentar e instituir protocolos de atendimento, acolhimento e encaminhamento aos profissionais da educação vítimas de violência, abrangendo:\nI - atendimento psicológico e social, por meio de programas de apoio e acompanhamento especializado;\nII - procedimentos de registro e comunicação de ocorrências, observadas as normas legais e regimentais;\nIII - campanhas permanentes de conscientização sobre o respeito aos profissionais da educação e à integridade do ambiente escolar; e\nIV - promoção de ações integradas com o Conselho Tutelar, Ministério Público e órgãos de segurança pública, quando necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As ações decorrentes desta Lei poderão ser implementadas de forma gradativa, conforme as condições técnicas, estruturais e orçamentárias do Município, podendo ser realizadas em cooperação com instituições públicas, privadas e organizações da sociedade civil.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A execução das medidas previstas nesta Lei observará os princípios da dignidade da pessoa humana, da valorização do magistério, da proteção ao trabalhador, da segurança no ambiente escolar e da eficiência administrativa.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei não cria obrigações administrativas nem impõe despesas diretas ao Poder Executivo, tendo caráter orientador e diretivo, voltado à formulação e ao incentivo de políticas públicas municipais voltadas à valorização e proteção dos profissionais da educação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4937/2025.\nAutoria: Vereador Dr. Breno Mendes.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 06/05/2026, às 11:54, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.424, de 4 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03419",
+   "short": "Lei 3419/2026",
+   "title": "Lei nº 3.419, de 17 de abril de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29133",
+   "first_law": "lei-2026-03419",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-20",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/29133/lei_no_3.419_de_17.04.2026.sanc.pdf",
+     "sha256": "8873f224ae26e69a651265e10c8e0080f1897cb96673bb8189d45644bf53df33",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.419, DE 17 DE ABRIL DE 2026.\nInstitui o programa \"Adote uma Praça\" no Município de Porto Velho e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o programa \"Adote uma Praça\", cujo gerenciamento se dará na forma que vier a ser regulamentada pelo Poder Executivo.\nParágrafo único. A finalidade do programa instituído nesta Lei é de executar, a expensas da iniciativa privada, melhorias urbanísticas, paisagísticas e a manutenção de áreas públicas no Município de Porto Velho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para fins de execução do programa \"Adote uma Praça\" previsto nesta Lei, são consideradas áreas de adoção as praças e jardins públicos, áreas verdes, canteiros centrais de avenidas e demais áreas públicas do Município de Porto Velho.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os espaços Públicos previstos no Art. 2º desta Lei, poderão ser adotados por empresas privadas, de economia mista, entidade associativa ou pessoa física, todas com sede ou residência em Porto Velho, para fins de manutenção, conservação, melhorias de equipamentos e revitalização paisagística das áreas adotadas e as mesmas poderão colocar placas com sua logo, sendo determinado pelo executivo o tamanho.\n§ 1º Podem participar do projeto quaisquer entidades da sociedade civil, associações de moradores e pessoas jurídicas legalmente constituídas com sede no Porto Velho.\n§ 2º Ficam excluídas da participação no programa:\nI - aqueles que estejam impedidos de licitar ou que tenham declarados inidôneos perante o Poder Público Municipal; e\nII - entidades com débitos fiscais para com o Município de Porto Velho ou que estejam sujeitas à cobrança de reparações de prejuízos causados ao erário.\n§ 3º As intervenções a serem executadas mediante aprovação prévia do Município observarão as finalidades urbanísticas do espaço público adotado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os interessados em participar do Projeto \"Adote uma Praça\" deverão apresentar sua proposta na Empresa Municipal de Desenvolvimento Urbano - EMDUR, que será apreciada por Comissão criada na forma que vier a ser regulamentada pelo Poder Executivo.\nParágrafo único. Após o recebimento do pedido do interessado, a Prefeitura, publicará comunicado no Diário Oficial, abrindo prazo para que novos interessados na mesma praça apresentem seu pedido.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A proposta feita pelo interessado será analisada pela Comissão referida no Art. 4º desta Lei que deverá comunicar se a mesma foi aceita ou não.\n§ 1º Caberá à EMDUR responsável pelo bem público, realizar a análise técnica a qual ratificará ou solicitará adequações da proposta realizada.\n§ 2º Caso haja adequações a serem feitas, o solicitante deverá corrigir o projeto e encaminhar para nova análise.\n§ 3º Aprovada a proposta, o interessado receberá todas as informações para boa execução dos serviços e obras, tendo como base a sua proposta.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A proposta rejeitada será arquivada, o que não impedirá o interessado de apresentar nova proposta, querendo, para o mesmo ou para outro local, a qualquer tempo.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A proposta aceita dará ensejo à elaboração do Termo de Parceria \"Adote uma Praça\".\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A formalização da parceria para a adoção de praças ou área pública farse-á por meio da assinatura do \"Termo de Adoção\", na forma do modelo que vier a ser regulamentado pelo Poder Executivo.\nParágrafo único. O \"Termo de Adoção\" será firmado entre o Adotante e a EMDUR, órgão competente estabelecido no Decreto regulamentar desta Lei.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º A Administração Pública Municipal reserva-se o direito de exercer fiscalização contínua sobre a execução das obras e serviços, durante toda a vigência do Termo de Parceria \"Adote uma Praça\" recomendando ao interessado, a qualquer tempo e se necessário, as providências que deverão ser tomadas para o perfeito cumprimento das cláusulas contratuais ajustadas.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O descumprimento das cláusulas contratuais dará ensejo à rescisão do Termo de Parceria antes do término do prazo concedido, caso o interessado não sane as irregularidades detectadas.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. A revogação ou anulação do Termo de Parceria não ensejará direito de indenização aos particulares.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Para as propostas de adoção de áreas até 300,00m² (trezentos metros quadrados), o presente \"Termo de Adoção\" terá a vigência de 12 (doze) meses, a partir da sua assinatura, podendo ser prorrogado por igual período, caso manifestem as partes o interesse na manutenção do ajuste.\nParágrafo único. Para as propostas de adoção de áreas superiores a 300,00m² (trezentos metros quadrados), o presente \"Termo de Adoção\" terá a vigência de até 5 (cinco) anos, a partir da sua assinatura, desde que seja precedida de licitação, nos termos da legislação vigente.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. As benfeitorias realizadas pelo participante, em qualquer tempo, sejam elas quais forem, não serão indenizadas pelo Município e passarão a integrar, desde logo, o Patrimônio Público Municipal, sem qualquer direito de retenção ou indenização por parte do Adotante.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. A cessação da execução do projeto de adoção da área pública dar-seá:\nI - voluntariamente, pela empresa ou entidade, ou, ainda, pelo Poder Público Municipal, mediante comunicado formal com antecedência de 30 (trinta) dias à outra parte;\nII - coercitivamente, a qualquer tempo mediante notificação do Poder Público Municipal, por descumprimento, pela empresa ou entidade, das finalidades do Programa \"Adote sua Cidade\"; e\nIII - discricionariamente, pelo Poder Público Municipal, por interesse público superior devidamente fundamentado.\n§ 1º O desligamento do programa obrigará à retirada das placas publicitárias e dos demais materiais e equipamentos instalados na área pública, pela própria empresa, no prazo máximo de até 10 (dez) dias úteis da publicação do ato que cessar a execução do projeto.\n§ 2º Não se incluem no rol de materiais e equipamentos referidos no parágrafo anterior os acréscimos ao patrimônio público municipal decorrentes da execução do projeto aprovado (mobiliário urbano), passando a integrar o acervo de bens públicos do Município para todos os efeitos desde a sua implantação.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Fica instituído o título de entidade ou empresa \"Amiga da Cidade\" a ser concedido pelo Prefeito àquelas que se destacarem na implantação de melhorias e manutenção das áreas adotadas.\nParágrafo único. A outorga do título previsto no caput deste artigo, bem como, as demais regulamentações desta Lei, serão estabelecidas por Decreto Municipal.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 17/04/2026, às 15:03, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.419, de 17 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03418",
+   "short": "Lei 3418/2026",
+   "title": "Lei nº 3.418, de 17 de abril de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29129",
+   "first_law": "lei-2026-03418",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-20",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/29129/lei_no_3.418_de_17.04.2026.sanc.pdf",
+     "sha256": "9ccc561815c95af3328799d81433828e967ca95154da443b0c5d4f4bdd550c50",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.418, DE 17 DE ABRIL DE 2026.\nInstitui o Programa \"Amigo da Praça\" no Município de Porto Velho e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES\nArt. 1º Fica instituído, no âmbito do Município de Porto Velho, o Programa \"Amigo da Praça\", com o objetivo de incentivar a atuação colaborativa e voluntária de moradores locais para zelar pelo bom uso e manutenção das praças e parques públicos municipais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DOS OBJETIVOS\nArt. 2º São objetivos específicos do Programa \"Amigo da Praça\":\nI - promover a preservação e o bom uso das praças e parques públicos do Município;\nII - facilitar a comunicação entre moradores, autoridades e órgãos municipais responsáveis pela gestão e manutenção dos espaços públicos;\nIII - incentivar a cidadania ativa, por meio da participação voluntária;\nIV - reduzir impactos ocasionados pelo vandalismo e outros danos às praças e parques públicos; e\nV - identificar demandas e necessidades relacionadas à iluminação, segurança, limpeza e manutenção dos espaços públicos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA PARTICIPAÇÃO E DA NOMEAÇÃO\nArt. 3º Qualquer morador do entorno de praças e parques públicos poderá manifestar interesse em participar do Programa, desde que atenda aos critérios definidos pela Empresa de Desenvolvimento Urbano de Porto Velho - EMDUR, ou por outro órgão responsável.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os interessados deverão realizar cadastro junto ao órgão competente, apresentando comprovante de residência e demais documentos solicitados.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A nomeação dos representantes, denominados Amigos da Praça, será formalizada por ato administrativo do Poder Executivo Municipal, em caráter voluntário e honorífico, sem qualquer vínculo empregatício ou remuneração.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS ATRIBUIÇÕES\nArt. 6º São atribuições dos Amigos da Praça:\nI - observar e relatar às autoridades competentes quaisquer situações ou ocorrências de vandalismo, depredação, furtos ou outros ilícitos nas praças e parques públicos;\nII - comunicar à Prefeitura problemas relacionados à iluminação pública, limpeza, falta de manutenção, necessidade de reparos ou outras demandas identificadas; e\nIII - atuar como ponto de interlocução entre a comunidade e os órgãos municipais responsáveis pela gestão e manutenção dos espaços públicos.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## CAPÍTULO V DA COMUNICAÇÃO COM AS AUTORIDADES\nArt. 7º Será disponibilizado aos Amigos da Praça canal exclusivo de comunicação com a Prefeitura e autoridades locais, priorizando meios digitais, como aplicativos de mensagens ou plataformas eletrônicas disponibilizadas pelo Município.\nParágrafo único. Os Amigos da Praça poderão comunicar diretamente às autoridades policiais ocorrências que comprometam a segurança pública.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DO RECONHECIMENTO E INCENTIVO\nArt. 8º Os Amigos da Praça receberão certificados de reconhecimento emitidos anualmente pela Prefeitura de Porto Velho, como forma de valorização e incentivo à participação.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O Programa poderá realizar eventos anuais de integração, capacitação e reconhecimento dos participantes, com enfoque em cidadania, segurança comunitária e sustentabilidade.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DA COORDENAÇÃO E EXECUÇÃO\nArt. 10. O Programa \"Amigo da Praça\" será coordenado pela EMDUR, que ficará responsável pela seleção, capacitação e acompanhamento dos voluntários.\n§ 1º A atuação dos Amigos da Praça será considerada de caráter exclusivamente voluntário, não gerando vínculo empregatício, obrigação de remuneração ou quaisquer encargos trabalhistas, previdenciários ou afins.\n§ 2º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário, não implicando criação de despesa obrigatória de caráter continuado.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "## CAPÍTULO VIII DAS DISPOSIÇÕES FINAIS\nArt. 11. Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 17/04/2026, às 15:03, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.418, de 17 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03417",
+   "short": "Lei 3417/2026",
+   "title": "Lei nº 3.417, de 17 de abril de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29128",
+   "first_law": "lei-2026-03417",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-20",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/29128/lei_no_3.417_de_17.04.2026_.sanc.pdf",
+     "sha256": "ef9d68637a8025fae906dd56c78d8d1317a466a46d60f3e4ca9642d51f7d80c4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.417, DE 17 DE ABRIL DE 2026.\nInstitui, no âmbito do Município de Porto Velho, o Programa \"Praças Limpas\", autoriza parcerias com empresas do setor de bebidas para a instalação de lixeiras temáticas em espaços públicos, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Porto Velho, o Programa \"Praças Limpas\", com a finalidade de promover a limpeza urbana, a preservação ambiental, a educação ambiental e a valorização dos espaços públicos de convivência.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Programa \"Praças Limpas\" será desenvolvido por meio de parcerias com empresas fabricantes, distribuidoras ou comercializadoras de bebidas, tais como refrigerantes, águas minerais e produtos similares, interessadas em colaborar com a política municipal de limpeza urbana e sustentabilidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As empresas participantes ficam autorizadas a instalar, às suas expensas, lixeiras temáticas e personalizadas, inclusive em formatos alusivos às suas embalagens, como latas ou garrafas, destinadas ao descarte de resíduos sólidos, desde que:\nI - respeitem as normas técnicas, ambientais, sanitárias, de segurança e de acessibilidade vigentes;\nII - não comprometam a mobilidade urbana, a paisagem urbana e o uso adequado do espaço público; e\nIII - contenham, de forma visível, mensagens educativas de incentivo ao descarte correto do lixo e à preservação do meio ambiente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º É permitida a identificação institucional da marca da empresa parceira nas lixeiras instaladas no âmbito do Programa, vedada qualquer forma de publicidade que:\nI - estimule o consumo excessivo de produtos;\nII - contenha conteúdo ofensivo, discriminatório, político-partidário ou incompatível com o espaço público; e\nIII - descaracterize a finalidade ambiental, educativa e social do Programa.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A instalação, manutenção, higienização, conservação e eventual substituição das lixeiras serão de inteira responsabilidade das empresas parceiras, não gerando qualquer ônus financeiro ao Município de Porto Velho.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A participação das empresas no Programa não gera direito de uso exclusivo do espaço público, tampouco qualquer forma de concessão, permissão ou autorização comercial, limitando-se à finalidade prevista nesta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Poder Executivo Municipal regulamentará esta Lei no prazo que entender adequado, estabelecendo, dentre outros aspectos:\nI - critérios técnicos para padronização das lixeiras;\nII - locais e quantidade máxima de instalações por empresa;\nIII - procedimentos para adesão, fiscalização e eventual descredenciamento; e\nIV - prazo de permanência das lixeiras nos espaços públicos.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 17/04/2026, às 15:03, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.417, de 17 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03416",
+   "short": "Lei 3416/2026",
+   "title": "Lei nº 3.416, de 17 de abril de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29127",
+   "first_law": "lei-2026-03416",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-20",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/29127/lei_no_3.416_de_17.04.2026.sanc.pdf",
+     "sha256": "969ecde3d870622e94a1b29ff7290c2036744f7a9678b5d3f116ee10179ce6dc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.416, DE 17 DE ABRIL DE 2026.\nAutoriza o município de Porto Velho a celebrar convênio com o Estado de Rondônia, por intermédio da Secretaria de Estado de Justiça - SEJUS, para o aproveitamento de mão de obra de apenados e reeducandos egressos do sistema penitenciário estadual, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Município de Porto Velho autorizado a celebrar convênio, ou instrumento congênere, com o Estado de Rondônia, por intermédio da Secretaria de Estado de Justiça - SEJUS, com interveniência do Fundo Penitenciário Estadual - FUPEN e do Conselho da Comunidade da Comarca de Porto Velho, para o aproveitamento de mão de obra de apenados e reeducandos egressos do Sistema Penitenciário Estadual, pelo regime de produção, empreitada ou outra modalidade de recrutamento de mão de obra, observado o disposto nesta Lei.\nParágrafo único. O quantitativo máximo de apenados e reeducandos egressos a serem recrutados, bem como o regime de absorção por atividade, serão estabelecidos no instrumento de convênio a ser firmado, em conformidade com as necessidades do Município e a capacidade dos convenentes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O convênio de que trata o art. 1º desta Lei terá por objeto o emprego da mão de obra de apenados que estejam em cumprimento de pena nos regimes fechado, semiaberto ou aberto, e de reeducandos egressos do Sistema Penitenciário Estadual, para a realização dos seguintes serviços públicos municipais:\nI - construção, reforma, manutenção e conservação de obras e instalações públicas;\nII - limpeza, varrição, capinagem, roçagem e conservação de vias públicas, logradouros, praças, canteiros e jardins públicos;\nIII - pintura, carpintaria, marcenaria e manutenção de instalações elétricas e hidráulicas em prédios e equipamentos públicos municipais;\nIV - fabricação de manilhas, bloquetes e artefatos de concreto em geral; e\nV - demais serviços gerais de interesse público municipal definidos no instrumento de convênio.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Deverão constar do convênio, ou instrumento congênere, as seguintes obrigações:\nI - o repasse pelo Município ao FUPEN do valor fixado por decreto do Chefe do Poder Executivo, por apenado ou reeducando egresso efetivamente recrutado; e\nII - a responsabilidade da SEJUS de efetuar o pagamento dos valores devidos aos apenados e reeducandos egressos, conforme o disposto na legislação estadual e nas normas regulamentadoras expedidas pelo Juízo Criminal da Vara de Execução Penal da Comarca de Porto Velho.\n§ 1º No mínimo 3/4 (três quartos) do valor de que trata o inciso I do caput deste artigo serão destinados ao pagamento dos serviços prestados pelo apenado ou reeducando egresso.\n§ 2º Poderá ser deduzido até 25% (vinte e cinco por cento) do valor de que trata o inciso I do caput deste artigo para investimento, pelo FUPEN, em projetos, programas e ações voltados ao processo de ressocialização e reinserção social de apenados em cumprimento de pena e de reeducandos egressos.\n§ 3º O valor do repasse ao FUPEN de que trata o inciso I do caput deste artigo será fixado por decreto do Chefe do Poder Executivo Municipal, podendo ser revisto sempre que as condições operacionais e orçamentárias assim o exigirem.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica o Município autorizado a pagar diárias de indenização de trabalho de campo aos agentes honoríficos nos dias em que atuarem na segurança e no acompanhamento dos apenados do regime fechado durante a realização dos serviços pactuados no convênio, observadas as seguintes disposições:\nI - disponibilização de 1 (um) agente honorífico para cada 5 (cinco) apenados, considerando o período a ser computado como suficiente para ensejar o pagamento da diária; e\nII - atuação dos agentes em horário de folga, respeitada a jornada máxima de 8 (oito) horas diárias, com intervalo de no máximo 2 (duas) horas, ou horário corrido de 6 (seis) horas.\n§ 1º Para os fins do disposto nesta Lei, considera-se agente honorífico a pessoa que possua vínculo estatutário com o Estado de Rondônia e que preste serviços em casas de detenção, penitenciárias e demais órgãos estaduais de segurança pública.\n§ 2º O valor da diária a ser pago aos agentes honoríficos será fixado por decreto do Chefe do Poder Executivo Municipal.\n§ 3º A escala dos agentes para a prestação dos serviços será fornecida pela direção do presídio, casa de detenção ou penitenciária, e o pagamento será realizado diretamente na conta bancária do servidor, a ser fornecida pelo órgão competente vinculado à SEJUS.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os apenados, os reeducandos egressos e os agentes honoríficos indicados pela SEJUS para a prestação dos serviços não terão qualquer vínculo empregatício com o Município de Porto Velho.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Fica o Município autorizado a custear o transporte dos apenados, dos reeducandos egressos e dos agentes honoríficos da SEJUS até os locais de prestação dos serviços, bem como as despesas de manutenção, abastecimento e reparos dos veículos utilizados para esse fim.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, consignadas no orçamento vigente, podendo o Poder Executivo abrir créditos adicionais suplementares mediante decreto, quando necessário.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Poder Executivo regulamentará esta Lei no que couber, por decreto, no prazo de 60 (sessenta) dias contados da data de sua publicação.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 17/04/2026, às 15:03, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.416, de 17 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03415",
+   "short": "Lei 3415/2026",
+   "title": "Lei nº 3.415, de 17 de abril de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29122",
+   "first_law": "lei-2026-03415",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-20",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/29122/lei_no_3.415_de_17.04.2026.sanc.pdf",
+     "sha256": "d276b4138bf79ad4973c3887d87f287e0ed81f648a56e63461454c98e921fbad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.415, DE 17 DE ABRIL DE 2026.\nDispõe sobre a distribuição, pela Secretaria Municipal de Turismo, Esporte e Lazer - SEMTEL, de materiais e equipamentos esportivos e de lazer à pessoa física ou jurídica, de direito público ou privado, proponentes de projetos ou eventos que beneficiem diretamente a população do Município de Porto Velho, por meio do Projeto Esporte e Lazer Equipado, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES\nArt. 1º Fica o Poder Executivo Municipal autorizado, por meio da Secretaria Municipal de Turismo, Esporte e Lazer - SEMTEL, a conceder apoio, mediante distribuição gratuita de materiais ou equipamentos esportivos e de lazer, à pessoa física ou jurídica, de direito público ou privado, com ou sem fins lucrativos, que apresentem projetos ou planos de eventos esportivos e de lazer voltados ao benefício direto da população de Porto Velho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A concessão de apoio, mediante distribuição gratuita de materiais ou equipamentos esportivos e de lazer, prevista nesta Lei, tem por finalidade:\nI - incentivar ações contínuas na promoção do esporte e do lazer no Município;\nII - apoiar a realização de eventos esportivos e de lazer em caráter comunitário, social, educacional, de rendimento ou recreativo;\nIII - viabilizar o acesso da população à prática de atividades saudáveis e de socialização;\nIV - fortalecer e incentivar iniciativas populares e institucionais voltadas ao desenvolvimento humano por meio do esporte e do lazer; e\nV - fomentar a prática do esporte e do lazer no Município de Porto Velho, visando à melhoria da qualidade de vida da população.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DAS FORMAS DE ATENDIMENTO\n## Seção I Do Apoio a Projetos Contínuos de Esporte e Lazer\nArt. 3º A Secretaria Municipal de Turismo, Esporte e Lazer - SEMTEL poderá conceder materiais e equipamentos esportivos e de lazer como forma de apoio a projetos contínuos, executados ao longo do ano, voltados ao atendimento da comunidade local.\n§ 1º Para fins desta Lei, considera-se projeto contínuo de esporte e lazer aquele que:\nI - apresente plano de atividades com duração mínima de 1 (um) ano;\nII - possua beneficiários definidos ou público-alvo recorrente;\nIII - demonstre periodicidade de ações, tais como aulas, treinamentos, oficinas, núcleos esportivos ou práticas recreativas; e\nIV - atenda gratuitamente a quantidade de participantes indicada no projeto, com prioridade para estudantes da rede pública municipal de ensino e pessoas acima de 60 (sessenta) anos.\n§ 2º Os interessados deverão apresentar, obrigatoriamente, plano de execução contendo objetivos, metodologia, cronograma, local de realização, quadro de atividades semanais, responsáveis técnicos, estimativa de público atendido e lista estimada dos materiais necessários para fomentar o projeto esportivo.\n§ 3º A concessão do apoio material poderá ocorrer de forma anual, sem prejuízo de renovações mediante nova análise técnica.\n§ 4º A concessão dos materiais e equipamentos ficará condicionada à disponibilidade de estoque no patrimônio da SEMTEL e à compatibilidade do pedido com a natureza e o porte do projeto.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## Seção II Do Apoio para Realização de Eventos Esportivos e de Lazer\nArt. 4º A Secretaria Municipal de Turismo, Esporte e Lazer - SEMTEL poderá conceder materiais e equipamentos esportivos e de lazer para a realização de eventos de curta duração, desde que voltados à área esportiva e de lazer, bem como de caráter comunitário.\n§ 1º Para fins desta Lei, considera-se evento esportivo ou de lazer aquele que:\nI - seja realizado em data ou período específico, de forma pontual ou esporádica;\nII - apresente programação definida e público estimado;\nIII - possua objetivo social, educacional, cultural ou comunitário alinhado às políticas municipais de esporte e lazer; e\nIV - atenda gratuitamente a quantidade de participantes indicada no projeto, com prioridade para estudantes da rede pública municipal de ensino e pessoas acima de 60 (sessenta) anos.\n§ 2º A solicitação deverá ser acompanhada de projeto simplificado contendo descritivo do evento, data, local, público previsto, responsável pela organização e lista estimada dos materiais necessários.\n§ 3º A concessão dos materiais e equipamentos ficará condicionada à disponibilidade de estoque no patrimônio da SEMTEL e à compatibilidade do pedido com a natureza e o porte do evento.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DOS CRITÉRIOS E PROCEDIMENTOS\nArt. 5º As solicitações de apoio material e de equipamentos deverão ser formalizadas junto à Secretaria Municipal de Turismo, Esporte e Lazer - SEMTEL, em departamento ou setor específico, seguindo estritamente as diretrizes previstas em instrumento normativo regulamentador.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Na análise das solicitações serão considerados, entre outros:\nI - relevância social do projeto ou evento;\nII - impacto direto na população do Município;\nIII - número de beneficiários;\nIV - histórico de atuação na respectiva área do proponente;\nV - regularidade documental da instituição ou do responsável; e\nVI - disponibilidade orçamentária, de materiais e equipamentos no patrimônio da SEMTEL.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Fica vedada a utilização dos materiais e equipamentos concedidos para fins comerciais, particulares ou que não estejam diretamente vinculados ao projeto ou evento aprovado.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Os beneficiários deverão prestar contas do uso dos materiais e equipamentos recebidos, conforme instrução normativa estabelecida pela SEMTEL e regulamentação vigente.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DA GESTÃO E DA GOVERNANÇA DO PROGRAMA\n## Seção I Da Gestão do Programa\nArt. 9º A gestão do Projeto Esporte e Lazer Equipado compete à Secretaria Municipal de Turismo, Esporte e Lazer - SEMTEL, cabendo-lhe executar as ações previstas nesta Lei, regulamentar os procedimentos de adesão por meio de instrumento normativo e dar publicidade aos resultados obtidos.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## Seção II Da Governança do Programa\nArt. 10. A governança do Projeto Esporte e Lazer Equipado será promovida pela SEMTEL, a quem compete direcionar, monitorar e avaliar as ações do programa, inclusive quanto à elaboração dos atos normativos necessários à fiel execução das políticas públicas previstas nesta Lei.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "## CAPÍTULO V DAS DISPOSIÇÕES FINAIS\nArt. 11. A Secretaria Municipal de Turismo, Esporte e Lazer - SEMTEL poderá firmar parcerias com entidades públicas e privadas para ampliar o alcance das ações previstas nesta Lei, observadas as normas de transparência e interesse público.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. As despesas decorrentes da execução desta Lei correrão à conta das dotações orçamentárias da Secretaria Municipal de Turismo, Esporte e Lazer - SEMTEL, consignadas no Orçamento do Município de Porto Velho, ficando a concessão de materiais e equipamentos condicionada aos limites definidos na Lei Orçamentária Anual.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Fica o Poder Executivo autorizado a editar os atos necessários à regulamentação e execução do Projeto Esporte e Lazer Equipado.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 17/04/2026, às 15:03, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.415, de 17 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03414",
+   "short": "Lei 3414/2026",
+   "title": "Lei nº 3.414, de 17 de abril de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29120",
+   "first_law": "lei-2026-03414",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-20",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/29120/lei_no_3.414_de_17.04.2026.sanc.pdf",
+     "sha256": "765ea8db30ba9bd1622e5563f539bf3157a89019df020f9f2065f4dc7d3bbd5a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.414, DE 17 DE ABRIL DE 2026.\nDispõe sobre a criação do Projeto de Incentivo ao Esporte e Lazer no Município de Porto Velho, denominado Bandeirantes do Esporte, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES\nArt. 1º Fica instituído o Projeto de Incentivo ao Esporte e Lazer do Município de Porto Velho, denominado Bandeirantes do Esporte, com a finalidade de conceder incentivo, na forma de apoio, a atletas, paratletas, surdoatletas e equipes nas modalidades coletivas, visando ao aprimoramento do nível de excelência esportiva, bem como às pessoas naturais que prestem apoio profissional, técnico ou de suporte relacionados à efetiva participação em competições esportivas oficiais, bem como em eventos que visem ao aprimoramento da prática esportiva nas manifestações estudantil, de formação e de rendimento.\nParágrafo único. O Projeto de Incentivo ao Esporte e Lazer de Porto Velho, denominado Bandeirantes do Esporte, tem como objetivo estabelecer mecanismos de incentivo à prática esportiva, sendo executado pela Secretaria Municipal de Turismo, Esporte e Lazer - SEMTEL, por meio da concessão de benefícios, tais como passagens aéreas, rodoviárias e fluviais, transporte terrestre fretado, e, quando viável, alimentação e hospedagem, aos atletas, paratletas, surdoatletas e demais membros de delegações esportivas, com o intuito de viabilizar sua participação em competições esportivas regionais, nacionais e internacionais, promovendo o desenvolvimento do esporte, a inclusão social e a valorização dos talentos esportivos do Município de Porto Velho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DAS DEFINIÇÕES\nArt. 2º Para fins da presente Lei, considera-se:\nI - passagem aérea: documento que comprova a compra de bilhete ou localizador para garantir o acesso a voo operado por companhia aérea ou empresa correlata;\nII - passagem rodoviária: documento que comprova a compra de bilhete ou a celebração de contrato para transporte terrestre coletivo, operado por pessoa jurídica de direito privado;\nIII - passagem fluvial: documento comprobatório da compra de bilhete para transporte aquaviário;\nIV - transporte terrestre fretado: fretamento de veículo automotor para transporte terrestre de passageiros;\nV - alimentação: fornecimento de alimentos adequados e nutritivos, visando ao bem-estar e ao desenvolvimento físico saudável;\nVI - hospedagem: fornecimento de serviços de alojamento temporário em hotéis, pousadas ou casas disponíveis para aluguel, que consiste em oferecer alojamento temporário e, eventualmente, outros serviços, como alimentação e lazer, aos hóspedes;\nVII - atleta: indivíduo que compete em uma ou mais modalidades esportivas, de forma amadora ou profissional, praticando esporte por lazer ou profissionalmente, buscando resultados e representando clubes, seleções ou entes da federação em competições;\nVIII - paratleta: indivíduo que pratica modalidades esportivas adaptadas, ou seja, que possuem regras e equipamentos específicos para atender às necessidades de pessoas com deficiência, sejam físicas ou mentais;\nIX - surdoatleta: atleta que possui deficiência auditiva; e\nX - membros de delegações esportivas: técnico, comissão técnica, monitor, guia, acompanhante, equipe fisioterapêutica e equipe médica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DAS COMPETIÇÕES QUE CONTEMPLAM O PROJETO\nArt. 3º As competições aludidas no caput do art. 1º incluem campeonatos mundiais, copas do mundo, jogos pan-americanos, jogos olímpicos, jogos paralímpicos, campeonatos sul-americanos, Jogos Universitários Brasileiros - JUBs, JUBs Paralímpicos, Jogos Escolares Brasileiros - JEBs, Jogos da Juventude, taças regionais, campeonatos brasileiros, regionais, estaduais e internacionais, independentemente de serem organizadas por federações ou confederações desportivas.\nParágrafo único. Para as competições referidas no caput, quando os benefícios forem solicitados por federações esportivas, deverá ser previamente protocolado, junto à SEMTEL, o calendário oficial das competições pretendidas no exercício, para fins de análise prévia e viabilidade orçamentária do pleito pelo setor competente, na qual irá emitir o parecer opinativo pelo deferimento total, parcial ou mesmo pelo indeferimento, devidamente fundamentado e dirigido ao Secretário da pasta, no prazo máximo de 15 (quinze) dias a contar da data do protocolo o pedido.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DOS BENEFICIÁRIOS QUE FAZEM JUS AO APOIO\nArt. 4º O apoio poderá ser concedido a atletas profissionais ou amadores, vinculados ou não a federações desportivas, bem como a paratletas e surdoatletas, acompanhados, quando necessário, de suporte técnico, profissional, guia ou acompanhante, desde que comprovada a capacidade técnica para a função.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os requerimentos deverão ser protocolados por intermédio de federação desportiva, associação sem fins lucrativos ou pessoa jurídica de direito privado de natureza esportiva, que designará os beneficiários aptos a receber o apoio podendo ainda ser estendido aos técnicos, atleta-guia e os auxiliares dos mesmos que competem e treinem junto com os paratletas com deficiência visual, das categorias T11 e T12, da modalidade de Bocha e surdoatleta, desde que devidamente comprovado por laudo médico contendo o diagnóstico da deficiência.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Todos os beneficiários deverão prestar contas dos recursos ou benefícios recebidos a título de incentivo, bem como cumprir a contrapartida prevista nesta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## CAPÍTULO V DAS FORMAS DE INCENTIVO POR MEIO DE APOIO\nArt. 7º Havendo disponibilidade orçamentária, os incentivos poderão ser concedidos sob as seguintes formas:\nI - passagem aérea;\nII - passagem terrestre;\nIII - passagem fluvial;\nIV - transporte terrestre fretado;\nV - hospedagem; e\nVI - alimentação.\nParágrafo único. Os incentivos poderão ser concedidos de forma cumulativa, desde que devidamente justificada a necessidade e observada a disponibilidade orçamentária, e que seja devidamente justificado a necessidade, por meio de documento fundamentado e acompanhado de elementos probatórios que corroborem com a análise e deferimento da SEMTEL.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DOS REQUISITOS PARA A CONCESSÃO\nArt. 8º Para a concessão do incentivo, prevista nos arts. 1º e 4º desta Lei, as entidades previstas no art. 5º deverão solicitar o benefício, atendendo a todas as diretrizes previstas em decreto regulamentador vigente à época do evento a ser pleiteado.\n§ 1º Para os efeitos desta Lei, as entidades regionais de administração da modalidade esportiva deverão estar em pleno funcionamento no âmbito do Estado de Rondônia e ter seus cadastros devidamente atualizados e regularizados junto à SEMTEL e ao Conselho Municipal de Esporte e Lazer - COMDEL.\n§ 2º A forma de contratação de empresas, bem como os critérios e as características técnicas gerais para a concessão de hospedagem e alimentação, quando possível, aos atletas, paratletas, surdoatletas, técnicos, auxiliares, equipes nas modalidades coletivas e demais pessoas naturais agregadas aos eventos oficiais, obedecerão ao disposto na Lei Federal nº 14.133, de 1º de abril de 2021.\n§ 3º Os requerimentos, preferencialmente voltados ao transporte em distâncias iguais ou superiores a 2.000 (dois mil) quilômetros, poderão ser atendidos por meio de transporte aéreo, desde que o número de atletas, paratletas e surdoatletas não ultrapasse a quantidade de 15 (quinze) beneficiários, observados os demais dispositivos deste artigo. Na hipótese de o número de atletas e demais beneficiários ser superior à quantidade inicialmente prevista, o caso será analisado pela SEMTEL, a depender da disponibilidade de recursos e da relação custo-benefício, observados os preceitos legais da oportunidade e conveniência, podendo o atendimento ocorrer por meio de ônibus ou transporte similar.\n§ 4º Em hipótese alguma será aceito requerimento formulado por pessoa física, sem a devida representatividade de uma das pessoas jurídicas previstas no art. 5º desta Lei.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O pedido de apoio será analisado pela SEMTEL, da seguinte forma:\nI - o ofício somente será analisado se protocolado conforme o prazo determinado no art. 7º;\nII - a SEMTEL, no prazo máximo de 10 (dez) dias após a protocolização do pedido, emitirá parecer opinativo pelo deferimento total ou parcial, ou pelo indeferimento do pleito, devidamente fundamentado e assinado pelo Gestor da pasta; e\nIII - o apoio somente será autorizado após a homologação do pleito pelo Gestor da SEMTEL.\nParágrafo único. Terão prioridade na análise os requerimentos referentes às modalidades de esporte de rendimento integrantes do Sistema Olímpico e Paralímpico, reconhecidas e vinculadas ao Comitê Olímpico do Brasil - COB, ao Comitê Paralímpico Brasileiro - CPB e à Confederação Brasileira de Desportos de Surdos - CBDS, sendo destinado, obrigatoriamente, no mínimo 50% (cinquenta por cento) do valor anual dos recursos orçamentários da SEMTEL voltados ao referido projeto para as modalidades vinculadas ao Sistema COB, CPB e CBDS, bem como o apoio destinado ao público amador, máster ou a demais projetos sociais corresponderá aos outros 50% (cinquenta por cento) dos recursos orçamentários do projeto.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DOS CRITÉRIOS\nArt. 10. A Política de Incentivo ao Esporte e Lazer do Município de Porto Velho, denominada Bandeirantes do Esporte, incentiva as seguintes modalidades e competições esportivas:\nI - modalidades olímpicas, paralímpicas e esportes para surdos, reconhecidos e vinculados ao Comitê Olímpico do Brasil - COB, ao Comitê Paralímpico Brasileiro - CPB e à Confederação Brasileira de Desportos de Surdos - CBDS;\nII - modalidades não olímpicas que possuam entidade regional e nacional de administração e sejam reconhecidas e vinculadas ao COB, ao CPB e à CBDS;\nIII - competições internacionais em que o atleta, paratleta ou surdoatleta represente o Brasil e o Município de Porto Velho;\nIV - competições nacionais em que o atleta, paratleta ou surdoatleta represente o Município de Porto Velho;\nV - competições regionais em que o atleta, paratleta ou surdoatleta represente o Município de Porto Velho; e\nVI - competições entre servidores públicos civis, militares ou de entidades sem vínculo e reconhecimento do COB, do CPB e da CBDS.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Devem ser observados pela SEMTEL os seguintes critérios:\nI - a tempestividade do pedido, com a apresentação completa dos documentos exigidos nesta Lei;\nII - a disponibilidade orçamentária;\nIII - a maior contrapartida oferecida, consistente na divulgação do Projeto e da SEMTEL;\nIV - a relação custo-benefício;\nV - a importância do evento esportivo e a perspectiva de resultado positivo nos rankings regional, nacional e internacional;\nVI - o currículo esportivo do atleta ou da equipe;\nVII - a análise e a comprovação da idoneidade do requerente; e\nVIII - outros requisitos entendidos como relevantes.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "## CAPÍTULO VIII DA CONTRAPARTIDA, PRESTAÇÃO DE CONTAS E SANÇÕES\nArt. 12. O interessado deverá ser notificado da decisão sobre o pleito no prazo máximo de 20 (vinte) dias úteis após a protocolização do requerimento, por meio eletrônico, dirigido aos respectivos endereços informados no requerimento ou no cadastro.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. As passagens aéreas, terrestres ou fluviais do(s) atleta(s) e da comissão técnica que tiver(em) seu(s) requerimento(s) deferido(s) serão retiradas pelo beneficiário ou por seu representante legal junto à SEMTEL, ou em local por ela indicado, na data previamente informada por correio eletrônico.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Em caso de impossibilidade de realização da viagem, seja por motivo de saúde ou por fato alheio à vontade do beneficiário, desistência voluntária do atleta, paratleta ou surdoatleta, ou alteração da data da viagem, deverão ser observadas as seguintes disposições:\nI - em casos excepcionais, o beneficiário deverá justificar à SEMTEL sua impossibilidade ou desistência, por meio de correspondência física ou eletrônica, expondo os motivos e fatos que ensejaram a decisão, dirigida ao gestor da Secretaria, no prazo de até 72 (setenta e duas) horas anteriores à data do embarque;\nII - o beneficiário poderá alterar o dia e o horário do bilhete, desde que arque com o ônus da remarcação e informe a alteração à SEMTEL no prazo de até 72 (setenta e duas) horas anteriores à data do embarque, sob pena de ressarcimento aos cofres públicos; e\nIII - caso o beneficiário não embarque sem prévia justificativa, deverá arcar com todos os ônus e despesas realizadas pela SEMTEL, sem prejuízo da aplicação das sanções previstas em lei, em razão do dano ao erário.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. A contrapartida ao Município de Porto Velho deverá ser cumprida da seguinte forma:\nI - divulgação da Prefeitura Municipal de Porto Velho, da SEMTEL e do Projeto Bandeirantes do Esporte, por meio de:\na) utilização do brasão e do logotipo do Projeto Bandeirantes do Esporte, bem como da SEMTEL e da Prefeitura do Município de Porto Velho, em local visível nas vestimentas, uniformes ou materiais esportivos utilizados nas competições; e\nb) registro fotográfico do beneficiário com o logotipo do Projeto Bandeirantes do Esporte, preferencialmente com o banner oficial da competição.\nII - atendimento, quando solicitado, ao chamamento da SEMTEL para ministrar palestras, treinamentos ou atividades correlatas;\nIII - Atender, quando necessário, o chamamento da SEMTEL para participar de eventos esportivos realizados pela prefeitura de Porto Velho, incluindo entrevistas e material publicitário de fomento ao esporte local; e\nIV - manutenção de conduta ética, respeito ao fair play e vedação ao uso ou apologia a substâncias entorpecentes.\n§ 1º Todos os beneficiários deverão cumprir a contrapartida, colocando-se à disposição quando solicitados.\n§ 2º Quando convocado e impossibilitado de comparecer, o beneficiário deverá encaminhar justificativa formal à SEMTEL, colocando-se à disposição para futuras atividades.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. A prestação de contas do incentivo concedido será realizada da seguinte forma:\nI - todos os beneficiários deverão protocolar a prestação de contas no prazo de 7 (sete) dias úteis após o retorno da viagem, perante a SEMTEL; e\nII - deverão compor a prestação de contas, no mínimo:\na) cartões de embarque de ida e volta ou documento comprobatório do uso dos bilhetes;\nb) registros fotográficos dos beneficiários durante a competição, com exposição da marca do Projeto Bandeirantes do Esporte, inclusive no pódio, quando houver premiação; e\nc) resultado oficial obtido na competição e eventual alteração no ranking, quando aplicável.\n§ 1º Outros documentos poderão ser exigidos pela SEMTEL, quando considerados necessários.\n§ 2º O atleta, paratleta, surdoatleta ou demais beneficiários que não apresentarem a prestação de contas no prazo estabelecido ficarão impedidos de requerer novo incentivo até a regularização da pendência.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. O descumprimento do disposto no art. 16 poderá sujeitar o beneficiário à restituição integral do valor recebido, acrescido de juros e correção monetária, bem como ao impedimento de receber novo incentivo pelo prazo de até 2 (dois) anos.\n§ 1º Para aplicação das sanções previstas no caput, a SEMTEL deverá observar o devido processo legal, assegurando o contraditório e a ampla defesa, com prazo de 15 (quinze) dias para apresentação de defesa administrativa.\n§ 2º O processo administrativo deverá permanecer disponível aos interessados para consulta e obtenção de cópias.\n§ 3º Caberá pedido de reconsideração como recurso administrativo, no prazo de 5 (cinco) dias, contado da notificação da decisão.\n§ 4º Em caso de reincidência, o beneficiário ficará impedido de receber novo incentivo pelo mesmo período previsto no caput.\n§ 5º As penalidades administrativas serão aplicadas por ato da SEMTEL, sem prejuízo de outras sanções nas esferas cível ou penal.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "## CAPÍTULO IX DAS DISPOSIÇÕES FINAIS\nArt. 18. As despesas decorrentes da execução desta Lei correrão à conta das dotações próprias da SEMTEL, com apoio do Fundo Municipal de Desenvolvimento do Desporto - FUMDER e, quando houver, de emendas parlamentares.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Na ocorrência de casos em que não há previsão nesta Lei, serão decididos em última instância pelo(a) Gestor (a) da SEMTEL.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. Nas competições não formais entre servidores públicos civis ou militares, não se aplica o disposto no art. 7º estabelecido nesta Lei.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Os benefícios previstos nesta Lei somente serão concedidos mediante disponibilidade orçamentária e financeira.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. Ato do Poder Executivo poderá regulamentar as disposições desta Lei no que couber para sua fiel execução.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 17/04/2026, às 15:03, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.414, de 17 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03412",
+   "short": "Lei 3412/2026",
+   "title": "Lei nº 3.412, de 17 de abril de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29115",
+   "first_law": "lei-2026-03412",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-20",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/29115/lei__no_3.412_de_17.04.2026.sanc.pdf",
+     "sha256": "28d98ed507db2fcbe3b264cbbd961d4800aff00acd103142dd38eaa7198ecc52",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.412, DE 17 DE ABRIL DE 2026.\nInstitui os Jogos Escolares do Município de Porto Velho e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DA INSTITUIÇÃO\nArt. 1º Ficam instituídos os Jogos Escolares do Município de Porto Velho, em caráter permanente, a serem realizados anualmente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São objetivos dos Jogos Escolares do Município de Porto Velho:\nI - fomentar o desporto educacional no Município de Porto Velho;\nII - contribuir para a identificação e o desenvolvimento de jovens com potencial esportivo;\nIII - promover a inclusão social e a diversidade no esporte;\nIV - desenvolver o intercâmbio sociocultural e esportivo entre os participantes;\nV - contribuir para o desenvolvimento integral dos estudantes-atletas, enquanto sujeitos sociais autônomos, democráticos e participativos, estimulando o pleno exercício da cidadania por meio do esporte;\nVI - estimular a prática esportiva nas instituições de educação básica das redes públicas (municipal, estadual e federal) e privada do Município de Porto Velho; e\nVII - garantir o conhecimento do esporte, estimulando o acesso e a permanência na prática esportiva ao longo da vida, com vistas à melhoria da qualidade de vida.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA NATUREZA E DA FINALIDADE\nArt. 3º Os Jogos Escolares do Município de Porto Velho promovem, por meio da prática desportiva, o desporto educacional, com a finalidade de possibilitar a interrelação socioafetiva, educacional e cultural entre os estudantes da educação básica do Município de Porto Velho, oportunizando sua participação na construção da cidadania e incentivando os valores de fraternidade, solidariedade, cultura da paz, ética esportiva e espírito esportivo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os Jogos Escolares do Município de Porto Velho serão realizados pela Secretaria Municipal de Turismo, Esporte e Lazer - SEMTEL e pela Secretaria Municipal de Educação - SEMED, observada a prévia previsão no Plano Plurianual - PPA e na Lei Orçamentária Anual - LOA.\n§ 1º Caberá, prioritariamente, à SEMTEL a organização e a execução dos Jogos Escolares do Município de Porto Velho, inclusive no que se refere à fase seletiva municipal, observadas as modalidades e faixas etárias previstas nos Jogos Escolares de Rondônia - JOER, com prioridade aos estudantes da rede municipal de ensino, desde a educação infantil até o ensino fundamental, nos termos do art. 207 da Lei Orgânica do Município.\n§ 2º Na impossibilidade de execução pela SEMTEL, caberá à SEMED organizar e realizar os Jogos Escolares do Município de Porto Velho, observadas as mesmas diretrizes previstas no § 1º deste artigo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DAS FASES\nArt. 5º Os Jogos Escolares do Município de Porto Velho serão realizados em modalidades esportivas olímpicas e paralímpicas, podendo ainda contemplar modalidades constantes dos programas de competições dos Jogos Escolares de âmbito estadual e nacional, bem como modalidades recreativas e de lazer destinadas às faixas etárias não abrangidas por essas competições, observadas as seguintes fases:\nI - Fase Distrital Alto Madeira e BR-364;\nII - Fase Distrital Baixo Madeira; e\nIII - Fase Metropolitana.\nParágrafo único. As fases previstas nos incisos I e II deste artigo constituirão etapas seletivas para a participação na Fase Metropolitana, prevista no inciso III.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS DISPOSIÇÕES FINAIS\nArt. 6º As despesas decorrentes da execução desta Lei correrão à conta das dotações orçamentárias próprias consignadas no orçamento do Município, no âmbito do Poder Executivo, por intermédio da Secretaria Municipal de Turismo, Esporte e Lazer - SEMTEL e da Secretaria Municipal de Educação - SEMED, observadas as disponibilidades orçamentárias e financeiras, bem como outras fontes de recursos legalmente admitidas.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Os patrocínios provenientes de pessoas físicas ou jurídicas, bem como de organizações da sociedade civil sem fins lucrativos, observarão a legislação vigente e as normas aplicáveis à matéria.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Poder Executivo regulamentará esta Lei, no que couber, por meio de ato próprio.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 17/04/2026, às 15:03, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.412, de 17 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03411",
+   "short": "Lei 3411/2026",
+   "title": "Lei nº 3.411, de 17 de abril de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29114",
+   "first_law": "lei-2026-03411",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-20",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/29114/lei_no_3.411_de_17.04.2026.sanc.pdf",
+     "sha256": "6f3dcb82418c5ba2c3b178066a26aabe0ff22e059b6c55bb3b30129456051ee9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.411, DE 17 DE ABRIL DE 2026.\nDispõe sobre a autorização para a doação de imóvel do Município ao Estado de Rondônia, sob a gestão do Tribunal de Justiça do Estado de Rondônia, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a doar ao Estado de Rondônia, para uso exclusivo do Tribunal de Justiça do Estado de Rondônia, o imóvel urbano de propriedade do Município de Porto Velho, consistente no lote sob inscrição fiscal nº 01.02.022.0306.001, registrado no Cartório de Registro de Imóveis - CRI do 3º Ofício, sob a Matrícula nº 19.115, com área total de 4.969,0100 m² (quatro mil, novecentos e sessenta e nove metros quadrados e um decímetro quadrado), localizado no Distrito de União Bandeirantes, Município de Porto Velho/RO, conforme consta do Processo Administrativo nº 016.002852/2025-29.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O imóvel objeto da presente doação foi avaliado previamente pelo órgão competente da Administração Municipal, tendo sido atribuído o valor de R$ 320.000,00 (trezentos e vinte mil reais), conforme Parecer Técnico de Avaliação Mercadológica, constante dos autos do processo administrativo que instrui esta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A doação de que trata esta Lei destina-se exclusivamente à construção, instalação e funcionamento da sede do Fórum Digital do Tribunal de Justiça do Estado de Rondônia no Distrito de União Bandeirantes, sendo vedada a utilização do imóvel para finalidade diversa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O donatário deverá iniciar a execução das obras de edificação no prazo máximo de 24 (vinte e quatro) meses, contados da lavratura da escritura pública de doação, devendo concluir e colocar em funcionamento o empreendimento no prazo máximo de 48 (quarenta e oito) meses, admitida prorrogação devidamente justificada, mediante ato formal do Poder Executivo Municipal.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A doação será formalizada por meio de escritura pública, precedida de Decreto Municipal, devendo constar, obrigatoriamente, cláusulas resolutivas, estabelecendo que o imóvel reverterá automaticamente ao patrimônio do Município de Porto Velho, independentemente de indenização, nas seguintes hipóteses:\nI - descumprimento dos prazos estabelecidos no art. 4º desta Lei;\nII - desvio da finalidade pública prevista no art. 3º desta Lei; e\nIII - paralisação injustificada das obras por período superior a 12 (doze) meses.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A reversão do imóvel ao patrimônio municipal, nos casos previstos nesta Lei, dar-se-á de pleno direito, mediante procedimento administrativo próprio, assegurado o contraditório e a ampla defesa.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias do Estado de Rondônia e do Tribunal de Justiça do Estado de Rondônia, não gerando ônus financeiro ao Município de Porto Velho.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 17/04/2026, às 15:03, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.411, de 17 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03409",
+   "short": "Lei 3409/2026",
+   "title": "Lei nº 3.409, de 17 de abril de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29112",
+   "first_law": "lei-2026-03409",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-20",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/29112/lei_no_3.409_de_17.04.2026.sanc.pdf",
+     "sha256": "99b7e0e52d05d300f742dd24553871edac320618a3ba69cf24e35ef0bb6d0921",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.409, DE 17 DE ABRIL DE 2026.\nDenomina Rua Desembargador Darci Ferreira a atual Rua Tabajara, no trecho compreendido entre a Avenida Lauro Sodré e a Rua Major Amarante, no Município de Porto Velho, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Desembargador Darci Ferreira a atual Rua Tabajara, no trecho compreendido entre a Avenida Lauro Sodré e a Rua Major Amarante, no Município de Porto Velho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Compete ao Poder Executivo Municipal providenciar:\nI - a adequação cadastral do logradouro;\nII - a comunicação oficial aos órgãos e serviços públicos; e\nIII - a instalação da sinalização indicativa.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 5035/2026.\nAutoria: Vereador Gedeão Negreiros.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 17/04/2026, às 15:03, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.409, de 17 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03408",
+   "short": "Lei 3408/2026",
+   "title": "Lei nº 3.408, de 17 de abril de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29105",
+   "first_law": "lei-2026-03408",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-20",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/29105/lei_no_3.408_de_17.04.2026.sanc.pdf",
+     "sha256": "26dcdfcf09b3f3844b008d12e80ccd4a432d4b3111048d886a8375f0365dd1d6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.408, DE 17 DE ABRIL DE 2026.\nDenomina Rua Desembargador Francisco César Soares Montenegro a atual Rua José Camacho, no trecho compreendido entre a Avenida Lauro Sodré e a Rua Major Amarante, no Município de Porto Velho, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Desembargador Francisco César Soares Montenegro a atual Rua José Camacho, no trecho compreendido entre a Avenida Lauro Sodré e a Rua Major Amarante, no Município de Porto Velho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo Municipal providenciará:\nI - a atualização dos registros oficiais do Município;\nII - a comunicação aos órgãos públicos e concessionárias; e\nIII - a implantação da sinalização viária correspondente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 5034/2026.\nAutoria: Vereador Gedeão Negreiros.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 17/04/2026, às 15:03, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.408, de 17 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-01056",
+   "short": "LC 1056/2026",
+   "title": "Lei Complementar nº 1.056, de 17 de abril de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29110",
+   "first_law": "lc-2026-01056",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-20",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/29110/lei_comp._no_1.056_de_17.04.2026.sanc.pdf",
+     "sha256": "3a4b0ddc96a6f4bf0564899a2943bf68ba13c35647bd2996c76a34d1b22ef0f7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 1.056, DE 17 DE ABRIL DE 2026.\nAcrescenta o Capítulo VI-A, com os arts. 124-A e 124-B, à Lei Complementar nº 385, de 1º de julho de 2010, para dispor sobre a atuação do servidor público municipal em ações de capacitação institucional.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar nº 385, de 1º de julho de 2010, passa a vigorar com as seguintes alterações:\n\"CAPÍTULO VI-A DA ATUAÇÃO DO SERVIDOR EM AÇÕES DE FORMAÇÃO E CAPACITAÇÃO INSTITUCIONAL (NR)\n"
+      },
+      "art-0124-a": {
+       "label": "Art. 124-A",
+       "kind": "article",
+       "text": "Art. 124-A. O servidor público do Município de Porto Velho poderá atuar como docente, instrutor, palestrante ou ministrante de cursos, oficinas, seminários, colóquios e demais ações, de capacitação promovidas no âmbito da Administração Pública Municipal direta ou indireta, bem como por órgão ou entidade que mantenha termo de cooperação ou instrumento congênere com o Município de Porto Velho, na forma do regulamento. (NR)\n§ 1º A atuação de que trata o caput deste artigo refere-se a capacitações promovidas pela unidade oficial de capacitação de servidores da Prefeitura do Município de Porto Velho e dependerá de autorização prévia da chefia imediata do servidor e do gestor da respectiva unidade administrativa de lotação e homologada pela Secretaria Municipal de Administração (SEMAD). (NR)\n§ 2º O exercício das atividades previstas neste artigo não caracteriza desvio de função nem acumulação indevida de cargos, desde que observadas as disposições desta Lei Complementar. (NR)\n"
+      },
+      "art-0124-b": {
+       "label": "Art. 124-B",
+       "kind": "article",
+       "text": "Art. 124-B. O servidor que comprovar a atuação nas ações de capacitação previstas no art.\n124-A fará jus à concessão de 1 (um) dia de folga a cada 6 (seis) horas de efetiva atuação, ocorridas em dia de expediente, mediante comprovação formal da atividade desempenhada, na forma do regulamento, não podendo ser acumulada para fins de conversão em pecúnia.\n(NR)\n§ 1º Para fins do disposto neste artigo, considera-se efetiva atuação o tempo dedicado à execução da atividade principal, acrescido de 4 (quatro) horas destinadas às atividades de organização e planejamento pedagógico previamente realizadas. (NR)\n§ 2º As folgas deverão ser usufruídas dentro do prazo de 12 (doze) meses da data em que a atividade for realizada, a partir da conclusão da ação de capacitação, observada a conveniência do serviço. (NR)\n§ 3º Para fins de concessão da folga prevista no caput deste artigo, será admitido o cômputo conjunto das horas comprovadas em mais de uma ação de capacitação, desde que regularmente certificadas, vedado o aproveitamento de frações de horas remanescentes que não alcancem o quantitativo mínimo exigido para a concessão do benefício. (NR)\n§ 4º Os dias em que o servidor atuar na forma do Art. 124-A desta Lei Complementar, bem como as respectivas folgas concedidas conforme o caput deste artigo, serão considerados para todos efeitos como efetivo exercício. (NR)\n§ 5º A declaração referente as folgas que o servidor faz jus deverá ser emitida pela Secretaria Municipal de Administração (SEMAD), órgão responsável pela unidade de capacitação de servidores do Município de Porto Velho ou a que vier lhe substituir. (NR)\"\nArt. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 17/04/2026, às 15:03, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 1.056, de 17 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03401",
+   "short": "Lei 3401/2026",
+   "title": "Lei nº 3.401, de 6 de abril de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/29097",
+   "first_law": "lei-2026-03401",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-16",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/29097/lei_no3.401_de_06.04.2026.promulgada.pdf",
+     "sha256": "40adf71592b1cc1384d6ef4e601f2db36c5ceda69e07bc9b3a149c9aad498608",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.401 DE 06 DE ABRIL DE 2026.\n\"Dispõe sobre a obrigatoriedade da fixação de móveis em ambientes frequentados por crianças em estabelecimentos de ensino e espaços de uso infantil no Município de Porto Velho. \" FAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador FRANCISCO GEDEÃO BESSA HOLANDA DE NEGREIROS, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nL E I:\n"
+      },
+      "art-0001": {
+       "label": "Art.1°",
+       "kind": "article",
+       "text": "Art.1° Ficam os estabelecimentos de ensino públicos e privados, creches, brinquedotecas e demais ambientes de uso coletivo destinados a crianças, obrigados a fixar de forma segura e permanente os móveis que possam oferecer risco de tombamento, tais como armários, estantes, prateleiras, cômodas, penteadeiras e similares.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os responsáveis pelos estabelecimentos deverão assegurar que a instalação e fixação dos móveis seja feita de acordo com normas técnicas de segurança, garantindo a estabilidade e prevenindo acidentes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O descumprimento desta Lei acarretará sanções a serem definidas em regulamento expedido pelo Poder Executivo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo regulamentará a presente Lei, se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 06 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.401, de 6 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03399",
+   "short": "Lei 3399/2026",
+   "title": "Lei nº 3.399, de 19 de março de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28982",
+   "first_law": "lei-2026-03399",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-20",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/28982/lei_no_3.399_de_19.03.2026.pdf",
+     "sha256": "25ff29f053e8bf1641dab7ccb54a5bafed413f6ffbb67e5230b0660fbc663706",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.399, DE 19 DE MARÇO DE 2026.\nDispõe sobre a desafetação de imóvel público municipal destinado a equipamento comunitário, convertendo-o em bem dominical para fins de implantação de empreendimento habitacional de interesse social no âmbito do Programa Minha Casa, Minha Vida - Modalidade FAR, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica desafetado o imóvel público municipal localizado no Lote nº 458, Quadra nº 641 Loteamento Tropical, com área total de 27.778,52 m², registrado sob a Matrícula nº 10.907, anteriormente classificado como área de equipamento comunitário, convertendo-se sua natureza jurídica para bem dominical, nos termos do art. 99, inciso III, do Código Civil (Lei nº 10.406/2002).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A área de que trata o art. 1º desta Lei destina-se à implantação de empreendimento habitacional de interesse social, no âmbito do Programa Minha Casa, Minha Vida - Modalidade FAR, instituído pela Portaria MCID nº 488, de 19 de maio de 2025.\nParágrafo único. O empreendimento enquadra-se na Faixa 1 do Programa Minha Casa, Minha Vida, conforme o art. 6º, inciso I, da Lei Federal nº 14.620, de 13 de julho de 2023, que define como beneficiárias famílias com renda mensal de até R$ 2.850,00 (dois mil oitocentos e cinquenta reais), priorizando aquelas:\nI - chefiadas por mulheres;\nII - com pessoas idosas, com deficiência ou dependentes;\nIII - em situação de risco social ou ambiental; e\nIV - inscritas no Cadastro Único (CadÚnico) ou beneficiárias do Programa Bolsa Família (PBF).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A desafetação prevista nesta Lei tem por objetivo regularizar a destinação do imóvel para fins habitacionais, conferindo ao Município plena titularidade dominial e segurança jurídica necessária à contratação do empreendimento junto à Caixa Econômica Federal, conforme previsto no art. 7º da Portaria MCID nº 488/2025, que exige a comprovação da regularização dominial do terreno.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A presente desafetação não implica alienação do imóvel, mantendo-se a propriedade plena do Município de Porto Velho, e tem fundamento no interesse público e na função social da propriedade pública, em conformidade com o art. 91 da Lei Federal nº 14.133/2021, o art. 4º, inciso I, da Lei Federal nº 6.766/1979, e o art. 95 da Lei Complementar Municipal nº 648/2017 (Plano Diretor Municipal).\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O imóvel desafetado por esta Lei será vinculado administrativamente à Secretaria Municipal de Desenvolvimento da Cidade - SEMDEC, para os fins específicos de execução e acompanhamento do empreendimento habitacional de interesse social, no âmbito da política municipal de habitação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A SEMDEC adotará as medidas necessárias à atualização cadastral e registral da área, junto aos órgãos competentes, e à emissão do Termo de Anuência Municipal, conforme modelo constante do Anexo II da Portaria MCID nº 488/2025, para instruir o processo de contratação junto à Caixa Econômica Federal.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 20/03/2026, às 09:06, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.399, de 19 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03398",
+   "short": "Lei 3398/2026",
+   "title": "Lei nº 3.398, de 19 de março de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28981",
+   "first_law": "lei-2026-03398",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-20",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/28981/lei_no_3.398_de_19.03.2026.pdf",
+     "sha256": "b00dffa23a3bef49f9ceb75f47ed8e76a8580038e8cfcafc094013a32f52f710",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.398, DE 19 DE MARÇO DE 2026.\nDispõe sobre a desafetação de imóvel público municipal destinado a equipamento comunitário, convertendo-o em bem dominical para fins de implantação de empreendimento habitacional de interesse social no âmbito do Programa Minha Casa, Minha Vida - Modalidade FAR, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica desafetado o imóvel público municipal localizado no Lote nº 1748, Quadra nº 616 - Loteamento Tropical, com área total de 22.327,90 m², registrado sob a Matrícula nº 10.224 (ID: 0233616), anteriormente classificado como área de equipamento comunitário, convertendo-se sua natureza jurídica para bem dominical, nos termos do Art. 99, inciso III, do Código Civil (Lei nº 10.406/2002).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A área de que trata o Art. 1º desta Lei destina-se à implantação de empreendimento habitacional de interesse social, no âmbito do Programa Minha Casa, Minha Vida - Modalidade FAR, instituído pela Portaria MCID nº 488, de 19 de maio de 2025 (ID: 0070259).\nParágrafo único. O empreendimento enquadra-se na Faixa 1 do Programa Minha Casa, Minha Vida, conforme o Art. 6º, Inc. I, da Lei Federal nº 14.620, de 13 de julho de 2023, que define como beneficiárias famílias com renda mensal de até R$ 2.850,00 (dois mil oitocentos e cinquenta reais), priorizando aquelas:\nI - chefiadas por mulheres;\nII - com pessoas idosas, com deficiência ou dependentes;\nIII - em situação de risco social ou ambiental; e\nIV - inscritas no Cadastro Único (CadÚnico) ou beneficiárias do Programa Bolsa Família (PBF).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A desafetação prevista nesta Lei tem por objetivo regularizar a destinação do imóvel para fins habitacionais, conferindo ao Município plena titularidade dominial e segurança jurídica necessária à contratação do empreendimento junto à Caixa Econômica Federal, conforme previsto no Art. 7º da Portaria MCID nº 488/2025, que exige a comprovação da regularização dominial do terreno.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A presente desafetação não implica alienação do imóvel, mantendo-se a propriedade plena do Município de Porto Velho, e tem fundamento no interesse público e na função social da propriedade pública, em conformidade com o Art. 91 da Lei Federal nº 14.133 de 1º de abril de 2021, o Art. 4º, Inc. I, da Lei Federal nº 6.766 de 19 de dezembro de 1979, e o Art. 95 da Lei Complementar nº 648 de 06 de janeiro de 2017 (Plano Diretor Municipal).\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O imóvel desafetado por esta Lei será vinculado administrativamente à Secretaria Municipal de Desenvolvimento da Cidade - SEMDEC, para os fins específicos de execução e acompanhamento do empreendimento habitacional de interesse social, no âmbito da política municipal de habitação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A SEMDEC adotará as medidas necessárias à atualização cadastral e registral da área, junto aos órgãos competentes, e à emissão do Termo de Anuência Municipal, conforme modelo constante do Anexo II da Portaria MCID nº 488/2025, para instruir o processo de contratação junto à Caixa Econômica Federal.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Fazem partes integrantes deste Decreto:\nI - Anexo I: MEMORIAL DESCRITIVO DO NÚCLEO URBANO; e\nII - Anexo II: PLANTA GRÁFICA.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Este Decreto entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito ANEXO I MEMORIAL DESCRITIVO DO NÚCLEO URBANO\nI - IDENTIFICAÇÃO - Município: Porto Velho/RO - Matrícula nº: 10.224 - Lote nº: 1748 - Área (m²): 22.327,90 - Perímetro (m): 672,12\nII - DESCRIÇÃO Inicia-se a descrição do perímetro no vértice P-01, georreferenciado no Sistema Geodésico Brasileiro, Datum SIRGAS2000, Meridiano Central 63°W, de coordenadas N 9.025.015,65 m e E 403.513,13 m; deste, segue confrontando com o Lote 616 - Área Verde, com azimute de 180°06'08\", por uma distância de 151,53 m, até o vértice P-02, de coordenadas N 9.024.864,12 m e E 403.512,86 m. Deste, segue confrontando com a Área Verde-04, com azimute de 161°44'31\", por uma distância de 9,49 m, até o vértice P-03, de coordenadas N 9.024.855,11 m e E 403.515,83 m; segue ainda confrontando com a Área Verde-04, com azimute de 143°22'54\", por uma distância de 48,54 m, até o vértice P-04, de coordenadas N 9.024.816,15 m e E 403.544,79 m. Deste, segue confrontando com a Rua dos Flamingos, com azimute de 278°22'54\", por uma distância de 4,24 m, até o vértice P-05, de coordenadas N 9.024.816,76 m e E 403.540,59 m; segue confrontando com a Rua dos Flamingos, com azimute de 233°22'54\", por uma distância de 66,00 m, até o vértice P-06, de coordenadas N 9.024.777,40 m e E 403.487,62 m. Deste, segue confrontando com a Rua dos Flamingos, com azimute de 278°22'54\", por uma distância de 4,24 m, até o vértice P-07, de coordenadas N 9.024.778,02 m e E 403.483,42 m; segue confrontando com a Rua Maldonado, com azimute de 323°22'54\", por uma distância de 215,67 m, até o vértice P-08, de coordenadas N 9.024.951,12 m e E 403.354,77 m. Deste, segue confrontando com a Rua Maldonado, com azimute de 16°05'25\", por uma distância de 3,64 m, até o vértice P-09, de coordenadas N 9.024.954,61 m e E 403.355,78 m; por fim, segue confrontando com a Rua Calopsita, com azimute de 68°47'57\", por uma distância de 168,77 m, até o vértice P-01, ponto inicial da descrição, perfazendo o perímetro total de 672,12 m.\nANEXO II PLANTA GRÁFICA Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 20/03/2026, às 09:06, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.398, de 19 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-01050",
+   "short": "LC 1050/2026",
+   "title": "Lei Complementar nº 1.050, de 5 de março de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28930",
+   "first_law": "lc-2026-01050",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-06",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/28930/lei_complementar_no_1.050_de_05.03.2026.pdf",
+     "sha256": "d65e38a499cdacd04cf68b516f3349c806c705bf8107f4fb1918c9f475741ff6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 1.050, DE 05 DE MARÇO DE 2026.\nCria e regulamenta o funcionamento do conselho municipal de segurança alimentar e nutricional de Porto Velho-COMSEAN-PVH, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado o Conselho Municipal de Segurança Alimentar e Nutricional de Porto Velho - COMSEAN - PVH, com caráter consultivo e propositivo, e deliberativo na administração dos recursos do Fundo Municipal de Segurança Alimentar e Nutricional, constituindo-se em espaço de articulação entre o governo municipal e a sociedade civil para formulação de diretrizes para políticas e ações na área da segurança alimentar e nutricional, sendo vinculado à Secretaria Municipal de Inclusão Assistência Social - SEMIAS.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Cabe ao Conselho Municipal de Segurança Alimentar e Nutricional de Porto Velho - COMSEAN-PVH estabelecer diálogo permanente entre a Administração Municipal e as organizações sociais nela representadas, com o objetivo de assessorar a Prefeitura do Município de Porto Velho na formulação de políticas públicas e na definição de diretrizes e prioridades que visem a garantia do direito humano à alimentação e nutrição.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Compete ao Conselho Municipal de Segurança Alimentar e Nutricional de Porto Velho - COMSEAN-PVH propor e pronunciar-se sobre:\nI - as diretrizes da política municipal de segurança alimentar e nutricional, a serem implementadas pela Administração Pública;\nII - os projetos e ações prioritárias da política municipal de segurança alimentar e nutricional, a serem incluídos, anualmente, na lei de diretrizes orçamentárias e no orçamento do município de Porto Velho;\nIII - as formas de articular e mobilizar a sociedade civil organizada, para implementação de ações voltadas para o combate às causas da miséria e da fome, junto à política municipal de segurança alimentar e nutricional, indicando prioridades;\nIV - a realização de estudos que fundamentam as propostas ligadas à segurança alimentar e nutricional;\nV - a organização e implementação da Conferência Municipal de Segurança Alimentar e Nutricional;\nVI - a elaboração, aprovação e gerenciamento do Plano de Ação da política municipal de segurança alimentar e nutricional, interagindo com as propostas do Fórum Municipal de Segurança Alimentar e Nutricional de Porto Velho;\nVII - contribuir na integração da política municipal conjuntamente com os programas de combate à fome e segurança alimentar, instituído pelos governos Estadual e Federal; e\nVIII - criar câmaras temáticas para acompanhamento permanente de assuntos fundamentais na área de segurança alimentar e nutricional, e no desenvolvimento sustentável.\nParágrafo único. Compete também ao Conselho Municipal de Segurança Alimentar e Nutricional de Porto Velho - COMSEAN-PVH estabelecer relações de cooperação com os conselhos municipais de segurança alimentar e nutricional de municípios da região, o Conselho Estadual de Segurança Alimentar e Nutricional do Estado de Rondônia e o Conselho Nacional de Segurança Alimentar e Nutricional - CONSEA.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Conselho Municipal de Segurança Alimentar e Nutricional de Porto Velho - COMSEAN-PVH será composto por 12 (doze) membros titulares e igual número de suplentes, nomeados por ato do Prefeito Municipal, na seguinte proporção:\nI - 04 (quatro) membros do Poder Público Municipal, sendo:\na) 01 (um) representante da Secretaria Municipal de Inclusão e Assistência Social - SEMIAS;\nb) 01 (um) representante da Secretaria Municipal de Educação - SEMED;\nc) 01 (um) representante da Secretaria Municipal de Agricultura, Pecuária e Abastecimento - SEMAGRIC;\nd) 01 (um) representante da Secretaria Municipal de Saúde - SEMUSA.\nII - 08 (oito) membros representantes da sociedade civil organizada, eleitos em Fórum Eleitoral, coordenado pelo COMSEAN, onde será criada uma Comissão responsável por sua realização. Sendo a Comissão composta pelos representantes governamentais e representantes das Organizações da Sociedade Civil Organizada que não concorrerão a reeleição.\n§ 1º São requisitos necessários para a escolha dos membros representantes da sociedade civil organizada de que trata o inciso II deste artigo:\nI - ser do segmento de: movimento sindical, associações comunitárias e de classes, instituições religiosas, movimentos populares, dentre outros;\nII - estar devidamente regularizada de acordo com a legislação vigente; e\nIII - ter efetiva atuação no Município na área de alimentação, nutrição e educação alimentar.\n§ 2º Os membros suplentes substituirão os titulares em seus impedimentos nas reuniões do COMSEAN-PVH, e de suas Câmaras Temáticas, com direito a voz e voto.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A Estrutura Organizacional do COMSEAN-PVH é constituída de:\nI - presidência;\nII - vice-Presidência;\nIII - plenário; e\nIV - secretaria - executiva.\n§ 1º O COMSEAN-PVH será presidido, a cada dois anos, por um (a) representante da Sociedade Civil Organizada-OSCs, escolhido por seus pares, na reunião de posse dos conselheiros, para um mandato de 02 (dois) anos, permitida uma recondução por igual período.\n§ 2º Presidente e Vice-presidente serão representantes da sociedade civil organizada e os demais cargo da Diretoria serão destinados aos representantes governamentais.\n§ 3º Os membros serão indicados pelos seus respectivos segmentos e serão substituídos por ato do Prefeito Municipal nas seguintes situações:\nI - por solicitação da Mesa Diretora do Conselho, quando deixarem de comparecer, sem motivo justificado, a 3 (três) reuniões consecutivas ou 6 (seis) intercaladas, em um período de 12 (doze) meses;\nII - por desvinculação do órgão representado; ou\nIII - por conduta incompatível com a função de conselheiro, devidamente comprovada.\n§ 4º Cada membro do COMSEAN-PVH terá direito a um único voto em plenário. O Presidente terá, além do voto comum, o de qualidade.\n§ 5º A função de membro do Conselho não será remunerada direta ou indiretamente pelo Município, sendo considerada como relevante serviço público.\n§ 6º O Plenário será o órgão de deliberação máxima do COMSEAN- PVH e se reunirá ordinariamente, no mínimo, uma vez ao mês e extraordinariamente quando convocado pelo seu Presidente ou por requerimento da maioria de seus membros.\n§ 7º A Secretaria-Executiva será responsável pela execução das atividades administrativas, conforme dispuser o Regimento Interno.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Conselho Municipal de Segurança Alimentar e Nutricional de Porto Velho - COMSEAN-PVH criará Grupos de Trabalhos ou Comissões que prepararão as propostas a serem por ele apreciadas.\n§ 1º As câmaras temáticas serão compostas por conselheiros (as) designados(as) pelo plenário do COMSEAN-PVH, observadas as condições estabelecidas no seu regimento interno.\n§ 2º Na fase de elaboração das propostas a serem submetidas ao plenário do COMSEAN-PVH as câmaras temáticas poderão convidar representantes de entidades da sociedade civil, de órgãos e entidades públicas e técnicas afeitas aos temas nelas em estudo.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Poder Executivo, por intermédio da Secretaria Municipal de Inclusão e Assistência Social - SEMIAS, dará suporte técnico, administrativo e financeiro necessários ao funcionamento do COMSEAN-PVH, inclusive no tocante a instalação, equipamentos e recursos humanos.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Conselho Municipal de Segurança Alimentar e Nutricional COMSEAN-PVH, do município de Porto Velho elaborará o seu regimento interno em até sessenta dias, a contar da data de sua instalação.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Fica instituído o Fundo Municipal de Segurança Alimentar e Nutricional de Porto Velho, com a finalidade de apoiar, com recursos financeiros, a realização de trabalhos, pesquisas projetos e Conferências Municipais de Segurança Alimentar e Nutricional, voltados ao desenvolvimento de segurança alimentar e do combate à fome, tendo como gestor o titular da Secretaria Municipal de Inclusão e Assistência Social - SEMIAS.\n§ 1º Constituirão receitas do Fundo Municipal de Segurança Alimentar e Nutricional de Porto Velho:\nI - doações e legados;\nII - dotações orçamentárias;\nIII - auxílios, subvenções e contribuições de entidades públicas e privadas;\nIV - rendimentos de depósitos bancários e operações financeiras; e\nV - outras receitas que a ele possam ser legalmente incorporadas.\n§ 2º Os recursos do Fundo serão movimentados em conta mantida em instituição bancária oficial e serão utilizados pelo COMSEAN-PVH para custear as atividades definidas no art. 3º desta Lei Complementar, mediante plano de aplicação.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Fica criada a Conferência Municipal de Segurança Alimentar e Nutricional de Porto Velho, sendo esta a instância superior de definição de propostas de ações no âmbito da Segurança Alimentar e Nutricional, e contará com ampla articulação e participação da sociedade civil de Porto Velho.\nI - a realização da Conferência Municipal será a cada dois anos, em consonância com as orientações e deliberações do CONSEA Nacional; e\nII - referida conferência será convocada por Decreto, emitido pelo Prefeito do Município de Porto Velho, e realizada pelo COMSEAN-PVH.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Ficam revogadas as Leis Complementares nº 286, de 29 de junho de 2007 e a nº 406, de 27 de dezembro de 2010.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 1.050, de 5 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03371",
+   "short": "Lei 3371/2026",
+   "title": "Lei nº 3.371, de 5 de janeiro de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28758",
+   "first_law": "lei-2026-03371",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-06",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/28758/lei_no_3.371_de_05_.01._2026.sei.pdf",
+     "sha256": "1a70f53e4dfb3919425f3f1a45be7bc95963e167b887ac69b3874bfd6ebc809c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.371, DE 05 DE JANEIRO DE 2026.\nDispõe sobre a vedação ao acorrentamento e ao confinamento inadequado de cães e gatos no Município de Porto Velho, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica proibido, no âmbito do Município de Porto Velho, o confinamento, acorrentamento ou alojamento inadequado de cães e gatos que restrinja sua liberdade de locomoção, saúde ou bem-estar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Para fins desta Lei, considera-se:\nI - Confinamento: prender, cercar ou isolar indevidamente cão ou gato, impedindo sua locomoção e privando-o de sua liberdade ou necessidades básicas;\nII - Acorrentamento: qualquer meio de restrição à liberdade de locomoção de cão ou gato, que não lhe forneça espaço suficiente para movimentação privando-o das suas necessidades, ou ainda, que lhe ofereça risco de vida, inclusive o enforcamento;\nIII - Alojamento inadequado: qualquer alojamento que ofereça risco a vida e a saúde do animal e não atendam às dimensões adequadas ao seu tamanho e porte, ou qualquer condição que desrespeite às normas e condições de bem-estar animal;\nIV - Restrição à liberdade de locomoção: qualquer meio de aprisionamento permanente ou rotineiro do animal a um objeto estacionário períodos contínuos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Nos casos de impossibilidade temporária por falta de outro meio de contenção, o animal poderá ser preso a uma corrente do tipo \"vaivém\", que proporcione espaço suficiente para se movimentar de acordo com suas necessidades.\n§ 1º O aprisionamento de que trata o caput deste artigo, deverá:\na) Ser temporário;\nb) Manter o animal abrigado ao sol, chuva, calor ou frio excessivo;\nc) Ser disponibilizado espaço para que o animal possa se movimentar;\nd) Contar com disponibilidade de alimentação e água limpa;\ne) Asseio e conservação de higiene do alojamento e do próprio animal;\nf) Restrição de contato com outros animais agressivos ou portadores de doenças.\n§ 2º Para o acorrentamento que trata o disposto neste artigo:\na) É vedado uso de coleiras, enforcados pontiagudos ou não, que envolvam o pescoço do animal;\nb) É vedado o uso de cadeados para fechamento da coleira;\nc) Somente poderão ser utilizadas coleiras do tipo \"peitoral\", compatível com seu tamanho e porte, que envolva o tronco do animal e não o submeta a riscos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O descumprimento às condições estabelecidas nesta lei configura maus-tratos aos animais ensejando a aplicação de:\nI - Multa no valor de 100 (cem) UPF's;\nII - Multa no valor de 1000 (mil) UPF's e da perda da tutela do animal, em caso de reincidência.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As sanções previstas nesta Lei aplicam-se sem prejuízo das penalidades administrativas, cíveis e criminais previstas na legislação federal, estadual e municipal.\nParágrafo único. A definição dos órgãos responsáveis pela fiscalização e aplicação das penalidades será estabelecida por ato do Poder Executivo, podendo ser firmadas parcerias ou convênios com entidades públicas ou privadas, nos termos da legislação vigente.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Município poderá desenvolver ações de conscientização e educação voltadas à proteção e ao bem-estar de animais domésticos, observada a conveniência administrativa e a disponibilidade orçamentária.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O eventual custeio de ações decorrentes desta Lei dependerá de previsão em dotação orçamentária própria e será disciplinado por regulamentação do Poder Executivo, se necessário.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4830/2025.\nAutoria: Vereador Breno Mendes.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 06/01/2026, às 09:45, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.371, de 5 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03370",
+   "short": "Lei 3370/2026",
+   "title": "Lei nº 3.370, de 5 de janeiro de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28757",
+   "first_law": "lei-2026-03370",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-06",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/28757/lei_no_3.370_de_05_.01._2026.sei.pdf",
+     "sha256": "583ebab86f576b3bb517444d3cf589ee1198f39fcf503ce69520bc63a454f376",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.370, DE 05 DE JANEIRO DE 2026.\nAltera a Lei Municipal nº 2.505, de 04 de abril de 2018, que estabelece normas para o serviço de transporte individual de passageiros em táxi no Município de Porto Velho, a fim de modernizar o sistema de autorizações, reduzir burocracias e atualizar regras operacionais.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam suprimidos o inciso III do art. 13, o inciso II do art. 19 e o art. 20 da Lei Municipal nº 2.505, de 04 de abril de 2018.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º VETADO.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação revogando-se as disposições em contrário.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4957/2025.\nAutoria: Vereador Dr. Breno Mendes.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 06/01/2026, às 09:45, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.370, de 5 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03369",
+   "short": "Lei 3369/2026",
+   "title": "Lei nº 3.369, de 5 de janeiro de 2026",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28756",
+   "first_law": "lei-2026-03369",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-06",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2026/28756/lei_no_3.369_de_05.01.2026_sei.pdf",
+     "sha256": "42687b8464bdfb9752ba72f24ffa85d09d7d9766654b37d721588cb2a29ad2f8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.369, DE 05 DE JANEIRO DE 2026.\nInstitui a Semana Municipal de prevenção às Doenças Sexualmente Transmissíveis (DSTs), no Município de Porto Velho, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no calendário oficial do Município de Porto Velho, a Semana Municipal de Prevenção às Doenças Sexualmente Transmissíveis (DSTs), a ser realizada anualmente última semana do mês de agosto.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Municipal de Prevenção às DSTs tem por objetivo:\nI - Promover a educação em saúde e a conscientização da população, em especial de adolescentes e jovens, sobre os riscos, formas de transmissão, prevenção e tratamento das DSTs;\nII - Estimular o uso de preservativos e a realização de exames periódicos;\nIII - Reduzir o preconceito e a desinformação relacionados às DSTs, especialmente o HIV/AIDS;\nIV - Fomentar o debate sobre sexualidade de forma ética, respeitosa, científica e inclusiva.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º VETADO.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As ações previstas nesta Lei serão organizadas pela Secretaria Municipal de Saúde (SEMUSA), em parceria com a Secretaria Municipal de Educação (SEMED), podendo contar com o apoio de universidades, entidades civis, conselhos municipais, ONGs e instituições religiosas ou comunitárias.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º VETADO.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4864/2025.\nAutoria: Vereador Dr. Macário Barros.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 06/01/2026, às 09:45, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.369, de 5 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03367",
+   "short": "Lei 3367/2025",
+   "title": "Lei nº 3.367, de 26 de dezembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28731",
+   "first_law": "lei-2025-03367",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-29",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28731/lei__no3.367_de_26.12.2025_san.expressa.pdf",
+     "sha256": "9a496f7a3e6b191ebc9ebaafcb1d86947b798e9457e06dcb3f84e05fa5adcb41",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.367, DE 26 DE DEZEMBRO DE 2025.\nInstitui o Processo de Seleção por Competência para atuação no Cargo em Comissão de Diretor e Vice-Diretor das Unidades Escolares da Educação Básica da Rede Municipal de Educação de Porto Velho, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O provimento do cargo comissionado de Diretor e Vice-Diretor da Rede Municipal de Educação de Porto Velho, será de acordo com os critérios técnicos de Mérito e Desempenho, dar-se-á por processo seletivo e tem por finalidade aferir as habilidades gerenciais e atributos pessoais necessários ao exercício do cargo.\nParágrafo único. O processo de que trata o caput deste artigo, ocorrerá em 03 (três) etapas:\nI - Primeira Etapa de caráter eliminatório e classificatório, consiste em uma Prova Escrita para avaliar os conhecimentos essenciais à gestão escolar;\nII - Segunda Etapa de caráter classificatório, consiste em análise de títulos;\nIII - Terceira Etapa de caráter classificatório e eliminatório, entrega e apresentação do Plano de Ação do Gestor Escolar e aferição de conhecimentos, habilidades e atitudes do candidato em função de um perfil pré-estabelecido, em edital, pela Secretaria Municipal da Educação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para participar do Processo Seletivo, o candidato deverá elaborar e apresentar à Comissão de Entrevista um Plano de Ação da Gestão Escolar.\n§ 1º O Plano de Ação da Gestão Escolar deve contemplar as seguintes dimensões: Político Institucional, Administrativa e Financeira, Pessoal Relacional e Pedagógica, com ênfase na permanência, melhoria da aprendizagem dos estudantes e melhoria do IDEB.\n§ 2º A apresentação do Plano de Ação da Gestão Escolar deverá ocorrer na data e horário estabelecidos em edital. Além disso, o Plano de Gestão apresentado será utilizado como critério de avaliação da Gestão no caso de o candidato ser nomeado.\n§ 3º Todas as Unidades Escolares da Rede Municipal de Educação Porto Velho, conforme descrito em edital, estarão aptas a receber inscrições para o cargo de Gestor Escolar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para desenvolver o Processo de Seleção de Gestores Escolares a Secretaria Municipal de Educação, constituirá 2 (duas) comissões sendo:\nI - Comissão de Acompanhamento do Processo Seletivo que será composta por:\na) 01 servidor da Assessoria do Gabinete do Secretário/SEMED;\nb) 01 servidor da Assessoria Técnica da SEMED;\nc) 02 servidores do Departamento de Políticas Educacionais da SEMED;\nd) 01 servidor da Secretaria Geral de Governo;\nII - Comissão de Entrevista do Processo Seletivo que será composta:\na) 01 representante do gabinete da SEMED;\nb) 01 representante da Assessoria Técnica da SEMED;\nc) 01 representante do Departamento de Políticas Educacionais da SEMED;\nd) 01 representante do Departamento de Gestão de Pessoa da SEMED;\ne) 01 representante da Secretaria Geral de Governo.\nParágrafo único. As comissões poderão criar equipes de apoio para auxiliar na execução do Processo Seletivo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O processo de seleção será regido por edital, que especificará conteúdos e estratégias a serem utilizadas em cada etapa do processo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Poderão participar do processo para provimento do cargo em comissão de Diretor e Vice-diretor, os profissionais efetivos da Secretaria Municipal de Educação que já tenham cumprido o estágio probatório e que estejam lotados em Unidades Escolares da Rede Municipal de Educação ou na sede SEMED;\na) Professores nível II com habilitação em Pedagogia;\nb) Professores nível II com habilitação em qualquer área de Licenciatura;\nc) Especialistas em Educação (supervisor e orientador);\nd) Monitores de Ensino com Licenciatura Plena em Pedagogia ou em outra área da Educação.\nParágrafo único. Não poderão participar do processo seletivo, servidores com laudos de readaptação, com redução de carga horária, de licença médica e servidores cedidos a outros órgãos.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Os Diretores e Vice-Diretores em exercício nas Escolas Municipais da Rede Municipal de Educação, poderão participar do processo seletivo, desde que estejam adimplentes com as seguintes exigências:\nI - Projeto Político Pedagógico e Regimento Escolar devidamente aprovados e atualizados junto a SEMED;\nII - Conselho Escolar constituído e regularizado, exceto as escolas que não possuem Unidades Executora - Uex;\nIII - Regularização da Unidade Escolar junto ao Conselho Municipal de Educação de Porto Velho;\nIV - Nada consta expedido pelo Setor de Prestação de Contas da SEMED;\nV - Apresentem os todos documentos para inscrição ao cargo, exigidos no edital.\nParágrafo único. Não será permitido a participação no processo seletivo de candidato que tenha passado por um processo administrativo disciplinar e que tenha sido condenado à pena de suspensão ou de demissão.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º No ato da inscrição, todos os candidatos deverão se inscrever para o cargo de Gestor Escolar, informando até três unidades escolares as quais pretende ser gestor, desde que atendidos os critérios de elegibilidade definidos no edital.\n§ 1º Candidatos lotados na zona rural, só poderão optar por Unidades escolares rurais e candidatos lotados na zona urbana só poderão optar por Unidades escolares urbanas.\n§ 2º As preferências indicadas no ato da inscrição não têm caráter vinculante, mas serão consideradas na etapa de lotação, respeitada a ordem de classificação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Uma vez Iistados(as) os(as) candidatos(as) considerados(as) aptos(as) no processo seletivo, caberá ao(a) Secretário(a) Municipal de Educação a nomeação dos(as) candidatos(as) para os cargos de Diretor e Vice-Diretor das unidades escolares, em conformidade com o interesse da Administração Pública.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9°",
+       "kind": "article",
+       "text": "Art. 9° Na hipótese de não haver candidato(a) que preencha os requisitos mencionados nos artigos 5º, 6° e 7°, ou, se não houver candidato(a) aprovado(a) no processo seletivo, a Secretaria de Municipal de Educação poderá nomear um(a) diretor(a)e/ou vice-diretor(a) em caráter temporário, até a realização de novo processo seletivo, o qual deve ser deflagrado em prazo inferior a um ano da conclusão do anterior.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Após a nomeação pelo Chefe do Executivo Municipal, de todos os designados pelo Secretário Municipal de Educação para as Unidades Escolares, a Comissão de Acompanhamento do Processo Seletivo, organizará a posse dos Diretores e Vice-diretores que ocorrerá de forma unificada em local e data a ser definido no edital.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Os Gestores empossados assinarão um Termo de Compromisso e Responsabilidade contendo todas as atribuições do cargo que ocuparão.\nParágrafo único. Os Gestores empossados deverão assinar Termo de Compromisso para o cumprimento de metas, indicadores educacionais e de gestão, definidos pela Secretaria Municipal de Educação, devendo observar as especificidades de cada Unidade Escolar, comprometendo-se ainda com a elevação do índice de desempenho do IDEB e melhoria do fluxo escolar.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Após a nomeação e posse, os Gestores (Diretor e Vice-Diretor) deverão comprovar a conclusão de curso de especialização em Gestão Escolar, com carga horária mínima de 360 (trezentas e sessenta) horas, reconhecido pelo MEC. O respectivo título deverá ser apresentado ao Departamento de Gestão de Pessoas da SEMED no prazo de até dois anos contado da data da nomeação.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. A Gestão das unidades escolares será avaliada de forma contínua, sendo a cada ano realizada uma avaliação formal da gestão pelo Departamento responsável, que desenvolverá instrumentais específicos para essa finalidade.\nI - Serão observados os seguintes elementos para avaliação da Gestão:\na) Desenvolver e implementar, em colaboração com a equipe pedagógica da escola, projetos de inclusão escolar;\nb) Elaborar e implementar, em parceria com a equipe pedagógica da escola, projetos voltados à recuperação da aprendizagem dos alunos que enfrentam dificuldades;\nc) Evidenciar progressos na organização do espaço escolar;\nd) Apresentar boas práticas na gestão de recursos humanos, gestão de recursos financeiros e na prestação de contas dos recursos da escola;\ne) Respeitar a hierarquia entre a escola e a Secretaria Municipal de Educação, solicitando a autorização do titular da pasta da SEMED para qualquer investimento oriundo de emendas parlamentares, sejam elas estaduais ou municipais;\nf) Gerenciar a Unidade Escolar em conformidade com as atribuições e competências estabelecidas no Edital e no Termo de Compromisso e Responsabilidade do Gestor Escolar;\ng) Manter em mural exposto à comunidade os recursos recebidos e a Prestação de contas de todos os recursos executados pela Unidade Escolar;\nh) Comprovar avanços nos resultados da aprendizagem dos alunos, refletindo em avanços nas avaliações internas e externas;\ni) Cumprimento do Plano de Ação da Gestão Escolar apresentado na entrevista.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. A dispensa do(a) Diretor(a) ou Vice-Diretor(a) escolar, no exercício da função para a qual foi nomeado(a), poderá ocorrer, mediante processo administrativo, assegurados o contraditório e a ampla defesa, nas seguintes hipóteses:\n§ 1º Comprometimento da integridade pedagógica da unidade escolar, evidenciado por:\nI - descumprimento reiterado das diretrizes curriculares e normativas educacionais da Rede Municipal de Educação;\nII - descumprimento dos objetivos e metas pactuadas no Plano de Ação da Gestão Escolar apresentado na entrevista.\nIII. Gestão inadequada dos recursos financeiros, patrimoniais ou humanos da unidade escolar, incluindo:\na) negligência ou má-fé na utilização dos recursos públicos;\nb) ausência de prestação de contas ou prestação de contas irregular;\nc) assédio moral ou condutas incompatíveis com o serviço público.\nIV - Quebra de vínculo de confiança institucional ou comunitária, comprovada por:\na) denúncias formalmente apuradas de conduta antiética, discriminatória ou violenta;\nb) conflito permanente com o corpo docente, discente ou comunidade escolar, que comprometa o ambiente institucional;\nc) falta grave no cumprimento de suas atribuições administrativas ou pedagógicas.\nV - baixo desempenho continuado da unidade escolar sob sua gestão, nas avaliações internas e externas não justificado por fatores externos e sem a apresentação de plano de ação corretivo aprovado pela SEMED;\nVI - insubordinação hierárquica.\n§ 2º O/A Secretário/a Municipal de Educação nomeará, por portaria, comissão técnica para apuração da infração, a qual:\nI - notificará o gestor para apresentar defesa escrita, no prazo de 05 (cinco) dias úteis;\nII - analisará a defesa e poderá ouvir o gestor e eventuais testemunhas, no prazo máximo de 20 (vinte) dias;\nIII - elaborará relatório, com base em documentos comprobatórios, nas oitivas, dados de monitoramento e escuta qualificada da comunidade escolar, com o resumo dos fatos e provas, enquadramento legal da infração e a proposta da dispensa do gestor ou arquivamento, no prazo de 05 (cinco) dias úteis;\nIV - o relatório será remetido ao Diretor(a) Executivo da Diretoria de Políticas Educacionais que decidirá pela dispensa ou não do gestor, no prazo de 05 (cinco) dias;\nV - da decisão de dispensa, caberá recurso, no prazo de 05 (cinco) dias úteis, ao Secretário Municipal de Educação;\nVI - em caso de dispensa, o Secretário Municipal de Educação solicitará a exoneração do gestor ao Chefe do Poder Executivo.\n§ 3º A reincidência em qualquer das situações acima ensejará o impedimento de participação em novos processos seletivos para a função de direção ou vice direção escolar pelo prazo de 02 (dois) anos.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. A permanência no cargo está condicionada à manutenção dos critérios de desempenho e conduta previstos nesta Lei e no edital, bem como nas normas complementares estabelecidas pela Secretaria de Municipal de Educação.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. No ato da posse, o(a) empossado(a) firmará Termo de Compromisso, contendo as responsabilidades próprias do cargo e as boas práticas de gestão educacional que deverão orientar o exercício de suas atribuições.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. A Secretaria Municipal de Educação deverá regulamentar esta Lei.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4981/2025.\nAutoria: Vereador Gedeão Negreiros e Vereador Dr. Breno Mendes.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 26/12/2025, às 20:35, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.367, de 26 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-01048",
+   "short": "LC 1048/2025",
+   "title": "Lei Complementar nº 1.048, de 26 de dezembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28750",
+   "first_law": "lc-2025-01048",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-29",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28750/ei_comp._no1.048_de_26.12.2025.sei.pdf",
+     "sha256": "9869246bad4ec5f081c6ebbd38c45f0410532b6fae48dbb177575dfdccafd181",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 1.048. DE 26 DE DEZEMBRO DE 2025.\nDispõe sobre o Programa de Estímulo à Regularização Fiscal de Contribuintes do Município de Porto Velho - REFIS MUNICIPAL 2026, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa de Estímulo a Regularização Fiscal de Contribuintes - REFIS MUNICIPAL 2026, com o objetivo de promover a regularização dos débitos de natureza tributária ou não tributária, cujo vencimento tenha ocorrido até 31 de dezembro de 2024, sem prejuízo do previsto no § 2º deste artigo.\n§ 1º A regularização de que trata o caput deste artigo será promovida mediante a concessão de benefício fiscal sobre créditos, inscritos ou não em dívida ativa, com ou sem exigibilidade suspensa, ajuizados ou a ajuizar, com ou sem protesto extrajudicial, relativo à anistia:\nI - de multa de ofício e isolada relativa às obrigações tributárias do Imposto Sobre Serviços de Qualquer Natureza (ISSQN);\nII - de multas e juros moratórios decorrentes de créditos originários das seguintes receitas:\na) Taxas pelo Exercício Regular do Poder de Polícia;\nb) Auto de Infração decorrente do exercício regular do Poder de Polícia;\nc) Taxa de Coleta, Transporte, Tratamento e Destinação Final de Resíduos Sólidos Domiciliares e não Residenciais ( TRSD);\nd) Imposto Predial e Territorial Urbano (IPTU);\ne) Imposto Sobre Serviços de Qualquer Natureza (ISSQN);\nf) Auto de Infração de ISSQN;\ng) Taxa de Uso de Bem Público;\nh) Contribuição para Custeio do Serviço de Iluminação Pública (COSIP);\ni) Taxas de Averbação e Desmembramento; e\nj) Foros.\nIII - de multa de ofício relativa à honorários sucumbenciais.\n§ 2º Os contribuintes com débitos originados de notificações ou intimações para autorregularização do ISSQN emitidas nos exercícios de 2025 e 2026, que resultem de malhas de monitoramentos fiscais, ainda que se reportem a competências anteriores, excepcionalmente, poderão usufruir os benefícios desta Lei Complementar.\n§ 3º Excepcionalmente, mediante adesão, os débitos relativos ao ISSQN incidente sobre a prestação de serviços de Construção Civil, cujo prestador seja pessoa física, poderão ser incluídos na regularização promovida pelo REFIS MUNICIPAL 2026, mediante adesão.\n§ 4º São condições indispensáveis à adesão ao REFIS 2026 que os débitos tributários relativos ao IPTU e TRSD constituídos em 2025 estejam devidamente pagos, não podendo os referidos débitos, serem incluídos no Programa.\n§ 5º Considera-se, para fins de aplicação desta Lei Complementar, multa:\nI - de ofício, penalidade pecuniária aplicada pelo não recolhimento espontâneo da obrigação tributária principal, incidente sobre o valor do tributo; e\nII - isolada, penalidade pecuniária aplicada pelo descumprimento de obrigação acessória prevista na legislação tributária relativa ao ISSQN.\n§ 6º O benefício fiscal de que trata o § 1º deste artigo:\nI - se estende a débitos que tenham sido objeto de parcelamento inadimplente, o qual será objeto de cancelamento para inclusão neste Programa;\nII - não se aplica sobre o valor principal e atualização monetária do tributo.\n§ 7º Incluem-se no âmbito de aplicação desta Lei os créditos de natureza não tributária decorrentes da imposição de multas pecuniárias pelo Tribunal de Contas do Estado de Rondônia - TCE/RO, aplicadas a ordenadores de despesa e a servidores da administração pública municipal, desde que estejam devidamente constituídas e inscritas em dívida ativa do Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A adesão ao REFIS MUNICIPAL 2026 dar-se-á por opção do contribuinte, que fará jus a regime especial de consolidação, parcelamento e pagamento dos débitos.\n§ 1º O ingresso no programa para fruição do benefício fiscal instituído por esta Lei Complementar deverá ser efetuado até o dia 30 (trinta) de abril de 2026.\n§ 2º A consolidação dos débitos indicados em nome do optante ao REFIS MUNICIPAL 2026 será efetuada na data do pedido de ingresso no Programa.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A confirmação de adesão ao REFIS MUNICIPAL 2026 dar-se-á com o efetivo recolhimento da entrada do parcelamento ou da parcela única no ato do pedido de adesão ao programa, desde que este se dê no período de vigência desta Lei Complementar.\n§ 1º No ato da opção pelo parcelamento, será exigido, o pagamento da primeira parcela, a título de entrada e consolidação do parcelamento.\n§ 2º O saldo devedor remanescente deverá ser recolhido em parcelas mensais e sucessivas, observadas as condições estabelecidas no art. 4º desta Lei Complementar.\n§ 3º O parcelamento dos créditos tributários inscritos em dívida ativa, ajuizados ou não, serão processados em separado dos não inscritos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os débitos decorrentes da adesão ao REFIS MUNICIPAL 2026 poderão ser parcelados em até 36 (trinta seis) meses e pagos com os benefícios previstos no art. 1º desta Lei Complementar, respeitados os seguintes prazos e percentuais de deduções incidentes sobre:\nI - os encargos moratórios de multa e juros de:\na) 100% (cem por cento), para pagamento a vista;\nb) 90 % (noventa por cento), para pagamento em até 6 (seis) parcelas;\nc) 80% (oitenta por cento), para pagamento de 7 (sete) a 12 (doze) parcelas;\nd) 70% (setenta por cento), para pagamento de 13 (treze) a 18 (dezoito) parcelas;\ne) 60% (sessenta por cento), para pagamento de 19 (dezenove) a 24 (vinte e quatro) parcelas;\nf) 50% (cinquenta por cento), para pagamento de 25 (vinte e cinco) a 36 (trinta e seis) parcelas.\nII - as multas de ofício ou isolada, relativas às obrigações tributárias do ISSQN, de:\na) 50% (cinquenta por cento), para pagamento à vista;\nb) 30% (trinta por cento), para pagamento em até 6 (seis) parcelas;\nc) 20% (vinte por cento), para pagamento de 7 (sete) a 12 (doze) parcelas; e\nd) 10% (dez por cento), para pagamento de 13 (treze) a 36 (trinta e seis) parcelas.\nIII - as multas de ofício relativas à honorários sucumbenciais, de 50% (cinquenta por cento), com pagamento à vista.\n§ 1º O não pagamento da parcela na data do respectivo vencimento acarreta atualização e sobre a qual incidirá os acréscimos legais previstos nos incisos I e II, do caput do art. 18, da Lei Complementar nº 878, de 17 de dezembro de 2021.\n§ 2º Os débitos parcelados, quando da adesão ao REFIS MUNICIPAL 2026, deverão ser pagos em parcelas não inferiores ao valor equivalente 01 (uma) UPF (Unidade Padrão Fiscal do Município), no valor vigente na data do parcelamento.\n§ 3º A rescisão do parcelamento motivada pelo descumprimento das normas que o regulam implicará no restabelecimento integral da dívida, aproveitando-se apenas o valor efetivamente pago.\n§ 4º Os débitos, objeto de cobrança extrajudicial com restrição de protesto, poderão ser parcelados, com acordo de novação da dívida, nos termos do Art. 2º desta Lei Complementar.\n§ 5º A retirada do protesto dos débitos de que trata o § 4º deste artigo está condicionada ao recolhimento pelo devedor de custas e emolumentos cartorários junto ao Tabelionato de Protestos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A adesão ao REFIS MUNICIPAL 2026 implica:\nI - confissão irrevogável e irretratável dos débitos indicados;\nII - aceitação plena e irretratável de todas as condições estabelecidas no Programa;\nIII - expressa renúncia a qualquer impugnação, defesa ou recurso, administrativo ou judicial;\nIV - obrigação do pagamento regular e tempestivo das parcelas incluídas no Programa de incentivo.\nParágrafo único. A inadimplência de 03 (três) parcelas, consecutivas ou alternadas, implicará na revogação do parcelamento.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Os débitos que tenham sido objeto de parcelamento anterior à vigência desta Lei Complementar, não integralmente quitados, poderão ser objeto do REFIS MUNICIPAL 2026.\nParágrafo único. Os débitos de que trata o caput deste artigo terão seu saldo apurado na data do pedido de ingresso ao programa, para fins de consolidação, parcelamento e pagamento dos débitos, observados os termos do artigo 3º desta Lei Complementar.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Os benefícios do Programa não se aplicam:\nI - aos créditos tributários lançados de ofício, decorrentes de:\na) infrações praticadas com dolo, fraude ou simulação, com o trânsito em julgado administrativo ou judicial;\nb) revogação, cancelamento ou anulação de isenção ou imunidade tributárias, em consequência de inobservância de critérios e condições previstas na legislação vigente, ou de concessão ou reconhecimento por meio de procedimentos eivados de vícios ou sem o cumprimento das formalidades legais;\nII - aos créditos tributários decorrentes de retenções e/ou de substituições tributárias; e\nIII - aos débitos que já forem objeto de execução fiscal ajuizada em que exista penhora de ativos financeiros idôneos a satisfazer o crédito exequendo.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A aplicação das disposições desta Lei Complementar não autoriza a restituição ou compensação de importâncias já pagas.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Quando da adesão ao REFIS MUNICIPAL 2026, somente serão devidos honorários advocatícios quando se tratar de débitos com o Fisco Municipal devidamente ajuizados no âmbito do Poder Judiciário.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Quando da adesão ao REFIS MUNICIPAL, os honorários advocatícios exigidos pela Procuradoria Geral do Município nas ações de execução fiscal poderão ser parcelados em até 06 (seis) vezes, com opção de redução de 50% (cinquenta por cento) para pagamento à vista.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Fica o Poder Executivo autorizado a regulamentar a presente Lei Complementar, no que for necessário ao seu fiel cumprimento, podendo inclusive prorrogar o prazo para adesão ao Programa até 31 de agosto de 2026, mediante Decreto.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Aplicam-se subsidiariamente, no que couber, as disposições das leis específicas, em especial a Lei nº 2.474, de 21 de dezembro de 2017 e suas alterações.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Compete à Secretaria Municipal de Economia (SEMEC) adotar os procedimentos necessários à fiel execução do REFIS MUNICIPAL 2026, instituído por esta Lei Complementar, cujo prazo para adesão terá início em 05 de janeiro de 2026.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Esta Lei Complementar entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 26/12/2025, às 20:35, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 1.048, de 26 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
