@@ -1,0 +1,909 @@
+{
+ "country": {
+  "code": "BR-RO-PORTO-VELHO",
+  "name": "Porto Velho",
+  "slug": "brazil-porto-velho-city",
+  "lang": "pt",
+  "tz": "America/Porto_Velho",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Porto Velho (SAPL)",
+   "email": "sapl@portovelho.ro.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Porto Velho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.portovelho.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Porto Velho, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Porto Velho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.portovelho.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "12 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2024-03152": {
+   "label": "Lei nº 3.152, de 25 de março de 2024",
+   "title": "\"Fica autorizada Campanha Permanente de Conscientização, Orientação e Prevenção da Febre Maculosa no Município de Porto Velho e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-03-25",
+   "published": "2024-03-28",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26439",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03149": {
+   "label": "Lei nº 3.149, de 14 de março de 2024",
+   "title": "\"Dispõe sobre os locais de parada de ônibus durante o período noturno e regula iniciativas no transporte público que asseguram maior segurança aos usuários do serviço de transporte coletivo no Município de Porto Velho.\"",
+   "kind": "law",
+   "enacted": "2024-03-14",
+   "published": "2024-03-26",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26436",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03148": {
+   "label": "Lei nº 3.148, de 14 de março de 2024",
+   "title": "\"Dispõe sobre a obrigatoriedade de reserva de vagas nos órgãos públicos e entidades privadas para enfermeiros e técnicos de enfermagem em primeiro emprego.\"",
+   "kind": "law",
+   "enacted": "2024-03-14",
+   "published": "2024-03-26",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26435",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03147": {
+   "label": "Lei nº 3.147, de 14 de março de 2024",
+   "title": "\"Autoriza o Município de Porto Velho a estabelecer o Programa de Valorização das Atividades de Cuidadores de Animais Domésticos de Pequeno Porte e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-03-14",
+   "published": "2024-03-26",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26434",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03146": {
+   "label": "Lei nº 3.146, de 13 de março de 2024",
+   "title": "\"Dispõe sobre autorização dos particulares e instituições públicas e privadas a promoverem com a instalação de bebedouros e comedouros para cães e gatos de rua no âmbito de Porto Velho.\"",
+   "kind": "law",
+   "enacted": "2024-03-13",
+   "published": "2024-03-26",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26433",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03139": {
+   "label": "Lei nº 3.139, de 29 de fevereiro de 2024",
+   "title": "\"Estabelece sanções administrativas para condutas discriminatórias cometidas por pessoas físicas, pessoas jurídicas e agentes públicos contra pessoas com Transtorno do Espectro Autista (TEA).\"",
+   "kind": "law",
+   "enacted": "2024-02-29",
+   "published": "2024-03-06",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26305",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03138": {
+   "label": "Lei nº 3.138, de 27 de fevereiro de 2024",
+   "title": "\"Institui o Programa Municipal \"Família do Campo\" para o Incentivo e Apoio aos Pequenos Produtores Rurais e Agricultura Familiar do Município de Porto Velho e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-02-27",
+   "published": "2024-03-01",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26304",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03137": {
+   "label": "Lei nº 3.137, de 27 de fevereiro de 2024",
+   "title": "\"Autoriza a doação de alimentos e produtos apreendidos pelo serviço de vigilância sanitária do Município de Porto Velho a instituições públicas ou privadas que detenham a guarda temporária ou permanente de animais de estimação (cães e gatos).\"",
+   "kind": "law",
+   "enacted": "2024-02-27",
+   "published": "2024-03-01",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26303",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03135": {
+   "label": "Lei nº 3.135, de 22 de fevereiro de 2024",
+   "title": "\"Institui incentivos ao desenvolvimento do cicloturismo ambiental no Município de Porto Velho e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-02-22",
+   "published": "2024-02-27",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26301",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03133": {
+   "label": "Lei nº 3.133, de 22 de janeiro de 2024",
+   "title": "\"Priorize o recapeamento e revitalização da pintura asfáltica das vias públicas exclusivas de ônibus do Sistema de Transporte Coletivo de Passageiros do Município de Porto Velho/RO e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-01-22",
+   "published": "2024-02-05",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26297",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-00967": {
+   "label": "Lei Complementar nº 967, de 15 de dezembro de 2023",
+   "title": "Altera, acrescenta e dá nova redação a dispositivos da Lei Complementar nº 825, de 05 de outubro de 2020, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-12-15",
+   "published": "2023-12-18",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26041",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03125": {
+   "label": "Lei nº 3.125, de 14 de dezembro de 2023",
+   "title": "\"Dispõe sobre o ordenamento territorial e horário de funcionamento de entidades de tiro desportivo no Município de Porto Velho/RO.\"",
+   "kind": "law",
+   "enacted": "2023-12-14",
+   "published": "2023-12-19",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26185",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2024-03152",
+   "short": "Lei 3152/2024",
+   "title": "Lei nº 3.152, de 25 de março de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26439",
+   "first_law": "lei-2024-03152",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-28",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26439/lei_no_3.152_de_25.03.2024_promulgada.pdf",
+     "sha256": "1405ea66f66fd47c4803985c54dbc67f963c8e73ba8d0370c05f0465c20410a5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.152 DE 25 DE MARÇO DE 2024 \"Fica autorizada Campanha Permanente de Conscientização, Orientação e Prevenção da Febre Maculosa no Município de Porto Velho e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizada na cidade de Porto Velho, a Campanha Permanente de Conscientização, Orientação e Prevenção da Febre Maculosa, conhecida como febre do carrapato.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Caberá à Secretaria Municipal de Saúde a realização da Campanha Permanente de Conscientização, Orientação e Prevenção da Febre Maculosa, além de sua divulgação nos meios de comunicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Centro de Controle de Zoonoses, as clínicas veterinárias, as lojas de produtos para animais e outros estabelecimentos similares deverão afixar cartaz informando os clientes sobre os riscos da doença, prestando-lhes as devidas orientações.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O cartaz deve ser fixado em local de fácil visualização, contendo as seguintes informações:\nA febre maculosa é uma doença febril aguda, de gravidade variável, causada por uma bactéria e transmitida aos humanos por meio de carrapatos, podendo levar à morte. Os principais sintomas são: febre alta, dores de cabeça e dores musculares, podendo surgir manchas róseas nas extremidades, nos punhos e tornozelos, tronco, rosto, pescoço, palmas das mãos e solas dos pés. Procure a UBS mais próxima de sua casa ou consulte seu médico.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo Municipal regulamentará esta Lei no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 25 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.152, de 25 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03149",
+   "short": "Lei 3149/2024",
+   "title": "Lei nº 3.149, de 14 de março de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26436",
+   "first_law": "lei-2024-03149",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-26",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26436/lei_no_3.149_de_14.03.2024_promulgada.pdf",
+     "sha256": "139d5a247115a4d15edcc384b68d86057f6be95fd67ee8b9937225445c708a7d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.149 DE 14 DE MARÇO DE 2024 \"Dispõe sobre os locais de parada de ônibus durante o período noturno e regula iniciativas no transporte público que asseguram maior segurança aos usuários do serviço de transporte coletivo no Município de Porto Velho.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os ônibus urbanos que prestam serviço de transporte coletivo no Município de Porto Velho, no período compreendido entre as vinte e duas horas e uma e trinta minutos, ficam autorizados a parar fora dos pontos de desembarque fixados pelo concedente, sem qualquer multa.\nParágrafo único. O disposto no caput deste artigo aplica-se exclusivamente para o embarque e desembarque de passageiros.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A medida prevista será aplicada em todo o trajeto das linhas de ônibus do Município de Porto Velho.\nParágrafo único. De modo a dar publicidade e eficácia à Lei, as Empresas de Transporte Coletivos responsáveis pela prestação deste serviço deverão promover ações de divulgação desta Lei nos veículos de transporte público e terminais de ônibus e suas paradas, visando assim garantir o direito ora conferido.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 14 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.149, de 14 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03148",
+   "short": "Lei 3148/2024",
+   "title": "Lei nº 3.148, de 14 de março de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26435",
+   "first_law": "lei-2024-03148",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-26",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26435/lei_no_3.148_de_14.03.2024_promulgada.pdf",
+     "sha256": "d770e35efaf1eaaa3dc2831b13bbcb1b96bd6c4de871bc568c12b38d955f09ab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.148 DE 14 DE MARÇO DE 2024 \"Dispõe sobre a obrigatoriedade de reserva de vagas nos órgãos públicos e entidades privadas para enfermeiros e técnicos de enfermagem em primeiro emprego.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do\n§ 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os órgãos públicos e entidades privadas, de prestação em serviços de saúde no Município de Porto Velho, ficam autorizados a reservar 10% (dez por cento) do número de vagas destinadas aos Enfermeiros e Técnicos de Enfermagem para contratação de profissionais em primeiro emprego, inclusive em processos seletivos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para concorrer às vagas de que trata o art. 1º, os Enfermeiros e Técnicos de Enfermagem devem comprovar ter concluído com êxito de curso profissionalizante reconhecido pelo Poder Público, estar devidamente registrado no respectivo conselho de classe, bem como sem experiência prévia comprovada na área.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Na hipótese de não haver número de candidatos suficientes para ocupar as vagas reservadas, as vagas remanescentes serão revertidas para ampla concorrência e serão preenchidas pelos demais candidatos aprovados, observada a ordem de classificação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O descumprimento dos dispositivos desta Lei pelos órgãos ou entidades públicas poderá resultar na responsabilização administrativa de seus dirigentes e responsáveis, em conformidade com a Legislação aplicável.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 14 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.148, de 14 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03147",
+   "short": "Lei 3147/2024",
+   "title": "Lei nº 3.147, de 14 de março de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26434",
+   "first_law": "lei-2024-03147",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-26",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26434/lei_no_3.147_de_14.03.2024_promulgada.pdf",
+     "sha256": "92e8b5445738db42916ee885e7d8dbbb2e44c30b9a7a48deefabd0ec9896df50",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.147 DE 14 DE MARÇO DE 2024 \"Autoriza o Município de Porto Velho a estabelecer o Programa de Valorização das Atividades de Cuidadores de Animais Domésticos de Pequeno Porte e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do\n§ 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado a instituição do Programa de Valorização das Atividades de Cuidadores de Animais Domésticos de pequeno porte no Município e Porto Velho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Constituem objetivos do Programa de que trata esta Lei:\nI - A promoção e valorização das atividades de cuidadores de animais domésticos (cães e gatos), soltos ou abandonados;\nII - A facilitação do atendimento e tratamento de animais domésticos (cães e gatos), soltos ou abandonados;\nIII - A concessão de colaboração financeira para manutenção das atividades dos cuidadores dos animais domésticos de pequeno porte soltos ou abandonados.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para efeitos desta Lei entende-se como:\nI - Animais domésticos de pequeno porte: cães e gatos;\nII - Animais soltos: animais domésticos de pequeno porte encontrados perdidos ou foragidos em vias públicas ou locais de acesso público;\nIII - Animais abandonados: animais domésticos de pequeno porte não mais desejados por seus tutores ou proprietários, que restarem destituídos de cuidados, guarda ou vigilância;\nIV - Cuidador: toda pessoa física ou jurídica sem fins lucrativos que se dedique ao recolhimento de cães e gatos soltos ou abandonados, mantendo-os sob seus cuidados.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O cuidador de animais de que trata esta Lei gozará das seguintes prerrogativas:\nI - Atendimento preferencial emergencial para fins de primeiros socorros, avaliação clínica dos animais recolhidos e tutelados, vacinação, alimentação (ração) e esterilização gratuita, oferecidos pelos profissionais dos órgãos da Administração Pública Municipal;\nII - Outras prerrogativas e incentivos que venham a ser criados pelo Poder Público.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º São deveres dos cuidadores de animais:\nI - Assegurar adequadas condições de bem-estar, saúde e higiene individual do animal, inclusive em controle de parasitoses, circulação de ar, acesso ao sol e área coberta, garantindo-lhes comodidade e segurança;\nII - Oferecer alimentação de boa qualidade e administrada em quantidade compatível com a necessidade de espécie e faixa etária de cada animal;\nIII - Fornecer água fresca, limpa e em quantidade suficiente ao bem-estar do animal;\nIV - Manter o animal vacinado contra doenças que possam acometê-lo e revaciná-lo dentro dos prazos, de acordo com as recomendações:\nV - Providenciar assistência médica-veterinária sempre que necessário.\nParágrafo único. Fica vedada ao cuidador a venda de animal por ele atendido, podendo ser objeto de ação de adoção responsável, que deverá ser informada ao Poder Público, neste caso, a SEMA, através de relatório.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A Administração Pública Municipal realizará chamamento público para fins de selecionar pessoas física ou jurídicas sem fins lucrativos para prestarem serviços de cuidadores de animais, publicando edital regulamentador, que deverá prever, dentre outros, os seguintes critérios:\nI - Quantitativo mínimo de 10 (dez) e o máximo de 30 (trinta) animais para o exercício de atividade de cuidador;\nII - Área mínima para permanência salutar dos animais, com espaço coberto e seguro, no imóvel em que se prestará a atividade;\nIII - De segurança ambiental e vizinhança.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Fica o Poder Executivo Municipal autorizado a conceder aos cuidadores selecionados através de chamamento público colaboração financeira para manutenção das atividades de que trata esta Lei, no valor de R$ 250,00 (duzentos e cinquenta reais) mensais por animal cuidado.\nParágrafo único. Fica o Poder Executivo autorizado a alterar por decreto o valor da colaboração financeira de que trata o caput.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Poder Executivo através da Secretaria de Meio Ambiente e Recursos Renováveis - SEMA, responsável pela política de Bem-Estar Animal, selecionará o quantitativo de cuidadores conforme a demanda dos serviços e a possibilidade orçamentária vigente.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º As despesas decorrentes da aplicação da presente Lei serão atendidas pelas dotações consignadas na Lei Orçamentária vigente.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCâmara Municipal de Porto Velho, 14 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.147, de 14 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03146",
+   "short": "Lei 3146/2024",
+   "title": "Lei nº 3.146, de 13 de março de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26433",
+   "first_law": "lei-2024-03146",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-26",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26433/lei_no_3.146_de_14.03.2024_promulgada.pdf",
+     "sha256": "47029f06111f8e70d4729b3fc33f881cba25325afd3e21d883701666b3de4b5a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.146 DE 14 DE MARÇO DE 2024 \"Dispõe sobre autorização dos particulares e instituições públicas e privadas a promoverem com a instalação de bebedouros e comedouros para cães e gatos de rua no âmbito de Porto Velho.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizada a instalação, por empresas, particulares, particulares, e instituições públicas ou privadas de comedouros e bebedouros para animais em situação de abandono nos bairros de Porto Velho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os comedouros e bebedouros de que trata esta Lei deverão:\nI - conter água potável em condições ideais de higiene e uso, fornecida pela empresa de abastecimento municipal;\nII - conter ração em condições ideais, respeitados os métodos adequados de armazenamento e a data de validade;\nIII - ser confeccionados de materiais de cano de PVC liso, resistente e impermeável;\nIV - ser instalados fora das dependências sanitárias;\nV - receber manutenção a cada 3 (três) meses;\nVI - ter boas condições de higiene;\nVII - ser sinalizados, informando suas finalidades e nome de quem fez a confecção, como demonstração de amor pela causa animal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Caberá ao Executivo Municipal estabelecer os mecanismos e as diretrizes para o cumprimento do disposto nesta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica vedada qualquer sanção a quem disponibilizar o comedouro e bebedouro aos animais em situação de Rua no Município de Porto Velho, em atendimento e cumprimento desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A danificação total ou parcial dos bebedouros e comedouros públicos será punida com multa de 10 (dez) UPFs, revertido para a causa animal.\nParágrafo Único. Caso a pessoa responsável pela danificação não possua condições de pagar o valor da multa, poderá ser voluntária na construção de novos bebedouros e comedouros públicos ou na higienização deles.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As determinações contidas no artigo anterior deverão ser aplicadas e fiscalizadas pelo órgão municipal responsável Secretaria de Meio Ambiente - SEMA.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 14 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.146, de 13 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03139",
+   "short": "Lei 3139/2024",
+   "title": "Lei nº 3.139, de 29 de fevereiro de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26305",
+   "first_law": "lei-2024-03139",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-06",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26305/lei_no3.139_de29defevereirode2024plnaa44862023.pdf",
+     "sha256": "49c00c14e71b5b896e4e2ad514ede5af3abc527e3d0ef276340412a61a12ad9e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.139 DE 29 DE FEVEREIRO DE 2024 \"Estabelece sanções administrativas para condutas discriminatórias cometidas por pessoas físicas, pessoas jurídicas e agentes públicos contra pessoas com Transtorno do Espectro Autista (TEA).\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam estabelecidas as seguintes sanções administrativas para condutas discriminatórias cometidas por pessoas físicas, pessoas jurídicas e agentes públicos contra pessoas com Transtorno do Espectro Autista (TEA) no Município de Porto Velho-RO:\nI - advertência escrita, acompanhada de folheto explicativo sobre o TEA, com a possibilidade de encaminhamento do infrator para participar de palestras educativas sobre o tema, ministradas por entidade pública ou privada de defesa de pessoas com TEA, bem como a possibilidade de atuação como voluntário em centros de atendimento a essas pessoas;\nII - multa de 200 (duzentas) Unidades Padrão Fiscal (UPFs) para infrator pessoa física;\nIII - multa de 400 (quatrocentas) Unidades Padrão Fiscal (UPFs) para infrator pessoa jurídica e para infrator agente público.\n§ 1º Para os fins desta Lei, considera-se conduta discriminatória contra pessoas com TEA quaisquer formas de distinção, recusa, restrição ou exclusão, inclusive por meio de comentários pejorativos, por ação ou omissão, seja presencialmente, nas redes sociais ou em outros veículos de comunicação, que tenham a finalidade ou o efeito de anular ou de prejudicar o reconhecimento, o gozo ou o exercício dos direitos das vítimas.\n§ 2º Sendo o infrator agente público no exercício de suas funções, sua responsabilidade será apurada por meio de Procedimento Administrativo Disciplinar (PAD) instaurado pelo órgão competente, sem prejuízo da aplicação da multa prevista no inciso II do caput deste artigo e das sanções civis e penais cabíveis.\n§ 3º As penalidades previstas nesta Lei aplicam-se também a pais, tutores e responsáveis por pessoas com TEA.\n§ 4º As penalidades de que trata esta Lei estão embasadas na Lei Federal nº 12.764, de 27 de dezembro de 2012 - Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista -, alterada pela Lei 13.977, de 8 de janeiro de 2020, e na Lei Federal nº 13.146, de 6 de julho de 2015 - Lei Brasileira de Inclusão da Pessoa com Deficiência -, e alterações posteriores.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os conteúdos que se constituam com conduta discriminatória a pessoas com TEA, impressos ou divulgados em plataforma da Internet, independentemente de serem veiculadas em redes sociais, em formato de imagem, vídeo, texto ou áudio, ou todos eles juntos, deverão ser excluídos de imediato, com a penalização do responsável pela publicação nos termos desta Lei.\n.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As sanções referidas no art. 1º desta Lei serão aplicadas pela Administração Pública após comprovada a prática, a indução ou a incitação de conduta discriminatória contra pessoa ou grupo de pessoas com TEA, sendo assegurada ao infrator prévia e ampla defesa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os valores arrecadados com as multas previstas no art. 1º desta Lei serão revertidos para a Secretaria Municipal de Educação (SEMED) para investimento na educação inclusiva priorizando o acesso e a permanência dos alunos com autismo na rede pública de ensino.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 29 de fevereiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.139, de 29 de fevereiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03138",
+   "short": "Lei 3138/2024",
+   "title": "Lei nº 3.138, de 27 de fevereiro de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26304",
+   "first_law": "lei-2024-03138",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-01",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26304/lei_n_3.138_de_27_de_fevereiro_de_2024_-_ver._enferm_roneudo.pdf",
+     "sha256": "b72771d300de4c735f3682e500059eb5bf0e613807158b038c0560158f41ebc0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.138 DE 27 DE FEVEREIRO DE 2024 \"Institui o Programa Municipal \"Família do Campo\" para o Incentivo e Apoio aos Pequenos Produtores Rurais e Agricultura Familiar do Município de Porto Velho e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES\nArt. 1º. Fica instituído no âmbito do Município de Porto Velho, Estado de Rondô-nia o Programa Municipal \"Família do Campo\" para o Incentivo e Apoio aos Produtores Rurais vol-tado a Agricultura Familiar, com o objetivo principal de garantir o crescimento econômico e desen-volvimento social local, através da distribuição de adubo, calcário e ureia para os pequenos produto-res rurais do Município de Porto Velho, fortalecendo a produção agrícola e o comércio local, pro-movendo a geração de empregos, renda e melhoria da qualidade de vida dos habitantes do Municí-pio.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Para fins dessa lei, entende-se por:\nI - Pequeno Produtor Rural: aquele que, residindo na zona rural e as famílias que compõem a vila rural, exerça a posse direta ou detenção de gleba ou área rural não superior a 10 (dez) alqueires, explorando-a mediante o trabalho pessoal e de sua família, admitida a ajuda eventu-al de terceiros, bem como as posses diretas em caráter coletivo, pro diviso ou indiviso, desde que a fração individual não seja superior a 10 (dez) alqueires, cuja renda bruta total seja proveniente de atividades ou usos agrícolas, pecuários, silviculturas ou do extrativismo rural;\nII - Agricultor familiar e/ou empreendedor familiar rural: aquele que pratica ativi-dades no meio rural, com posse direta ou detenção, a qualquer título, de área menor que 10 (dez) al-queires, e utilize predominantemente mão-de-obra da própria família nas atividades econômicas do seu estabelecimento ou empreendimento, tenha percentual acima de 80% da renda familiar origina-da de atividades econômicas do seu estabelecimento ou empreendimento e dirija seu estabelecimen-to ou empreendimento com sua família.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DO PROGRAMA: INCENTIVO E APOIO AOS PEQUENOS PRODUTORES RURAIS E AGRICULTURA FAMILIAR\nArt. 3º. Fica o Executivo Municipal autorizado a promover o desenvolvimento econômico e social local, alavancado pelo setor agrícola no Município de Porto Velho, através do Programa Municipal \"Família do Campo\" para o Incentivo e Apoio aos Pequenos Produtores Rurais e Agricultura Familiar:\nI - Fortalecer a capacidade produtiva da agricultura familiar e do pequeno produ-tor através da distribuição de insumos agrícolas (adubo, calcário, ureia, mudas de hortaliças, frutífe-ras, materiais para construção de estufas bem como madeira, lona, etc.);\nII - Contribuir para a geração de emprego e renda nas áreas rurais e melhorar a qualidade de vida dos agricultores e seus familiares;\nIII - Fortalecer a economia local, em especial os setores de serviço e comercio lo-cal, com expansão da renda nas comunidades rurais;\nIV - Garantir suplementação de renda as famílias dos pequenos produtores rurais e a da agricultura familiar do Município de Porto Velho;\nV - Priorizar a segurança alimentar, garantindo, através da geração de renda míni-ma, acesso a alimentos básicos as famílias beneficiadas;\nVI - Contribuir para a redução das desigualdades sociais no campo;\nVII - Fixar o homem no campo;\nVIII - Conscientizar sobre a proteção de fontes de água, mananciais e preservação ambiental;\nIX - Disponibilizar Assistência Técnica aos produtores, gratuitamente, sempre que solicitada dentro da disponibilidade do quadro técnico da Prefeitura Municipal.\n"
+      },
+      "art-0004": {
+       "label": "Art.4º",
+       "kind": "article",
+       "text": "Art.4º. Para o cumprimento das finalidades do programa criado por esta Lei, fica autorizado o Município a firmar parcerias em nível municipal, estadual, federal e/ou internacional, com instituições públicas e privadas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. A Concessão dos incentivos não isenta os beneficiários do cumprimento da legislação aplicável, especialmente a fiscal e a ambiental, cabendo ao Município tomar as medi-das destinadas ao aperfeiçoamento do desenvolvimento de seu território rural.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Fica facultado ao Chefe do Poder Executivo Municipal, após deliberação da Comissão do Programa Municipal \"Família do Campo\" para o Incentivo e Apoio aos Produtores Rurais voltado a Agricultura Familiar, celebrar parcerias com instituições e demais interessados nos incentivos da presente Lei, bem como firmar termos, atos e instrumentos necessários a aplicação do disposto nesta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. O Poder Executivo Municipal fica autorizado a participar, em parceria com a iniciativa privada, de outros projetos ou empreendimentos que visem o desenvolvimento ru-ral do município, desde que observados os preceitos da Lei Orgânica Municipal e legislação aplicá-vel.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DOS INCENTIVOS\nArt. 8º. Os incentivos, isolados ou globalmente, atenderão atividades correlatas aos objetivos descritos nesta Lei, definidos pelo Comissão do Programa Municipal de Incentivo e Apoio aos Produtores Rurais voltado a Agricultura Familiar, podendo atender aos beneficiários do Programa instituído por esta Lei, com:\nI - Distribuição de adubo, calcário, ureia, mudas de hortaliças, mudas frutíferas, sementes diversas, materiais para construção de estufas, bem como madeira, lona, etc, nos termos desta lei;\nII - Lonas Plásticas de até 600m² (seiscentos metros quadrados);\nIII - Distribuição de adubo, fertilizantes e demais insumos para produção;\nIV - Construção de esterqueiras;\nV - Assessoramento e instrução dos beneficiários da presente Lei na profissionali-zação e formalização da atividade rural;\nVI - Apoio as entidades já existentes (associações ou cooperativas) através de con-vênios e/ou parcerias;\nVII - Disponibilização de transporte intermunicipal para participação de eventos ligados às atividades agropecuárias, com vistas ao aprimoramento técnico, profissional e pessoal a grupos de produtores reunidos em associações, em atendimento a convênios e parcerias;\nVIII - Disponibilização de transporte dos produtos;\nIX - Estabelecimento de parcerias com entidades (SENAR, Universidades, etc.) para promoção de cursos destinados ao aperfeiçoamento profissional, capacitação de produtores a fim de atender especificamente as variadas atividades agropecuárias do município;\nX - Assistência técnica visando o melhor aproveitamento do espaço físico das pro-priedades rurais;\nXI - Incentivo à produção agropecuária em geral, aos demais cultivos e manejo paralelos das propriedades, em especial, as lavouras de hortifrúti e gado leiteiro;\nXII - Subsídio de análise e correção de solo.\nParágrafo único. Os tipos de incentivos a serem concedidos em cada exercício serão definidos pelo Comissão, após análise dos resultados obtidos no período anterior, buscando sempre proporcionar um melhor cenário ao pequeno agricultor.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O Executivo Municipal, através do quadro técnico da SECRETARIA MU-NICIPAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO - SEMAGRIC, desenvolverá as ações necessárias no sentido de concretizar os objetivos da presente Lei.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DOS CRITÉRIOS DO PROGRAMA\nArt. 10. O programa irá beneficiar produtores e agricultores na proporção de até 1 (um) alqueire a cada requerente/beneficiário responsável por uma família, desde que demonstrado, cumulativamente:\nI - Posse direta e/ou propriedade de terras rurais não superior a 10 (dez) alqueires;\nII - Efetiva exploração (cultivo) da área apresentada como local de desenvolvi-mento da atividade agropecuária do requerente, em períodos anteriores.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. A concessão dos incentivos previstos nesta Lei dependerá de requerimen-to elaborado pela parte interessada, que será submetido ao Parecer da Comissão, a qual o analisará com base nos critérios definidos nesta Lei, e o encaminhará para autorização do Executivo Munici-pal.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Para ter direito aos benefícios da presente Lei, o requerente deverá:\nI - Preencher requerimento de intenção com informações pessoais solicitadas;\nII - Anexar ao requerimento:\na) Bloco de Produtor Rural registrado no Município de Porto Velho, devendo pro-var a sua utilização para venda de sua produção;\nb) Certidão Negativa do setor tributário municipal;\nc) Documentação que comprove a posse direta de propriedade e sua localização, a mais de 12 (doze) meses anteriores a data do requerimento de ingresso no programa ou declaração de confrontantes;\nd) Documento ou declaração que comprove posse de fração de terra não superior a 10 (dez) alqueires;\ne) Contra notas emitidas pela empresa compradora do produto do ano anterior, em caso de comercialização, ou declaração de não comercialização;\nf) Cópia da última DAP ou CAF;\ng) Relação de pessoas que estarão envolvidas diretamente na produção;\nh) Declaração de renda da agricultura;\ni) Ciência das cláusulas de obrigações e sanções pelo descumprimento do contido na legislação;\nj) Compromisso de compartilhamento das informações e documentos, de prestar esclarecimentos e acolher o monitoramento relacionado as atividades do programa a fim de contri-buir para verificação do seu efeito progressivo.\nParágrafo único. Para a comprovação da posse e/ou propriedade, a Comissão analisará os documentos anexados ao requerimento, tais como CCU - Contrato de Concessão de Uso, Matrícula, Escritura, Cedência familiar, Contrato de compra e venda, Direitos Hereditários ou processo de inventário, Espelho do INCRA, ITR, Termo de Posse e/ou qualquer título que demons-tre a posse direta, o domínio ou a propriedade.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Os beneficiados deverão garantir o livre acesso de profissionais designa-dos pela Secretaria Municipal de Agricultura, Comissão e equipe técnica destacada para assistência técnica, monitoramento e avaliação, para supervisionarem e avaliarem o desempenho da proprieda-de, assim como fornecer os dados quando solicitados por estes.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Identificada qualquer divergência ou dúvida em relação aos documentos apresentados e/ou auto declarações, a Comissão deverá solicitar aos órgãos competentes, visitas nas propriedades com emissão de relatório técnico, a fim de sanar possíveis dúvidas.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## CAPÍTULO V DAS OBRIGAÇÕES E SANÇÕES DOS BENEFICIÁRIOS\nArt. 15. Uma vez ingresso ao programa, após firmar declarações, o beneficiário deverá:\nI - Respeitar a finalidade do programa, utilizando o benefício apenas e exclusiva-mente no imóvel rural apresentado no requerimento como local de sua exploração da atividade agropecuária, não transferindo, doando ou comercializando os insumos recebidos pelo Programa;\nII - Separar o lixo reciclável nas áreas rurais e participar das campanhas de consci-entização sobre a preservação do meio ambiente;\nIII - Receber equipe e prestar todas as informações sobre as atividades do progra-ma;\nIV - Manter todas as crianças residentes na propriedade frequentando a escola;\nV - Participar de reuniões e capacitação indicadas pela Comissão;\nVI - Comunicar imediatamente a Secretaria Municipal de Agricultura, qualquer ir-regularidade ou impossibilidade de continuidade no programa.\nParágrafo único. A permanência no programa durante os anos de vigência depen-derá do cumprimento das obrigações firmadas acima.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Identificadas irregularidades no decorrer do programa e confirmadas pelo Comissão, este deverá deliberar e aplicar as seguintes sanções, cumulativas ou gero não, de acordo com a gravidade da irregularidade:\nI - Advertência ao beneficiário;\nII - Aplicação de Multa no valor de 15 UFM (Unidade Fiscal Municipal);\nIII - Exclusão do programa;\nIV - Ressarcimento aos cofres públicos do valor investido a ser apurado a aplica-ção da sanção.\nParágrafo único. Caberá recurso das decisões da Comissão ao Chefe do Poder Executivo Municipal, o qual deliberará mediante parecer jurídico garantido o direito do contraditó-rio e ampla defesa.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DA COMISSÃO\nArt. 17. Fica instituído a Comissão Municipal do Programa \"Família do Campo\", instância consultiva e deliberativa do referido Programa Municipal e de apoio ao Poder Executivo Municipal, com a finalidade de contribuir com a discussão, proposições, acompanhamento e avalia-ção das políticas de promoção e fortalecimento da política agrícola municipal, durante seu período de vigência.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Integrarão a Comissão:\nI - Um representante da Secretaria Municipal de Agricultura e Pecuária;\nII - Um representante da Secretaria Municipal de Urbanismo, Meio Ambiente, Ha-bitação e Regularização fundiária;\nIII - Um representante da Secretaria Municipal de Projetos, Indústria, Comércio e Turismo;\nIV - Um representante do Instituto de Desenvolvimento Rural de Rondônia;\nV - Um representante da Associação Comercial, Industrial e Empresarial;\nVI - Um representante do Legislativo Municipal;\nVII - Dois membros indicados pelo CMDR (Conselho Municipal de Desenvolvi-mento Rural);\nVIII - Um representante da Secretaria Municipal de Assistência Social;\nIX - Um representante da Secretaria Municipal de Educação.\n§ 1º A Presidência da Comissão será exercida automaticamente pelo Secretário de Agricultura e Pecuária. Na ausência deste, assume a Presidência o representante da Secretaria Municipal de Projetos, Indústria, Comércio e Turismo, sendo que o suplente dessa Secretaria assu-me, nesse caso, a titularidade na reunião da Comissão.\n§ 2º Os referidos membros devem ser indicados pelos representantes legais das Secretarias e instituições pela qual exercerão seu mandato. Para cada membro titular deverá ser indicado um suplente que o representará no caso de ausência ou afastamento do titular.\n§ 3º O mandato dos membros, e seus respectivos suplentes, será de dois anos, no-meado por ato do Executivo, sendo permitida sua recondução no total ou em parte.\n§ 4º A perda da representatividade legal entre o membro e a secretaria ou institui-ção a que representa implica na extinção imediata de seu mandato, cabendo a sua representada pro-ceder a sua substituição, respeitadas as condições estabelecidas nesta Lei.\n§ 5º As representações exercidas pelos membros da Comissão, bem como as ativi-dades exercidas por decorrência, são consideradas de relevante serviço público e não serão remune-radas.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Compete a Comissão, além das atribuições já mencionadas nos artigos acima:\nI - Apreciar os requerimentos de acordo com os critérios e elaborar documento com a lista de deferimentos para cada exercício;\nII - Estruturar ações para que os objetivos do programa sejam alcançados;\nIII - Requisitar a Secretaria Municipal de Assistência Social, a identificação dos requerentes no cadastro único assistencial, solicitando parecer técnico assistencial em função de re-querimentos dos produtores, para fins de priorização de entrada no programa, quando persistir dúvi-das ou dados incompletos;\nIV - Sugerir melhorias nas questões relativas às políticas do município, inclusive, no que se refere aos estudos, levantamentos e documentos;\nV - Sugerir critérios, condições e requisitos para a aprovação de solicitações, no âmbito do programa;\nVI - Colaborar para a fiscalização da correta aplicação do cumprimento das Leis municipais que estão relacionadas, solicitando apoio dos demais setores municipais;\nVII - Sugerir medidas para o fortalecimento da capacidade do município em atrair investimentos produtivos que colaborem para o desenvolvimento econômico e social local, e que re-sultem em aumento da geração de emprego, renda, oportunidades econômicas e na formação de ta-lentos e negócios inovadores na área agrícola;\nVIII - Desenvolver projetos, ações e campanhas publicitárias junto a rede de co-mercio e serviço local, voltados a promoção e estímulo ao consumo, bem como programa de estí-mulo à cidadania fiscal em Porto Velho, com emissão de documento fiscal nas compras;\nIX. Elaborar instrumentos de monitoramento e avaliação do programa junto aos setores do comercio, serviço e beneficiários;\nX - Contribuir no estabelecimento de parcerias com entes públicos e privados, em âmbito, Municipal, Estadual, Federal e internacional, que tenham como finalidade a promoção do fortalecimento do processo;\nXI - Receber e julgar as possíveis impugnações apresentadas referente à relação dos selecionados;\nXII - Emitir relatório constando o nome do produtor selecionado, dimensão em m² e localização geográfica da área a ser cultivada, bem como a quantidade, valor e descrição dos be-nefícios concedidos e enviar cópia a Câmara Municipal de Vereadores no prazo de 30 (trinta) dias após a homologação dos selecionados.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DA AVALIAÇÃO E MONITORAMENTO\nArt. 20. A Comissão designara câmara técnica, a partir dos seus próprios mem-bros, sendo composta obrigatoriamente por representantes das Secretaria Municipal de Urbanismo, Meio Ambiente, Habitação e Regularização fundiária, da Secretaria de Agricultura e Pecuária, e da Secretaria Municipal de Projetos, Indústria, Comércio e Turismo.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. A Câmara técnica de Avaliação terá as seguintes atribuições:\nI - Aprovar modelos de formulários, e outros instrumentos necessários, de preen-chimento de informações para a solicitação de benefícios e para os setores da economia local;\nII - A condução das reuniões técnicas, bem como, a definição da estrutura de fun-cionamento da Comissão de monitoramento e avaliação, será de responsabilidade da Secretaria Mu-nicipal de Projetos, Indústria, Comércio e Turismo, com no mínimo duas ações anuais;\nIII - Emitir relatórios capazes de prover informações sobre o programa, permitin-do a adoção de medidas corretivas para melhorar sua operacionalização e verificar o cumprimento do seu objetivo.\n§ 1º O processo de monitoramento poderá ter auxilio de especialista em dados e pesquisa externo a Comissão, a fim de garantir a sua fidedignidade e eficiência;\n§ 2º Os relatórios anuais subsidiarão o Executivo Municipal na alocação orçamen-tária, bem como na publicação do quantitativo de vagas para o programa a cada ano.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "## CAPÍTULO VIII DAS DISPOSIÇÕES FINAIS\nArt. 22. Excepcionalmente para o ano de 2023, o Executivo Municipal poderá subsidiar através do Programa instituído por esta Lei, até 1 alqueires com os incentivos previstos nos incisos do artigo 8º desta Lei.\n§ 1º Para fins de quantificar os incentivos previstos caput desse artigo, estima-se que para cada alqueire serão necessários à utilização de: até 10 toneladas calcário, de 50 até 750 kg de adubo e 750 kg de ureia;\n§ 2º A quantidade a ser subsidiada no ano 2023 para cada beneficiário será defini-da conforme os laudos de viabilidade técnica, proporcional a área a ser cultivada, conforme dotação orçamentaria disponível.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. As despesas decorrentes da execução desta Lei, serão custeadas com re-cursos próprios com dotação e programática da respectiva Secretaria Municipal de Porto Velho.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. As contratações que decorrerem da execução da presente Lei, serão ne-cessariamente precedidas de licitação, nos termos da Lei de Licitações e Contratos Administrativos.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. O programa instituído por esta Lei terá duração de 3 (três) anos, encer-rando - se com o término da vigência do Plano Plurianual em 2025.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. Esta Lei entra em vigor na data de sua publicação, revogando as disposi-ções contrárias.\nCâmara Municipal de Porto Velho, 27 de fevereiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.138, de 27 de fevereiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03137",
+   "short": "Lei 3137/2024",
+   "title": "Lei nº 3.137, de 27 de fevereiro de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26303",
+   "first_law": "lei-2024-03137",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-01",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26303/lei_n_3.137_de_27_de_fevereiro_de_2024_-_ver._marcia_socorristas_animais.pdf",
+     "sha256": "cf998aecd77f78bb3b77d21928a169167579558ab4e8531799d40d6f01b2a91d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.137 DE 27 DE FEVEREIRO DE 2024 \"Autoriza a doação de alimentos e produtos apreendidos pelo serviço de vigilância sanitária do Município de Porto Velho a instituições públicas ou privadas que detenham a guarda temporária ou permanente de animais de estimação (cães e gatos).\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica determinada a doação de alimentos e produtos apreendidos pelo serviço de Vigilância Sanitária Municipal a instituições públicas ou privadas que detenham a guarda temporária ou permanente de animais de estimação cães e gatos, retirados de condição de rua, de maus tratos, e demais situações que venham a degradar a dignidade dessas espécies e que firam as leis vigentes.\nParágrafo único. A doação de que trata o caput deste artigo será realizada sempre que for técnica e estruturalmente possível e no caso em que os produtos apreendidos não sejam passíveis de recuperação pelo proprietário.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os alimentos objetos de doação serão analisados por técnico responsável indicado pela instituição interessada que atestará as condições próprias para o consumo animal.\nParágrafo único. Constatado que o grau de deterioração é superior ao considerado próprio para o consumo animal, os alimentos serão descartados.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As instituições interessadas em receber a doação de que trata o art. 1º desta Lei deverão:\nI - Estar cadastradas junto à Secretaria Municipal de Meio Ambiente e Desenvolvimento Sustentável - SEMA, gestora da política de bem-estar animal no município de Porto Velho/RO;\nII - Indicar no cadastro, responsável técnico encarregado de avaliar as doações, desde o momento da recepção dos alimentos até sua destinação;\nIII - Providenciar o transporte dos alimentos em tempo hábil.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 27 de fevereiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.137, de 27 de fevereiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03135",
+   "short": "Lei 3135/2024",
+   "title": "Lei nº 3.135, de 22 de fevereiro de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26301",
+   "first_law": "lei-2024-03135",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-02-27",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26301/lei_n_3.135_de_22_de_fevereiro_de_2024_-_ver._aleks_palitot.pdf",
+     "sha256": "18b28a5d11814febdbe9d601082af908c5ef3353db3d0d8c38a39a17fc5ed0c7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.135 DE 22 DE FEVEREIRO DE 2024 \"Institui incentivos ao desenvolvimento do cicloturismo ambiental no Município de Porto Velho e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 2º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam instituídos incentivos ao cicloturismo ambiental no Município de Porto Velho, com os seguintes objetivos:\nI - incentivar o uso de bicicleta e do turismo ecológico e histórico;\nII - melhorar a saúde e o bem-estar dos cidadãos, por meio da promoção de lazer e atividade física;\nIII - valorizar a cultura e os atrativos turísticos;\nIV - promover aspectos de segurança que envolvem essa prática.\nParágrafo único. Para efeitos desta Lei, entende-se por:\nI - cicloturismo: forma de turismo que consiste utilizar a bicicleta como meio de transporte;\nII - turismo ecológico: segmento da atividade turística que utiliza de forma sustentável o patrimônio natural e cultural, incentiva sua conservação e busca a formação de uma consciência ambientalista, por meio da interpretação do ambiente, promovendo o bem-estar da população;\nIII - arranjo produtivo do local: conjunto de fatores econômicos, políticos e sociais, relacionados a um mesmo território, destinados a desenvolver atividades econômicas correlatas e que apresentem vínculos de produção, interação, cooperação e aprendizagem;\nIV - sistema cicloturístico: conjunto de circuitos, rotas e produtos turísticos voltados para o turismo em bicicleta.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A criação e o traçado dos circuitos e rotas cicloturísticas devem:\nI - considerar as bacias hidrográficas, o relevo e a formação histórica, cultural e social de cada região;\nII - priorizar a interligação entre os sistemas cicloturísticos e a infraestrutura cicloviária rural e urbana já existentes;\nIII - garantir a participação popular;\nIV - priorizar estradas, vias secundárias ou locais de menor fluxo de veículos motorizados;\nV - orientar sobre aspectos ligados à ecologia e a todos os cuidados referentes à preservação ambiental;\nVI - fica criado oficialmente os seguintes circuitos, rota histórica, rota verde (balneários) e rota parks;\nVII - rota histórica: Estrada de Ferro, Centro Histórico de Porto Velho, rota verde:\n● Trilha do Cajú: 40km ● Trilha Piratinha e Piratão: 90km ● Anel Viário: 60km ● Orelha da ponte: 40km (lado direito e esquerdo) ● Trilha grande: 90km (21 sai da bacia leiteira) ● Trilha da Candelária: 18km ● Trilha nova vila Teotônio: 70 km (pela Caiari) e 58km (pela estrada nova) ● Trilha Ferroviária: 100km ● Trilha do Belmont: 50km ● Trilha Casa Avião: 19km ● Trilha Morrinhos: 107 km ● Trilha Ramal do boi: 63km ● Trilha da Coca Cola zona sul: 38km ● Trilha do Cujubim grande: 60km ● Trilha Resex Cuniã: 192km ● Trilha vila Calderitas: 98km ● Trilha Boca jamary: 150 km Rota Verde:\n● Balneário Souza ● Recanto Veredas ● Balneário Rio das Garças ● Vista do Quebra Pedra ● Balneário Bebel ● Balneário Cachoeirinha ● Balneário Coqueiral ● Jalapão ● Gruta do Rio Madeira ● Pedreira do 21 ● Balneário do Japonês ● Balneário Água Gelada ● Gruta do Riacho Azul ● Riacho Maravilha ● Riacho Azul Dona Paulinha\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para consecução dos objetivos desta Lei, compete ao Poder Público:\nI - Definir o traçado das rotas cicloturísticas a fim de integrar os Municípios e Regiões que compõem os circuitos cicloturísticos;\nII - Definir o padrão da sinalização dos circuitos cicloturísticos;\nIII - Promover sinalização específica e visível com a denominação oficial dos circuitos cicloturísticos;\nIV - Mapear os atrativos e produtos turísticos existentes na região dos circuitos e rotas cicloturísticas, tais como:\na) monumentos históricos;\nb) atrativos naturais;\nV - Disponibilizar informações e oferecer materiais sobre os circuitos cicloturísticos, atrativos e produtos turísticos em meios de comunicação físico e virtuais, como mapas, cartilhas, certificados, sites e aplicativos;\nParágrafo único. Para concretização dos serviços e estruturas dispostos nos incisos III, IV e V deste artigo podem ser celebradas parcerias com a iniciativa privada.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 22 de fevereiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.135, de 22 de fevereiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03133",
+   "short": "Lei 3133/2024",
+   "title": "Lei nº 3.133, de 22 de janeiro de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26297",
+   "first_law": "lei-2024-03133",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-02-05",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26297/lei_n_3.133_de_22_de_janeiro_de_2024_-_ver._jurandir_bengala.pdf",
+     "sha256": "3fe9a557b1f85be4724b0fc977a5d4a13cf215b9ee0fe52df55b1d50cc6d0c2e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.133 DE 22 DE JANEIRO DE 2024 \"Priorize o recapeamento e revitalização da pintura asfáltica das vias públicas exclusivas de ônibus do Sistema de Transporte Coletivo de Passageiros do Município de Porto Velho/RO e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Poderá priorizar, dentro das suas limitações e respeitando a organização financeira vigente, recapeamento e revitalização da pintura asfáltica das vias públicas exclusivas de ônibus do Sistema de Transporte Coletivo de Passageiros do Município de Porto Velho/RO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Nas vias referidas no artigo anterior o Poder Público poderá dar prioridade à instalação de recuo para desaceleração e aceleração dos ônibus e pontos de embarque e desembarque.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 22 de janeiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.133, de 22 de janeiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-00967",
+   "short": "LC 967/2023",
+   "title": "Lei Complementar nº 967, de 15 de dezembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26041",
+   "first_law": "lc-2023-00967",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-18",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/26041/lei_comp._no_967_de_15.12.2023.pdf",
+     "sha256": "acd60bb9acb391dd782facc0f5b9b6a01b45e5e25068b846a896788085a59d8d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 967, DE 15 DE DEZEMBRO DE 2023.\nAltera, acrescenta e dá nova redação a dispositivos da Lei Complementar nº 825, de 05 de outubro de 2020, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO, usando das atribuições que lhes são conferidas no inciso IV do Art. 87 da Lei Orgânica do Município de Porto Velho.\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Renumera o parágrafo único e acresce o § 2º ao Art. 1º da Lei Complementar nº 825, de 05 de outubro de 2020, que passa a vigorar com a seguinte redação:\n\"Art. 1º (…)\n§ 1º Para cumprimento desta Lei, os animais que se enquadram na situação definida no caput, receberão, após castração e conforme disponibilidade, identificação eletrônica individual e permanente, através de transponder - microchip para uso animal, por profissional Médico Veterinário devidamente habilitado e deverão ser registrados junto ao Órgão Municipal competente, em Sistema de Identificação Animal, existente no site da Subsecretaria Municipal de Meio Ambiente e Desenvolvimento Sustentável - SEMA.\n§ 2º Os animais inseridos nesta Lei são de espécie canina e felina, e para efeitos desta Lei, entende-se por:\nI - Abandono de animais: ato intencional de deixar o animal, que foi criado em ambiente doméstico, desamparado, correndo risco no ambiente externo, em vias e logradouros públicos ou privados, com o intuito de não mais reavê-los;\nII - Abrigo transitório: dependência apropriada para alojamento temporário e manutenção dos animais apreendidos;\nIII - Acumulador de animais: indivíduo que reúne um número exagerado de animais de estimação, sem ter como abrigá-los e alimentá-los de forma adequada, ao mesmo tempo em que nega essa incapacidade;\nIV - Adoção: aceitação voluntária e legal de animais por cidadãos que se comprometem e mantê-los em condições de bem-estar pela duração da vida deste animal;\nV - Animal apreendidos: todo e qualquer animal capturado por servidores credenciados pelo Município, compreendendo desde o instante da captura, transporte, alojamentos e destinação final;\nVI - Animais domésticos: são aqueles que possuem características apropriadas para a convivência com os seres humanos;\nVII - Animais comunitários: todos aqueles animais domesticados sem domicílio definido ou responsável identificado, que encontram o seu bem-estar em uma determinada comunidade de uma determinada região/local;\nVIII - Animais errantes: todo animal domesticado, livre e sem dono, que habita o meio urbano/urbanizado;\nIX - Autoridade fiscalizatória: médico veterinário competente do município, fiscais da Vigilância Sanitária e da Fundação Municipal do Meio Ambiente (FUNDAVE) ou outros a serem credenciados e treinados especificamente para a função de controle animal;\nX - Baixa renda: são, presumidamente, consideradas de baixa renda aqueles que estejam regularmente inscritos no Cadastro Único do Governo Federal. A inscrição no Cadastro Único deverá ser realizada na Secretaria Municipal da Assistência Social (SEMAS), ou diretamente no Centro de Referência de Assistência Social (CRAS); são, presumidamente, consideradas de baixa renda aqueles que possuírem renda mensal de até três salários mínimos por família; o município poderá adotar critérios diferenciados para classificar baixa renda;\nXI - Bem-estar animal: entende-se por bem-estar o estado do animal em relação às suas tentativas de se adaptar ao meio ambiente, considerando liberdade para expressar seu comportamento natural e ausência de fome, sede, desnutrição, doenças, ferimentos, dor ou desconforto, medo e estresse;\nXII - Cães mordedores viciosos: os causadores de mordeduras a pessoas e/ou outros animais, em logradouros públicos, condição constatada pela autoridade fiscalizatória ou mediante dois ou mais boletins de ocorrência policial;\nXIII - Cães perigosos: cães que colocam em risco a integridade de outros animais e/ou pessoas;\nXIV - Canis/Gatis: locais especialmente construídos para alojar cães e gatos;\nXV - Eutanásia: indução da cessação da vida, por meio de método tecnicamente aceitável e cientificamente comprovado, realizado, assistido e/ou supervisionado por médico veterinário, para garantir uma morte sem dor e sofrimento ao animal;\nXVI - Lar temporário: pessoa física ou pessoa jurídica que acolhe o animal em fase de tratamento e/ou recuperação e/ou de socialização;\nXVII - Manutenção inadequada: a manutenção de animais em contato direto ou indireto, com outros animais agressivos e/ou portadores de doenças infecciosas ou zoonoses, ou ainda, em alojamentos de dimensões inapropriadas a sua espécie ou porte, ou aqueles que permitam a proliferação de animais sinantrópicos;\nXVIII - Maus-tratos: qualquer ato, direto ou indireto, comissivo ou omissivo, que intencionalmente ou por negligência, imperícia ou imprudência provoque dor ou sofrimento desnecessários aos animais;\nXIX - Posse responsável: é a condição na qual o tutor do animal aceita e se compromete a assumir uma série de deveres centrados no atendimento das necessidades físicas, psicológicas e ambientais de seu animal, assim como prevenir os riscos (potencial de agressão, transmissão de doenças ou danos a terceiros) que seu animal possa causar à comunidade ou ao ambiente;\nXX - Tutor: É aquela pessoa voluntária, encarregada legal ou judicialmente de cuidar e zelar pelo bem-estar do seu animal. A tutela responsável é o conjunto de várias atitudes, envolvendo tutores e profissionais veterinários, com vistas ao bem-estar animal;\nXXI - Zoonose: infecção ou doença infecciosa transmissível naturalmente entre animais vertebrados e o homem, e vice-versa\nXXII - Protetor de Animais: Toda pessoa física ou entidade sem fins lucrativos que desempenham gratuitamente, atividades que busquem proteger, cuidar, conscientizar e resgatar animais em condições de vulnerabilidade.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Altera e acresce dispositivos à Lei Complementar nº 825, de 05 de outubro de 2020, que passa a vigorar com a seguinte redação:\n\"Art. 8º As entidades de Defesa e Proteção Animal, protetores avulsos e seus congêneres não necessitarão ser dotados de personalidade jurídica ou registro junto ao Conselho Regional de Medicina Veterinária do Estado de Rondônia, mas, deverão possuir Médico Veterinário como profissional responsável técnico e cadastro simplificado na SEMA. (NR)\n§ 4º A SEMA poderá disciplinar os requisitos e documentos mínimos para o cadastramento de Entidades de Defesa e Proteção Animal, protetores avulsos e seus congêneres para participar do Programa de Controle populacional da saúde e bem-estar de cães e gatos. (AC)\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. A doação poderá ser realizada, preferencialmente, com animais microchipados, castrados e cadastrados em Sistema de Identificação Animal (SAI) da SEMA. (NR)\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. É vedada a permanência de animais sem controle nas vias e logradouros públicos ou locais de livre acesso ao público, salvo se identificados como animais comunitários, conforme preceitua a Lei nº 2.878, de 08 de novembro de 2021. (NR)\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. Caso seja constatada a presença do proprietário no momento do recolhimento animal, a empresa contratada deverá entregar o animal ao tutor junto ao documento próprio de notificação. (NR)\n"
+      },
+      "art-0053": {
+       "label": "Art. 53",
+       "kind": "article",
+       "text": "Art. 53. Canis e gatis parceiros da SEMA, deverão garantir aos animais cães e gatos abrigados em suas dependências, espaço e condições que favoreçam a expressão de suas necessidades físicas, mentais e naturais. (NR)\n"
+      },
+      "art-0055": {
+       "label": "Art. 55",
+       "kind": "article",
+       "text": "Art. 55. A destinação dos resíduos sólidos deverá ser realizada de maneira ambientalmente correta. (NR)\n"
+      },
+      "art-0062": {
+       "label": "Art. 62",
+       "kind": "article",
+       "text": "Art. 62. A adoção de animais poderá ser realizada, preferencialmente, desde que estes estejam microchipados e cadastrados. (NR)\n"
+      },
+      "art-0063": {
+       "label": "Art. 63",
+       "kind": "article",
+       "text": "Art. 63. O abrigo não deverá admitir a superpopulação de animais, providenciando meios de fomentar a sua doação ou encaminhamento para outras unidades cadastradas na SEMA. (NR)\nParágrafo único. Excepcionalmente, em caso de acolhimento de urgência, ultrapassado limite populacional de capacidade do abrigo, o responsável pela instituição acolhedora deverá comunicar a SEMA, para que a mesma direcione aos animais, as entidades credenciadas. (AC)\n"
+      },
+      "art-0065": {
+       "label": "Art. 65",
+       "kind": "article",
+       "text": "Art. 65. (…)\nParágrafo único. O auxílio no fornecimento de ração animal deve variar de acordo com a quantidade de animais existentes em cada local cadastrado, e não poderá ser superior a 30% (trinta por cento) do quantitativo comprovado no respectivo chamamento público para distribuição de ração. (NR)\n"
+      },
+      "art-0068": {
+       "label": "Art. 68",
+       "kind": "article",
+       "text": "Art. 68. Caberá à SEMA avaliar a entidade de qualquer natureza que desenvolva programa sem fins lucrativos relacionados à proteção animal, analisando segundo parâmetros estipulados nesta Lei e no respectivo chamamento público do programa de recebimento de ração para alimentação animal ou ainda para o programa de castração. (NR)\n"
+      },
+      "art-0069": {
+       "label": "Art. 69",
+       "kind": "article",
+       "text": "Art. 69. A SEMA tem a prerrogativa de excluir a entidade participante do programa de auxílio de fornecimento de ração animal, respeitando o princípio do contraditório e ampla defesa, sem que isso importe em dever de indenizar a entidade, por qualquer motivo, nos casos em que houver descumprimento de quaisquer normas relativas ao bem estar animal, entre elas a não participação da entidade nas feiras de adoção responsável promovidas pela SEMA. (NR)\n"
+      },
+      "art-0070": {
+       "label": "Art. 70",
+       "kind": "article",
+       "text": "Art. 70. A aceitação de uma entidade como participante não cria nenhum vínculo jurídico obrigacional entre ela e a SEMA. (NR)\nParágrafo único. Após publicidade da homologação do resultado do respectivo chamamento público as Entidades de Defesa e Proteção Animal, protetores avulsos e seus congêneres passam a gozar dos objetos estabelecidos na concorrência. (AC)\n"
+      },
+      "art-0071": {
+       "label": "Art. 71",
+       "kind": "article",
+       "text": "Art. 71. São deveres das Entidades de Defesa e Proteção Animal, protetores avulsos e seus congêneres: (NR)\n"
+      },
+      "art-0076": {
+       "label": "Art. 76",
+       "kind": "article",
+       "text": "Art. 76. Para participar do Programa de Castração da SEMA, deve ser realizado cadastro prévio e quando solicitado, o munícipe deve apresentar os documentos constantes do respectivo edital de chamamento público. (NR)\n"
+      },
+      "art-0117": {
+       "label": "Art. 117",
+       "kind": "article",
+       "text": "Art. 117. Aplica-se no que couber o Anexo I desta Lei Complementar. (NR)\"\nArt. 3º Altera o caput, renumera o parágrafo único, altera sua redação e acresce os §§ 2º, 3º e 4º ao Art. 50 da Lei Complementar nº 825, de 05 de outubro de 2020, que passa a vigorar com a seguinte redação:\n\"Art. 50. Para tornar-se Lar temporário, deve ser realizado cadastramento junto à SEMA, onde ONG's, protetores avulsos e demais entidades, devem apresentar Requerimento de solicitação e cumprir com a regulamentação de cadastramento do órgão gestor ambiental.\n§ 1º Entidades de Defesa e Proteção Animal, protetores avulsos e seus congêneres que comprovadamente praticarem maus-tratos deverão ser penalizados nos termos da legislação vigente e poderão sofrer o recolhimento de todos os animais.\n§ 2º As sanções advindas do § 1º deste artigo, obedecerão ao devido processo administrativo, sendo vedada qualquer sanção de ofício.\n§ 3º Em caso de recolhimento dos animais, o auto de verificação das condições do local e saúde animal deverá ser lavrado, sendo os animais recolhidos em abrigos credenciados.\n§ 4º O retorno dos animais ao abrigo de origem poderá acontecer independentemente da deflagração de processo administrativo, sendo imprescindível, porém que a autoridade competente ateste a adequação do abrigo às exigências desta Lei.\"\nArt. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nArt. 5º Revogam-se os incisos I, II e III, e parágrafo único do Art. 76 e os Anexos II, III, IV e V, todos da Lei Complementar nº 825, de 05 de outubro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 967, de 15 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03125",
+   "short": "Lei 3125/2023",
+   "title": "Lei nº 3.125, de 14 de dezembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26185",
+   "first_law": "lei-2023-03125",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-19",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26185/lei_promulgada_-_3.125.pdf",
+     "sha256": "8a02044c748b65e74219a0a7cffd3c978793dd7d82e82a318cde8f66b6695691",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.125 DE 14 DE DEZEMBRO DE 2023 \"Dispõe sobre o ordenamento territorial e horário de funcionamento de entidades de tiro desportivo no Município de Porto Velho/RO.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º As entidades destinadas à prática e treinamento de tiro desportivo não estão sujeitas a distanciamento mínimo de quaisquer outras atividades.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As entidades descritas no artigo 1º poderão funcionar sem restrição de horário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 14 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.125, de 14 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
