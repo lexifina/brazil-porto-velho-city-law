@@ -1,0 +1,735 @@
+{
+ "country": {
+  "code": "BR-RO-PORTO-VELHO",
+  "name": "Porto Velho",
+  "slug": "brazil-porto-velho-city",
+  "lang": "pt",
+  "tz": "America/Porto_Velho",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Porto Velho (SAPL)",
+   "email": "sapl@portovelho.ro.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Porto Velho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.portovelho.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Porto Velho, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Porto Velho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.portovelho.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "11 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2022-03004": {
+   "label": "Lei nº 3.004, de 28 de dezembro de 2022",
+   "title": "\"Institui Normas para promover a segurança e a proteção dos profissionais da educação no Município de Porto Velho.\"",
+   "kind": "law",
+   "enacted": "2022-12-28",
+   "published": "2023-01-06",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/23632",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03000": {
+   "label": "Lei nº 3.000, de 26 de dezembro de 2022",
+   "title": "\"Fica autorizado a presença de uma técnica de enfermagem ou um familiar do paciente em todo procedimento de exame ginecológico realizado por médico(a) em clínicas, hospitais e consultórios no Município de Porto Velho-RO e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2022-12-26",
+   "published": "2022-12-29",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/23556",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02995": {
+   "label": "Lei nº 2.995, de 15 de dezembro de 2022",
+   "title": "\"Dispõe sobre instituir o \"SETEMBRO VERDE\" como mês de conscientização e orientação sobre doação de órgãos e tecidos no calendário oficial de eventos e atividades no município, cria a carteira de identificação, estabelece filas e vagas preferenciais em estacionamento para pessoa doadora de órgãos e tecidos no âmbito do município de Porto Velho\".",
+   "kind": "law",
+   "enacted": "2022-12-15",
+   "published": "2023-01-06",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/23588",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02994": {
+   "label": "Lei nº 2.994, de 15 de dezembro de 2022",
+   "title": "\"Institui a Página Oficial de Adoção Responsável e de Divulgação dos Animais Desaparecidos no âmbito (do) município de Porto Velho, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2022-12-15",
+   "published": "2023-01-06",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/23587",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02993": {
+   "label": "Lei nº 2.993, de 8 de dezembro de 2022",
+   "title": "Autoriza o Poder Executivo a Instituir a \"Semana da Segurança do Motociclista\" e dá outras providências",
+   "kind": "law",
+   "enacted": "2022-12-08",
+   "published": "2022-12-16",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/23270",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02992": {
+   "label": "Lei nº 2.992, de 8 de dezembro de 2022",
+   "title": "Institui o Programa Municipal de Conscientização e Prevenção à COVID-19 e suas variantes e dá outras providências",
+   "kind": "law",
+   "enacted": "2022-12-08",
+   "published": "2022-12-16",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/23269",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02986": {
+   "label": "Lei nº 2.986, de 30 de novembro de 2022",
+   "title": "\"Concede o Titulo de Utilidade Pública à ASSOCIAÇÃO BENEFICIENTE SOCIAL-CRECHE REVIVER.\"",
+   "kind": "law",
+   "enacted": "2022-11-30",
+   "published": "2022-12-08",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/23192",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02983": {
+   "label": "Lei nº 2.983, de 16 de novembro de 2022",
+   "title": "Autoriza o Executivo Municipal a Adotar o Programa de Prevenção às Drogas \"Esporte sim, Drogas não\", e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2022-11-16",
+   "published": "2022-11-24",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/22860",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02982": {
+   "label": "Lei nº 2.982, de 8 de novembro de 2022",
+   "title": "Dispõe sobre a instituição da política municipal para acompanhamento integral de alunos com dislexia, Transtorno de Déficit de Atenção com Hiperatividade (TDAH), altas habilidades ou outros transtornos de aprendizagem no âmbito de Porto Velho-RO.",
+   "kind": "law",
+   "enacted": "2022-11-08",
+   "published": "2022-11-16",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/22693",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02980": {
+   "label": "Lei nº 2.980, de 8 de novembro de 2022",
+   "title": "Dispõe sobre a proibição do corte de fornecimento de água e energia em residências de pessoas com síndrome clínica de Transtorno do Espectro Autista - TEA no Município de Porto Velho e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-11-08",
+   "published": "2022-11-16",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/22692",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02977": {
+   "label": "Lei nº 2.977, de 25 de outubro de 2022",
+   "title": "Autoriza o Executivo a não contratar para cargos públicos pessoa condenada por feminicídio, violência doméstica ou por violência contra pessoas vulneráveis e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-10-25",
+   "published": "2022-11-03",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/22546",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2022-03004",
+   "short": "Lei 3004/2022",
+   "title": "Lei nº 3.004, de 28 de dezembro de 2022",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/23632",
+   "first_law": "lei-2022-03004",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-06",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2022/23632/lei_3.004.pdf",
+     "sha256": "5eb147c7afd3155af615bf1542cd30b032a0d776ec5bbd4114901dc6477d86c4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.004 DE 28 DE DEZEMBRO DE 2022 \"Institui normas para promover a segurança e a proteção dos profissionais da educação no Município de Porto Velho''.\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador EDWILSON NEGREIROS, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nL E I :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam instituídas normas para promover a segurança e a proteção dos profissionais da educação no município de Porto Velho, no exercício de suas atividades laborais e medidas a serem adotadas em caso de violência e ameaça ao ambiente escolar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os efeitos desta Lei são considerados:\nI - Profissionais da educação da rede pública municipal de ensino de Porto Velho, os docentes, os servidores de suportes pedagógico, os inspetores de alunos, os orientadores educacionais, os coordenadores pedagógicos, os diretores e demais servidores que desenvolvam suas atividades no ambiente escolar ou em qualquer outro ambiente de aprendizagem em que o profissional servidor da Secretaria de Educação esteja atuando;\nII - Ambiente escolar, o espaço físico da escola, seus anexos e seus arredores, o ambiente pedagógico ou qualquer outro espaço onde atividades educacionais0 sejam desenvolvidas;\nIII - Violência contra o servidor profissional da educação, qualquer ação ou omissão decorrente, direta ou indiretamente, do exercício de sua profissão, que lhe cause morte, lesão corporal, dano patrimonial, dano psicológico ou psiquiátrico, incluída ameaça a sua integridade física ou patrimonial;\nIV - Ameaça, qualquer ação por palavra, ato, gesto ou meio simbólico, escrito ou verbal, inclusive virtual, que imponha a intenção de causar mal injusto e grave aos profissionais da educação, ao corpo docente e à coletividade no ambiente escolar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para fins de prevenção, proteção e combate à violência nas escolas, as instituições de ensino da rede pública do município de Porto Velho, deverão:\nI - Estimular professores e alunos, famílias e comunidades à promoção de atividades de reflexão como seminários, debates anuais e encontros que promovam a análise da violência contra os profissionais da educação e das ameaças contra o ambiente escolar;\nII - Adotar medidas preventivas e corretivas para situação em que os profissionais da educação, em decorrência de suas funções, sejam vítimas de violência ou corram riscos quanto à sua integridade física ou moral;\nIII - Estabelecer, em parceria com a comunidade escolar, normas de segurança e proteção de seus educadores como parte integrante de sua proposta pedagógica;\nIV - Realizar o levantamento de dados através da coleta direta e periódica dos casos identificados de evasão escolar para elaboração de diagnóstico;\nV - Propor a articulação, através de comitês intersetoriais nos territórios onde se localizam as unidades escolares, com as áreas mental e assistência social do estado, acompanhamento e resgate dos alunos evadidos, em parceria com as famílias e a comunidade;\nVI - Criar e manter protocolo on-line para registro de ameaça ou agressão física ou verbal, com fácil acesso e uso com ampla divulgação, nas escolas e nas superintendências regionais de ensino;\nVII - Promover e demonstrar o respeito aos profissionais da educação como medida indispensável ao pleno desenvolvimento da comunidade escolar;\nVIII - Promover a realização de seminários e palestras informando os procedimentos a serem adotados em caso de violência ou ameaça no ambiente escolar, comando com o envolvimento dos alunos, dos grêmios, dos servidores das escolas e das superintendências regionais;\nIX - Realizar atividades extracurriculares voltadas ao combate à violência, com objetivo de desenvolver a conscientização dos envolvidos;\nX - Promover formação continuada dos profissionais da comunidade escolar para atuar em casos de mediação de conflitos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Na hipótese de prática de violência verbal, grave ameaça ou recorrência, deverá a unidade escolar, através da chefia superior do profissional agredido, adotar as seguintes providências:\nI - Acionar imediatamente a Polícia Militar comunicando o fato ocorrido, com o devido registro no órgão competente;\nII - Até três horas após a agressão:\na) Encaminhar o servidor agredido ao atendimento de saúde;\nb) Acompanhar o servidor agredido ao estabelecimento de ensino, se necessário, para a retirada de seus pertences;\nc) No caso de violência praticada por aluno menor de dezoito anos, comunicará o fato ocorrido aos seus pais ou ao responsável legal do agressor e acionar o Conselho Tutelar e o Ministério Público;\nd) Comunicar oficialmente, por escrito, à direção de ensino pertinente acerca da agressão ocorrida;\ne) Informar ao servidor os direitos a ele conferidos, em especial sobre o protocolo on-line a que se refere o inciso VI do artigo 3º.\nIII - Até trinta e seis horas após a agressão:\na) Proceder ao registro em ata do ocorrido, contendo relato do servidor agredido;\nb) Dar ciência à equipe multidisciplinar para que esta promova o acompanhamento psicológico, social e jurídico da vítima no ambiente escolar;\nc) Adotar as medidas necessárias para garantir o afastamento do servidor vítima de agressão do convívio com o agressor no ambiente escolar, possibilitando ao servidor, conforme o caso, o direito de mudar de turno ou de local de trabalho ou de se afastar de suas atividades, assegurada a percepção total de sua remuneração, observada a legislação pertinente.\nParágrafo único. Caso o prazo previsto para o atendimento do disposto na alínea \"c\" do inciso III do caput não cumprido em razão de licença para tratamento de saúde da vítima, o direito de mudar de turno ou de local de trabalho será assegurado ao servidor imediatamente após o regresso às atividades.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Na hipótese de violência verbal ou ameaça contra o servidor, sua chefia imediata adotará as medidas cabíveis para assegurar a integridade física e mental do servidor e, no que couber as providências previstas no inciso I, nas alíneas \"c\", \"d\" e \"e\" do inciso II a \"a\", \"b\" e \"c\" do inciso III do art. 4º, observados os prazos estabelecidos nesse artigo para essas providências.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A unidade escolar, após avaliar a ocorrência e justificar em registro fundamentado, poderá optar:\nI - Pelo afastamento temporário do ofensor/agressor, com as comunicações e anotações de praxe;\nII - Transferência do ofensor/agressor para outra unidade escolar sem prejuízo do ano letivo em curso, conforme gravidade do caso;\nIII - Transferência do profissional agredido para outra escola, a pedido do agredido, caso seja avaliado que não há mais condições de sua permanência naquela unidade de ensino onde sofreu a agressão ou ameaça;\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A unidade escolar deverá ainda comunicar/notificar o fato:\nI - Aos pais e responsáveis;\nII - À Promotoria de Justiça da Infância e Juventude para apuração do ato infracional cometido, se menor de idade o ofensor/agressor;\nIII - À Promotoria de Justiça para apuração do crime cometido, se maior de idade o ofensor/agressor;\nIV - Ao Conselho Tutelar para que se façam os devidos encaminhamentos diante das especificações do caso, se menor de idade o ofensor/agressor.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O gestor escolar, poderá ainda, propor aos órgãos jurisdicionais competentes a inclusão do agressor e, se necessário, de seus pais ou responsável legal, em programa oficial ou comunitário de Assistência e Orientação, conforme disposto no art. 101, incisos II e IV da Lei nº 8.069, de 13 de julho de 1990, que dispõe sobre o Estatuto da Criança e do Adolescente.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Em caso de incapacidade para trabalho, será agendada avaliação pericial para o servidor agredido.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 Caso comprovado ato de violência contra profissional de ensino que importe em dano material, físico ou moral, responderão solidariamente a família do ofensor/agressor se menor, o ofensor e a unidade escolar.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 O agressor terá assegurado o direito de defesa e será garantida sua permanência no Sistema Municipal de Ensino, com vistas ao pleno desenvolvimento como pessoa, ao preparo para o exercício da cidadania e à qualificação para o trabalho, se menor de idade.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 A inobservância das normas contidas nesta Lei, por omissão de servidor ou prestador de serviço público da rede municipal, implicará responsabilidade administrativa a quem direta ou indiretamente tenha dado ao ato, sem prejuízo, das medidas penais e civis cabíveis.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCâmara Municipal de Porto Velho, 28 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.004, de 28 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03000",
+   "short": "Lei 3000/2022",
+   "title": "Lei nº 3.000, de 26 de dezembro de 2022",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/23556",
+   "first_law": "lei-2022-03000",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-29",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2022/23556/lei_3.000.pdf",
+     "sha256": "93ad41f3271449a8b8a5874ae78672ecb89184f7886f09ef9cc026fab1f9f1a8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.000 DE 26 DE DEZEMBRO DE 2022 \"Fica autorizado a presença de uma técnica de enfermagem ou um familiar do paciente em todo procedimento de exame ginecológico realizado por médico(a) em clínicas, hospitais e consultórios no Município de Porto Velho - RO, e dá outras providências''.\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador EDWILSON NEGREIROS, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nL E I :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado que todo procedimento de exame ginecológico realizado por médico(a) em clínicas, hospitais e consultórios no Município de Porto Velho, Estado de Rondônia, deverão ser realizados na presença de uma técnica de enfermagem ou de familiar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Cabe ao Poder Executivo através da Secretaria Municipal de Saúde a adoção das medidas cabíveis para a observação e obediência a esta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O prazo para adequação das Clínicas, Consultórios e Hospitais a esta Lei, se dará no prazo de 90 (noventa) dias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCâmara Municipal de Porto Velho, 26 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.000, de 26 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02995",
+   "short": "Lei 2995/2022",
+   "title": "Lei nº 2.995, de 15 de dezembro de 2022",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/23588",
+   "first_law": "lei-2022-02995",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-06",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2022/23588/lei_2.995.pdf",
+     "sha256": "2feaf16157cfc75cce16bea24053eedb9630eab38e7fc23ebddcd78549a1ab73",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 2.995 DE 15 DE DEZEMBRO DE 2022 \"Dispõe sobre o instituir o SETEMBRO VERDE como mês de conscientização e orientação sobre doação de órgãos e tecidos no calendário oficial de eventos e atividades do município, cria a carteira de identificação, estabelece filas e vagas preferenciais em estacionamento para pessoa doadora de órgãos e tecidos no âmbito do Município de Porto Velho e dá outras providências..'' FAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador EDWILSON NEGREIROS, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nL E I :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no âmbito do município de Porto Velho/RO o \"Setembro Verde\", sendo setembro o mês de conscientização e orientação sobre a doação de órgãos e tecidos.\nParágrafo único. Em conformidade com a Lei Federal nº 11.584, de 28 de setembro de 2007, o Dia Nacional de Doação de Órgãos e Tecidos é comemorado na data de 27 de setembro de todo ano, passando essa data a fazer parte do Calendário Oficial de Eventos e Atividades do Município e instituída como o Dia Municipal de Doação de Órgãos e Tecidos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Público, a sociedade civil organizada e grupos organizados de pessoas a realizar eventos e atividades, a exemplo de campanhas, debates, seminários, aulas, palestras, divulgação em meios de comunicação do município, distribuição de panfletos, cartilhas, cartazes com ações educativas, entre outras atividades que contribuam para o incentivo e conscientização sobre a doação de órgãos e tecidos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica instituída, em âmbito municipal, a Carteira de Identificação da Pessoa Doadora de Órgãos e Tecidos, destinada a conferir identificação à pessoa doadora, no âmbito do município de Porto Velho.\nParágrafo único. A Carteira de Identificação da Pessoa Doadora será expedida gratuitamente, mediante apresentação de Carteira de Identidade e/ou Carteira Nacional de Habilitação, onde há observação sobre doação e das seguintes informações:\nI - nome completo, filiação, local e data de nascimento, número da carteira de identidade civil, número de inscrição no Cadastro de Pessoas Físicas (CPF), tipo sanguíneo, endereço residencial completo, número de telefone e e-mail do identificado;\nII - fotografia no formato 3cm x 4cm e assinatura ou impressão digital do identificado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Verificada a regularidade da documentação recebida, o competente Órgão Municipal responsável pela expedição da Carteira de Identificação da Pessoa Doadora determinará sua emissão no prazo de 30 (trinta) dias.\nParágrafo único. A responsabilidade e controle pela expedição da Carteira de Identificação da Pessoa Doadora será da Secretaria Municipal de Assistência Social e Família - SEMASF, através do Centro de Referência de Assistência Social - CRAS.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A Carteira de Identificação da Pessoa Doadora de Órgãos e Tecidos será emitida somente a residentes do município de Porto Velho.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O atendimento preferencial previsto nesta Lei terá o mesmo tratamento daquele concedido às pessoas com deficiência, os idosos com idade igual ou superior a 60 (sessenta) anos, as gestantes, as lactantes, as pessoas com crianças de colo e pessoas com obesidade, nos termos da Lei Federal nº 10.048, de 08 de novembro de 2000. Além destes direitos, a pessoa doadora será beneficiária de:\nI - pronto atendimento e prioridade no atendimento pessoal e no acesso aos serviços públicos e privados para o trato de assuntos de seu interesse, inclusive quando representado por seu responsável legal; e\nII - gratuidade no transporte municipal de passageiros.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Será permitido à Pessoa Doadora de Órgãos e Tecidos estacionar em todas as áreas de estacionamento aberto ao público, de uso público ou privado, de uso coletivo e em vias públicas, nas vagas já destinadas aos portadores de deficiência, desde que devidamente identificados, conforme dispõe o caput do artigo 47 da Lei nº 13.146/15.\nParágrafo único. A fiscalização deverá ser feita através dos órgãos de trânsito competentes.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Fica determinado o direito à isenção de taxa de inscrição em concurso público municipal no âmbito de Porto Velho, para pessoa devidamente registrada como doador de órgãos e tecidos.\nParágrafo único. Lei específica deverá regulamentar os regramentos para concessão da isenção.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 15 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.995, de 15 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02994",
+   "short": "Lei 2994/2022",
+   "title": "Lei nº 2.994, de 15 de dezembro de 2022",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/23587",
+   "first_law": "lei-2022-02994",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-06",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2022/23587/lei_2.994.pdf",
+     "sha256": "3c735d33419daf64b08d0e7dcdb81e51cdbebf9b6fd6526222835ca382e3e79a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 2.994 DE 15 DE DEZEMBRO DE 2022 \"Autoriza o Poder Executivo a criar a página oficial de adoção responsável e de divulgação dos animais desaparecidos no âmbito do Município de Porto Velho, e dá outras providências.''.\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador EDWILSON NEGREIROS, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nL E I :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza o Poder Público Municipal a criar a Página Oficial de adoção responsável e de divulgação permanente de animais (cães e gatos), retirados de situação de rua, de maus-tratos e daqueles que estão em abrigos públicos, privados, ONGs e lares temporários, bem como para divulgação de animais desaparecidos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Na página deverá conter as imagens dos animais (cães e gatos), disponíveis para adoção e/ou desaparecidos, bem como todas as informações necessárias que facilite sua adoção, ou identificação quando reencontrado.\nParágrafo único. No caso específico de animais desaparecidos os propensos donos deverão apresentar comprovação, atestando de fato a sua condição de tutor do animal, e a comprovação de que trata este parágrafo se refere a registros fotográficos, imagens, documentos, testemunhas relato de veterinários.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Caberá à Secretaria Municipal de Meio Ambiente e Desenvolvimento Sustentável - SEMA, gestora da política de bem-estar animal a responsabilidade pela criação e alimentação da página com dados advindos das Organizações Não-Governamentais/ONG's, protetores independentes, abrigos, e de outros que atuem na defesa da causa animal, e ainda dos donos que tiveram seus animais desaparecidos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º No caso específico de animais desaparecidos qualquer cidadão poderá solicitar a SEMA que inclua na página oficial, as imagens, dados e localização de animais que se encontrem perdidos, vagando pelas ruas da cidade.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução da presente Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessárias.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCâmara Municipal de Porto Velho, 15 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.994, de 15 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02993",
+   "short": "Lei 2993/2022",
+   "title": "Lei nº 2.993, de 8 de dezembro de 2022",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/23270",
+   "first_law": "lei-2022-02993",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-16",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2022/23270/lei_n_2.993_de_08_de_dezembro_de_2022.pdf",
+     "sha256": "b06c41502f66f12cd3359cebc1ca4fefe1c0cf986a58381a61e0ee7cc6e21382",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 2.993 DE 08 DE DEZEMBRO DE 2022 \"Autoriza o Poder Executivo a instituir a \"Semana de Segurança do Motociclista\" e dá outras providências''.\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador EDWILSON NEGREIROS, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nL E I :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Semana da Segurança do Motociclista no Município de Porto Velho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O objetivo da instituição da Semana de Segurança no Município é realizar eventos que conscientizem os condutores, bem como a toda a população sobre o uso consciente de motociclos, proporcionando gradativa redução de acidentes nesta modalidade de transporte, como campanhas educativas:\nI - para a redução do número de acidentes;\nII - voltadas à pilotagem responsável;\nIII - sobre o uso de álcool e demais substâncias entorpecentes;\nIV - sobre a fiscalização intensiva quanto ao uso de equipamentos de segurança; e\nV - sobre a segurança de circulação e a conduta no trânsito.\nParágrafo único. As atividades de que trata esta Lei se darão anualmente na segunda semana do mês de setembro e serão coordenadas pelo Poder Executivo, por intermédio da Secretaria de Planejamento, Orçamento e Gestão - SEMPOG.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica o Poder Executivo autorizado a regulamentar a presente Lei, por meio de Decreto Executivo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As obras literárias que serão disponibilizadas no formato digital inicialmente serão aquelas de domínio público, já com o intuito de aquisição de obras digitais de empreendedores locais.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 08 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.993, de 8 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02992",
+   "short": "Lei 2992/2022",
+   "title": "Lei nº 2.992, de 8 de dezembro de 2022",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/23269",
+   "first_law": "lei-2022-02992",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-16",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2022/23269/lei_n_2.992_de_08_de_dezembro_de_2022.pdf",
+     "sha256": "caa368904677617d513f3ee8cb08a63204959cc7fc261b560a32608341cdbd95",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 2.992 DE 08 DE DEZEMBRO DE 2022 \"Institui o Programa Municipal de Conscientização e Prevenção à COVID-19 e suas variantes e dá outras providências''.\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador EDWILSON NEGREIROS, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nL E I :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa de Conscientização de Prevenção à COVID-19 e suas variantes no Município de Porto Velho.\nParágrafo único. As ações do programa acontecerão de forma permanente e descentralizada em toda a cidade - especialmente nas regiões periféricas do município - enquanto perdurar o período de situação de emergência em saúde pública.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São objetivos do Programa:\nI - conscientizar a população sobre a gravidade e os perigos do novo coronavírus e suas variantes, bem como sobre a necessidade de utilização de equipamentos de proteção individual sempre que em locais públicos e em presença de pessoas alheias às de convívio familiar e doméstico;\nII - conscientizar a população para o correto descarte das máscaras descartáveis utilizadas, prevenindo assim a possível contaminação de outras pessoas, especialmente os/as trabalhadores/as da limpeza pública e trabalhadores/as das cooperativas de materiais recicláveis;\nIII - instruir a população sobre os meios e formas de proteção, esclarecendo sobre a necessidade de vacinação e distanciamento social como únicas formas de solução para a superação da pandemia pelo novo coronavírus;\nIV - distribuir equipamentos de proteção individual gratuitamente, como máscaras de proteção facial e álcool gel, de forma a incentivar o uso destes materiais por toda a população do Município;\nV - realizar a testagem individual de forma gratuita para toda população que apresentar os primeiros sintomas e procurar o atendimento nas unidades de saúde ou durante as ações deste Programa;\nVI - reduzir a propagação do novo coronavírus através da assistência àqueles que tiverem resultado positivo no processo de testagem em massa.\n§ 1º Para a distribuição de equipamentos individuais, estabelecida no inciso III, serão observadas as especificidades técnicas de equipamentos de proteção individual que sejam suficientes para proteção não apenas do vírus originário como de suas variantes, a exemplo das máscaras faciais protetoras do tipo PFF2 ou N95 e o álcool gel grau 77º GL ou 70º INPM.\n§ 2º A testagem estabelecida no inciso IV poderá ser feita com a utilização do exame molecular de resultado rápido PCR-RT, constituído pela introdução de cotonetes estéreis para recolhimento de amostras de secreções respiratórias nasofaringes.\n§ 3º As atividades e mobilizações referidas neste artigo serão desenvolvidas em consonância com os princípios do Sistema Único de Saúde e com as recomendações da Organização Mundial de Saúde (OMS), de modo integrado em toda a administração pública, com entidades da sociedade civil organizada e organismos internacionais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Durante o período do Programa, serão colocadas tendas com materiais e insumos, referentes a prevenção à COVID-19 e suas variantes, bem como com participação dos profissionais da área de saúde, em locais estratégicos de maior circulação de pessoas, nas sedes das regionais da administração pública municipal.\nParágrafo único. Os materiais e insumos de que trata o caput são, dentre outros, materiais escritos com esclarecimentos do tema e distribuição em massa, de álcool 70% em gel e máscaras PFF2 ou N95.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As ações previstas nos artigos 2º e 3º deverão ser realizadas com a participação de profissionais de diversas áreas, executando o manuseio com os testes, os quais deverão ser realizados por médicos, enfermeiros, técnicos de enfermagem, farmacêuticos, agentes comunitários de saúde, entre outros profissionais da saúde com aptidão e capacitação para a aplicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 08 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.992, de 8 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02986",
+   "short": "Lei 2986/2022",
+   "title": "Lei nº 2.986, de 30 de novembro de 2022",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/23192",
+   "first_law": "lei-2022-02986",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-08",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2022/23192/lei_n_2.986.pdf",
+     "sha256": "96f7a795520596af8444ae7cc657f64b82d85935b9fa52813a28ae4430c7e381",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 2.986 DE 30 DE NOVEMBRO DE 2022 \"Concede o Título de Utilidade Pública à ASSOCIAÇÃO BENEFICENTE SOCIAL CRECHE REVIVER''.\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador EDWILSON NEGREIROS, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nL E I :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Concede o Título de Utilidade Pública à ASSOCIAÇÃO BENEFICENTE SOCIAL CRECHE REVIVER - ABSCR, sua sede fica localizada no endereço Rua Interlagos nº 217 com Rio Preto, Bairro Mariana, no Loteamento Ayrton Senna, Porto Velho, associação de direito civil sem fins lucrativos, de duração indeterminada, fundada em 29 de maio de 2002, inscrita no CNPJ nº 05.077.865/0001-70.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 30 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.986, de 30 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02983",
+   "short": "Lei 2983/2022",
+   "title": "Lei nº 2.983, de 16 de novembro de 2022",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/22860",
+   "first_law": "lei-2022-02983",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-24",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2022/22860/lei_2.983.pdf",
+     "sha256": "36e738921d97c2fd268c33d5b8a2c599ffa3e6317e8d02cee305255edfd325ee",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 2.983 DE 16 DE NOVEMBRO DE 2022 Autoriza o Executivo Municipal a adotar o Programa de Prevenção às Drogas \"Esporte Sim, Drogas Não\" e dá outras providências.\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador EDWILSON NEGREIROS, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nL E I :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a adotar o programa de prevenção e combate às droga, denominado \"Esporte Sim, Drogas Não\", em parceria com as quadras esportivas, academias de ginástica, bem como escolas privadas e da Rede Pública Municipal e também com as universidade privadas do Município de Porto Velho.\nParágrafo único. O programa que trata o caput deste artigo terá como público alvo as crianças, adolescentes e jovens de ambos os gêneros.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A parceria de que trata o Art. 1º deverá ser firmada com os proprietários das quadras e academias que voluntariamente disponibilizarem para tanto, sem ônus para o Executivo Municipal e para os munícipes, horários vagos para prática de esportes em todas modalidades em suas dependências, bem como os responsáveis pelas escolas privadas e pelas escolas públicas municipais e universidades privadas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As associações beneficentes, casas de apoio e os templos religiosos que realizam o trabalho de combate às drogas poderão realizar parceria com o Executivo Municipal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Executivo Municipal designará o órgão competente para ser responsável pela coordenação, supervisão e execução do programa.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 16 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.983, de 16 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02982",
+   "short": "Lei 2982/2022",
+   "title": "Lei nº 2.982, de 8 de novembro de 2022",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/22693",
+   "first_law": "lei-2022-02982",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-16",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2022/22693/lei_2.982.pdf",
+     "sha256": "48101129ffc7c1529a73cf79e6e6c9ecbf7396460a425423d3aea90f41410ea1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 2.982 DE 08 DE NOVEMBRO DE 2022 Dispõe sobre a instituição da política municipal para acompanhamento integral de alunos com dislexia, Transtorno de Déficit de Atenção com Hiperatividade (TDAH), altas habilidades ou outros transtornos de aprendizagem no âmbito de Porto Velho-RO.\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador EDWILSON NEGREIROS, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nL E I :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a política municipal para acompanhamento integral de estudantes com dislexia, Transtorno de Déficit de Atenção com Hiperatividade (TDAH), altas habilidades e outros transtornos de aprendizagem.\nParágrafo único. Esta Lei tem caráter complementar à Lei Federal nº 14.254, de 30 de novembro de 2021, para o acompanhamento integral, além da identificação e acompanhamento precoce das questões previstas no caput.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São princípios e diretrizes desta política:\nI - Concretização do direito social à educação, previsto no Art. 205, da Constituição da República Federativa do Brasil;\nII - Promoção e incentivo para o pleno desenvolvimento pessoal e com qualidade;\nIII - Valorização da diversidade no processo de aprendizagem favorecendo a igualdade de oportunidade;\nIV - Ampliar e efetivar a pesquisa, a formação continuada, a aplicação e manutenção de tecnologias educacionais no ambiente escolar, que facilitem o processo de aprendizagem;\nV - Acesso à informação e a conscientização de toda a sociedade sobre dislexia, TDAH e outros transtornos de aprendizagem;\nVI - Desenvolvimento da autonomia, independência e acessibilidade, favorecendo o processo de inclusão escolar dos estudantes; e\nVII - Diminuição da evasão escolar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Será assegurado o acompanhamento multidimensional, nos termos de regulamentação, aos alunos com dislexia, Transtorno de Déficit de Atenção com Hiperatividade (TDAH), altas habilidades e outros transtornos de aprendizagem, como disposto no Art. 3º da Lei Federal nº 14.254, de 30 de novembro de 2021.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas advindas da aplicação desta Lei serão custeadas pelo orçamento destinado à Secretaria Municipal de Educação e Secretaria Municipal de Saúde.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 08 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.982, de 8 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02980",
+   "short": "Lei 2980/2022",
+   "title": "Lei nº 2.980, de 8 de novembro de 2022",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/22692",
+   "first_law": "lei-2022-02980",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-16",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2022/22692/lei_2.980.pdf",
+     "sha256": "b19dc09b6c4a66e9170bb66d994a6eb2c2f1249fe9e023676d0d1138f3b40cbf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 2.980 DE 08 DE NOVEMBRO DE 2022 Dispõe sobre a proibição do corte de fornecimento de água e energia em residências de pessoas com síndrome clínica de Transtorno do Espectro Autista - TEA no Município de Porto Velho e dá outras providências.\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador EDWILSON NEGREIROS, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nL E I :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica proibido às concessionárias de fornecimento de água tratada e energia elétrica, o corte do fornecimento dos respectivos serviços no Município de Porto Velho/RO por motivo de inadimplência em residências de pessoas com síndrome clínica de Transtorno do Espectro Autista, das 00:01 (zero horas e minuto) horas de sexta-feira até às 08:00 (oito) horas da segunda-feira subsequente.\nParágrafo único. A suspensão do fornecimento de água tratada e energia por falta de pagamento das tarifas respectivas somente poderá ocorrer mediante prévia comunicação por parte da empresa prestadora do serviço ao usuário.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A presente proibição de corte de serviços se estende, também, às 00:01 (zero horas e um minuto) horas do último dia útil antecedente a qualquer feriado (nacional, estadual ou municipal) e ponto facultativo até às 08:00 (oito) horas do primeiro dia útil subsequente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica o Poder Executivo autorizado a regulamentar a presente lei, definindo a forma e o valor das sanções a serem aplicadas às concessionárias, em caso de descumprimento.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para obter a comprovação desta necessidade, deverá apresentar Carteira de Identificação da Pessoa com Transtorno do Espectro Autista (CIPTEA), junto a concessionárias de fornecimento de água tratada e energia elétrica, pronto atendimento e prioridade no atendimento e no acesso aos serviços, conforme Art. 3º da Lei 12.764, de 27 de Dezembro de 2012.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação, revogando-se disposições em contrário.\nCâmara Municipal de Porto Velho, 08 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.980, de 8 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02977",
+   "short": "Lei 2977/2022",
+   "title": "Lei nº 2.977, de 25 de outubro de 2022",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/22546",
+   "first_law": "lei-2022-02977",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-03",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2022/22546/lei_no_2.977_de_25.10.2022.pdf",
+     "sha256": "adcf0782fc9e4f43b684b0ceb237f8bb985ce04aad49591dbc70a833fa69f033",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 2.977 DE 25 DE OUTUBRO DE 2022 \"Autoriza o Executivo a não contratar para cargos públicos pessoa condenada por feminicídio, violência doméstica ou por violência contra pessoas vulneráveis e dá outras providências.'' FAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador EDWILSON NEGREIROS, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nL E I :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza o Executivo a não contratar para cargos públicos no Município de Porto Velho - RO, no âmbito da Administração direta e indireta, pessoa condenada com sentença transitada em julgado pelo crime de feminicídio, estupro, estupro de vulnerável, assédio sexual ou violência doméstica contra mulheres e/ou contra gestantes.\n§ 1º - Entende-se por violência doméstica a agressão: física, psicológica sexual, patrimonial ou moral.\n§ 2º - A vedação ao acesso a cargo público será a partir de condenação com decisão transitada em julgado e até o total cumprimento da sentença penal condenatória.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo regulamentará esta Lei, no que couber, no prazo de 60 (sessenta) dias a contar de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias suplementadas oportunamente se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCâmara Municipal de Porto Velho, 25 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.977, de 25 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
