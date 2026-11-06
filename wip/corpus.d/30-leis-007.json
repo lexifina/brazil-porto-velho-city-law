@@ -1,0 +1,631 @@
+{
+ "country": {
+  "code": "BR-RO-PORTO-VELHO",
+  "name": "Porto Velho",
+  "slug": "brazil-porto-velho-city",
+  "lang": "pt",
+  "tz": "America/Porto_Velho",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Porto Velho (SAPL)",
+   "email": "sapl@portovelho.ro.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Porto Velho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.portovelho.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Porto Velho, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Porto Velho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.portovelho.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "10 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2024-03198": {
+   "label": "Lei nº 3.198, de 2 de julho de 2024",
+   "title": "\"Institui o Programa Pequenos Atletas.\"",
+   "kind": "law",
+   "enacted": "2024-07-02",
+   "published": "2024-07-05",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26882",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03197": {
+   "label": "Lei nº 3.197, de 2 de julho de 2024",
+   "title": "\"Cria a figura dos Cães e Gatos Comunitários, estabelece normas para registro e atendimento no Município de Porto Velho e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-07-02",
+   "published": "2024-07-05",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26881",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03196": {
+   "label": "Lei nº 3.196, de 2 de julho de 2024",
+   "title": "\"Fica autorizado o dia 20 de novembro - Dia da Consciência Negra - como feriado municipal, no Município de Porto Velho e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-07-02",
+   "published": "2024-07-05",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26880",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03195": {
+   "label": "Lei nº 3.195, de 2 de julho de 2024",
+   "title": "\"Dispõe sobre a suspensão da aplicação de multas de trânsito geradas por câmeras de segurança, conhecidas como \"pardais\", no Município de Porto Velho, durante o período noturno, visando a proteção e segurança dos condutores em face dos riscos de violência urbana durante a madrugada.\"",
+   "kind": "law",
+   "enacted": "2024-07-02",
+   "published": "2024-07-05",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26879",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03182": {
+   "label": "Lei nº 3.182, de 15 de maio de 2024",
+   "title": "\"Autoriza a criação de programa de capacitação de agentes comunitários de saúde para a realização de acolhimento a vítimas de violência doméstica no Município, denominado Agente Acolhedor, e dá outras providências. ''",
+   "kind": "law",
+   "enacted": "2024-05-15",
+   "published": "2024-05-17",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26862",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03171": {
+   "label": "Lei nº 3.171, de 29 de abril de 2024",
+   "title": "\"Altera a denominação da rua Farrapos, localizada no bairro São Francisco, para a rua Dona Helena, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-04-29",
+   "published": "2024-05-06",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26503",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03160": {
+   "label": "Lei nº 3.160, de 9 de abril de 2024",
+   "title": "\"Fica autorizado a fixação de cartazes informativos sobre o Serviço Disque denúncia nacional de violência contra crianças e adolescentes \"DISQUE 100\" nos estabelecimentos públicos e privados no Município de Porto Velho e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-04-09",
+   "published": "2024-04-12",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26463",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03159": {
+   "label": "Lei nº 3.159, de 9 de abril de 2024",
+   "title": "\"Institui o Programa de Participação Cidadã por Meio das Redes Sociais Oficiais do Poder Executivo no Município de Porto Velho. \"",
+   "kind": "law",
+   "enacted": "2024-04-09",
+   "published": "2024-04-12",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26462",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03158": {
+   "label": "Lei nº 3.158, de 9 de abril de 2024",
+   "title": "\"Dispõe sobre o diagnóstico e tratamento da Dislexia, do Transtorno do Déficit de Atenção com Hiperatividade - TDAH, dentre outros distúrbios de aprendizagem na educação básica.\"",
+   "kind": "law",
+   "enacted": "2024-04-09",
+   "published": "2024-04-12",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26461",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03156": {
+   "label": "Lei nº 3.156, de 9 de abril de 2024",
+   "title": "\"Institui a Campanha Permanente de Orientação, Prevenção e Conscientização da Depressão, Transtorno de Ansiedade e Síndrome do Pânico.\"",
+   "kind": "law",
+   "enacted": "2024-04-09",
+   "published": "2024-04-12",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26459",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2024-03198",
+   "short": "Lei 3198/2024",
+   "title": "Lei nº 3.198, de 2 de julho de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26882",
+   "first_law": "lei-2024-03198",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-05",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26882/lei_no_3.198_de_02.07.2024_promulgada.pdf",
+     "sha256": "846267d59dbe7ebe3c107569a545486308612d89a73cbceeea1ee19e8fafc194",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.198 DE 02 DE JULHO DE 2024 \"Institui o Programa Pequenos Atletas.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído o Programa Pequenos Atletas, com o objetivo de reconhecer crianças com habilidades esportivas no Município de Porto Velho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O programa criado por esta Lei consiste em conjugações de ações e parcerias entre o Executivo Municipal e clubes esportivos e outras instituições privadas que fomentam a prática do esporte e possibilitem aos alunos da rede municipal de ensino a demonstração de suas habilidades em eventuais patrocínios e competições.\n"
+      },
+      "art-0003": {
+       "label": "Art.3º",
+       "kind": "article",
+       "text": "Art.3º - O Executivo Municipal poderá promover competições esportivas no âmbito das escolas da rede municipal de ensino voltados ao reconhecimento de alunos com habilidades esportivas.\n"
+      },
+      "art-0004": {
+       "label": "Art.4º",
+       "kind": "article",
+       "text": "Art.4º - Os alunos selecionados para as competições poderão receber incentivos por meio de programas sociais e parcerias com a iniciativa privada.\n"
+      },
+      "art-0005": {
+       "label": "Art.5º",
+       "kind": "article",
+       "text": "Art.5º - Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 02 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.198, de 2 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03197",
+   "short": "Lei 3197/2024",
+   "title": "Lei nº 3.197, de 2 de julho de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26881",
+   "first_law": "lei-2024-03197",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-05",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26881/lei_no_3.197_de_02.07.2024_promulgada.pdf",
+     "sha256": "d7b362eff5a61cf76f3b63ba512730400163a9adc6348fd787e013586fa5c717",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.197 DE 02 DE JULHO DE 2024 \"Cria a figura dos Cães e Gatos Comunitários, estabelece normas para registro e atendimento no Município de Porto Velho e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizada a presença do Cão e Gato Comunitário, definido como um animal que, embora não possua um proprietário único, estabelece vínculos de afeto, dependência e manutenção com a população local onde reside.\nParágrafo único. Consideram-se também Cães e Gatos Comunitários aqueles que vivem e são cuidados dentro de escolas e órgãos públicos municipais, desde que vacinados, castrados e em boas condições de saúde, que não afetem o funcionamento dos órgãos públicos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ficam estabelecidas normas para identificação, controle e castração de cães e gatos comunitários, conforme previsto nesta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os cães e gatos comunitários mencionados no parágrafo único do art. 1º serão protegidos e assistidos pelo órgão ou instituição pública em que vivem. É de responsabilidade do mesmo promover medidas necessárias para a proteção dos animais, incluindo alimentação adequada, vacinação e assistência médico-veterinária:\nI- O responsável deve requerer junto ao Centro de Controle de Zoonoses do Município o registro e castração do animal, além de manter atualizada a carteira de vacinação;\nII- A apresentação de abaixo-assinado da comunidade ao requerimento é indispensável, demonstrando o interesse coletivo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 02 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.197, de 2 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03196",
+   "short": "Lei 3196/2024",
+   "title": "Lei nº 3.196, de 2 de julho de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26880",
+   "first_law": "lei-2024-03196",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-05",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26880/lei_no_3.196_de_02.07.2024_promulgada.pdf",
+     "sha256": "6306797cbd06706b2359ca53dfc10ab10896d62f15bdb6cc186bb152610db4ec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.196 DE 02 DE JULHO DE 2024 \"Fica autorizado o dia 20 de novembro - Dia da Consciência Negra - como feriado municipal, no Município de Porto Velho e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o dia 20 de novembro - Dia da Consciência Negra - como feriado municipal, no Município de Porto Velho/Rondônia.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Revogam-se as disposições em contrário.\nCâmara Municipal de Porto Velho, 02 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.196, de 2 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03195",
+   "short": "Lei 3195/2024",
+   "title": "Lei nº 3.195, de 2 de julho de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26879",
+   "first_law": "lei-2024-03195",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-05",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26879/lei_no_3.195_de_02.07.2024_promulgada.pdf",
+     "sha256": "fec92800d4e7e98e71899535be2c1e0be8bc8127e10f16db104a08d5ce6eb28c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.195 DE 02 DE JULHO DE 2024 \"Dispõe sobre a suspensão da aplicação de multas de trânsito geradas por câmeras de segurança, conhecidas como \"pardais\", no Município de Porto Velho, durante o período noturno, visando a proteção e segurança dos condutores em face dos riscos de violência urbana durante a madrugada.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica estabelecido que as multas de trânsito provenientes de infrações registradas por câmeras de segurança, conhecidas como \"pardais\", não serão aplicadas no Município de Porto Velho, no período compreendido entre 23:00h e 06:00h.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A presente medida visa resguardar a segurança dos condutores que trafegam pela cidade durante a madrugada, uma vez que os altos índices de violência tornam esses locais propícios a assaltos e outras ações criminosas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 02 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.195, de 2 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03182",
+   "short": "Lei 3182/2024",
+   "title": "Lei nº 3.182, de 15 de maio de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26862",
+   "first_law": "lei-2024-03182",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-17",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26862/lei_no_3.182_de_15.05.2024_promulgada.pdf",
+     "sha256": "e73a04fa979d2fdea948a8902718618ef48ecc8b8fb740e948c88eeb12b4d12f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.182 DE 15 DE MAIO DE 2024 \"Autoriza a criação de programa de capacitação de agentes comunitários de saúde para a realização de acolhimento a vítimas de violência doméstica no Município, denominado Agente Acolhedor, e dá outras providências. \" FAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o programa \"Agente Acolhedor\", que torna obrigatória a capacitação de agentes comunitários de saúde, para que identifiquem, prestem orientações, acolhimento e encaminhem aos serviços competentes, pessoas em situação de violência doméstica.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São princípios norteadores do programa:\nI - da dignidade da pessoa;\nII - da interdisciplinaridade;\nIII - da integridade; e\nIV - da transversalidade\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° O programa tem por objetivo:\nI - Instruir e sistematizar a atuação em conjunto com a rede de atenção e proteção social às vítimas de violência doméstica;\nII - Elaborar plano de educação permanente para formação, capacitação e sensibilização dos agentes de saúde envolvidos no atendimento às pessoas em situação de violência doméstica; e\nIII - Implementar projeto educacional e cultural de prevenção à violência doméstica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Compete ao Poder Executivo Municipal, através de ações multissetoriais e interdisciplinares, realizar a capacitação dos agentes de saúde do Município, para que promovam a análise do caso e direcionem o encaminhamento adequado à pessoa em situação de violência doméstica.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCâmara Municipal de Porto Velho, 15 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.182, de 15 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03171",
+   "short": "Lei 3171/2024",
+   "title": "Lei nº 3.171, de 29 de abril de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26503",
+   "first_law": "lei-2024-03171",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-06",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26503/lei_no_3.171_de_29.04.2024_promulgada.pdf",
+     "sha256": "cb82851e6261f6d63241614741f2cc7257ece5bf7250086d43e3ac45b166c40b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.171 DE 29 DE ABRIL DE 2024 \"Altera a denominação da rua Farrapos, localizada no bairro São Francisco, para a rua Dona Helena, e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A rua Farrapos localizada no bairro São Francisco passa a vigorar com o nome de rua Dona Helena.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Compete ao Poder Executivo providenciar a substituição das placas de nomenclaturas de que se trata esta Lei, na conformidade do disposto no artigo 6º da Lei Municipal nº 1.893/2010.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 29 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.171, de 29 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03160",
+   "short": "Lei 3160/2024",
+   "title": "Lei nº 3.160, de 9 de abril de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26463",
+   "first_law": "lei-2024-03160",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-12",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26463/lei_no_3.160_de_09.04.2024_promulgada.pdf",
+     "sha256": "82d941a6b3436f49b15ab161f0b2943cc79d05c563873a567ad5d6b37537aa60",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.160 DE 09 DE ABRIL DE 2024 \"Fica autorizado a fixação de cartazes informativos sobre o Serviço Disque denúncia nacional de violência contra crianças e adolescentes \"DISQUE 100\" nos estabelecimentos públicos e privados no Município de Porto Velho e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado todos os estabelecimentos públicos e privados, bem como ônibus de transporte público urbano, a fixarem cartazes informativos sobre o serviço de disque denúncia \"Disque 100\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os estabelecimentos e serviços especificados nesta Lei deverão afixar cartazes contendo o seguinte teor: \"ABUSO E EXPLORAÇÃO SEXUAL DE CRIANÇAS E ADOLESCENTES SÃO CRIMES. DENUNCIE! DISQUE 100. Telefone e WhatsApp do Conselho Tutelar do Município\".\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A instalação de cartazes informativos deverá ser em local de fácil alcance visual para todos, e o mesmo deverá ter as seguintes dimensões: 297x420mm.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica o Poder Executivo obrigado a divulgar em todos os seus impressos e/ou meios digitais a mensagem do cartaz.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Eventuais despesas decorrentes da execução da presente lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 09 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.160, de 9 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03159",
+   "short": "Lei 3159/2024",
+   "title": "Lei nº 3.159, de 9 de abril de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26462",
+   "first_law": "lei-2024-03159",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-12",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26462/lei_no_3.159_de_09.04.2024_promulgada.pdf",
+     "sha256": "0c81f085cf94807970f316201d9a074b0cb7209c2d45517b056583f39065529a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.159 DE 09 DE ABRIL DE 2024 \"Institui o Programa de Participação Cidadã por Meio das Redes Sociais Oficiais do Poder Executivo no Município de Porto Velho. \" FAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa de Participação Cidadã por Meio das Redes Sociais Oficiais do Poder Executivo no Município de Porto Velho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O programa tem como objetivo utilizar as redes sociais oficiais do Poder Executivo Municipal como ferramenta para que os cidadãos possam enviar suas demandas, sugestões e questionamentos de interesse público, bem como para que a Prefeitura possa esclarecer, resolver e prestar informações relevantes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As redes sociais oficiais do Poder Executivo, tais como perfis em plataformas como Facebook, Twitter, Instagram, TikTok e outras relevantes, serão utilizadas para:\nI - receber demandas e sugestões da população a respeito de serviços públicos, políticas e ações governamentais;\nII - prestar esclarecimentos sobre projetos em andamento, investimentos, iniciativas e medidas tomadas pela administração pública;\nIII - encaminhar as demandas recebidas para as Secretarias e órgãos competentes visando sua resolução;\nIV - divulgar informações sobre ações governamentais que afetem diretamente a população.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica vedada a utilização das redes sociais oficiais para promoção pessoal de membros da administração pública. As redes sociais devem ser usadas estritamente para fins de comunicação e interação com a população, sem qualquer intuito de autopromoção.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Para participar, os cidadãos poderão utilizar as redes sociais oficiais do Poder Executivo, comentando, enviando mensagens diretas ou utilizando hashtags específicas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo Municipal, por meio das Secretarias e órgãos competentes, será responsável por administrar e monitorar as redes sociais oficiais, identificando as demandas e encaminhando-as para resolução.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As informações compartilhadas por meio das redes sociais oficiais deverão ser transparentes, objetivas e acessíveis, visando esclarecer as demandas e proporcionar informações relevantes à população.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Fica determinado que toda demanda recebida por meio das redes sociais oficiais terá uma resposta, mesmo que seja negativa, esclarecendo o motivo e apontando alternativas, quando aplicável.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º A participação por meio das redes sociais oficiais não substituirá os canais tradicionais de atendimento ao cidadão, mas será uma alternativa complementar para ampliar o alcance das demandas e promover uma maior aproximação entre governo e sociedade.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 O Poder Executivo Municipal poderá celebrar parcerias com instituições de tecnologia para desenvolver ferramentas que facilitem a identificação, encaminhamento e resolução das demandas recebidas.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 09 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.159, de 9 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03158",
+   "short": "Lei 3158/2024",
+   "title": "Lei nº 3.158, de 9 de abril de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26461",
+   "first_law": "lei-2024-03158",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-12",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26461/lei_no_3.158_de_09.04.2024_promulgada.pdf",
+     "sha256": "abeb7f2455db31d12fd1ec8fcca69ee385334697a3372f4fe622e9d6dd5d279b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.158 DE 09 DE ABRIL DE 2024 \"Dispõe sobre o diagnóstico e tratamento da Dislexia, do Transtorno do Déficit de Atenção com Hiperatividade - TDAH, dentre outros distúrbios de aprendizagem na educação básica.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o poder público municipal autorizado a implantar o programa de diagnóstico e tratamento de estudantes da educação básica com dislexia e Transtorno do Déficit de Atenção com Hiperatividade (TDAH).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diagnóstico e o tratamento de que trata o artigo primeiro devem ocorrer por meio de equipes multidisciplinar, da qual participarão, entre outros, educadores, psicólogos, psicopedagogos, médicos e fonoaudiólogos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As escolas de educação básica devem assegurar as crianças e aos adolescentes com dislexia e TDAH o acesso aos recursos didáticos adequados ao desenvolvimento de sua aprendizagem.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os sistemas de ensino devem garantir aos professores de educação básica, cursos sobre os diagnósticos e o tratamento da dislexia e do TDAH, de forma a facilitar o trabalho da equipe multidisciplinar de que trata o artigo segundo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta lei correrão por conta de dotações orçamentárias próprias e suplementadas se necessário.\nArt. 3º Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCâmara Municipal de Porto Velho, 09 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.158, de 9 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03156",
+   "short": "Lei 3156/2024",
+   "title": "Lei nº 3.156, de 9 de abril de 2024",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/26459",
+   "first_law": "lei-2024-03156",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-12",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2024/26459/lei_no_3.156_de_09.04.2024_promulgada.pdf",
+     "sha256": "02e5e756b14a149787e548019655c9766a273d7bde79ca685bb81d0632e12b8a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.156 DE 09 DE ABRIL DE 2024 \"Institui a Campanha Permanente de Orientação, Prevenção e Conscientização da Depressão, Transtorno de Ansiedade e Síndrome do Pânico.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Campanha Permanente de Orientação, Prevenção e Conscientização da Depressão, Transtorno de Ansiedade e Síndrome do Pânico no Município de Porto Velho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. São objetivos da Campanha Permanente de Orientação, Prevenção e Conscientização da Depressão, Transtorno de Ansiedade e Síndrome do Pânico:\nI - oferecer aos munícipes informações sobre a depressão, o transtorno de ansiedade e a síndrome do pânico, suas causas, sintomas, meios de prevenção e tratamento;\nII - incentivar a busca pelo diagnóstico e tratamento dos pacientes;\nIII - combater o preconceito;\nIV - informar os meios de tratamento disponíveis na rede municipal de saúde.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O estabelecimento da forma e do conteúdo da Campanha ficarão a critério dos órgãos municipais competentes e será regulamentado pelo Poder Executivo no prazo de 120 (cento e vinte) dias.\nParágrafo único. O Poder Executivo Municipal poderá construir parcerias com a iniciativa privada para desenvolver em conjunto as ações e os serviços correspondentes à Campanha Permanente de Orientação, Prevenção e Conscientização da Depressão, Transtorno de Ansiedade e Síndrome do Pânico.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes com a execução da presente lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 09 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.156, de 9 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
