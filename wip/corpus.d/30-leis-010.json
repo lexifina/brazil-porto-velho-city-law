@@ -1,0 +1,1485 @@
+{
+ "country": {
+  "code": "BR-RO-PORTO-VELHO",
+  "name": "Porto Velho",
+  "slug": "brazil-porto-velho-city",
+  "lang": "pt",
+  "tz": "America/Porto_Velho",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Porto Velho (SAPL)",
+   "email": "sapl@portovelho.ro.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Porto Velho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.portovelho.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Porto Velho, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Porto Velho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.portovelho.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "21 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-03085": {
+   "label": "Lei nº 3.085, de 5 de setembro de 2023",
+   "title": "Fica autorizada a campanha permanente de conscientização contra a importunação sexual no Município de Porto Velho e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-09-05",
+   "published": "2023-09-18",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25798",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03084": {
+   "label": "Lei nº 3.084, de 1 de setembro de 2023",
+   "title": "Fica autorizada a proibição e utilização de animais em atividades desportivas com emissão de regras de aposta em jogos de azar no âmbito do município de Porto Velho e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-09-01",
+   "published": "2023-09-08",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25709",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03083": {
+   "label": "Lei nº 3.083, de 1 de setembro de 2023",
+   "title": "\"Em obediência à Lei Federal nº 11.901, de 12 de janeiro de 2009, obriga a manutenção de equipe de brigada profissional, composta por bombeiros civis, nos estabelecimentos da cidade de Porto Velho.\"",
+   "kind": "law",
+   "enacted": "2023-09-01",
+   "published": "2023-09-08",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25707",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03082": {
+   "label": "Lei nº 3.082, de 1 de setembro de 2023",
+   "title": "CRIA O ÍNDICE DE SEGURANÇA DAS ESCOLAS MUNICIPAIS DE PORTO VELHO, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2023-09-01",
+   "published": "2023-09-08",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25706",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03081": {
+   "label": "Lei nº 3.081, de 1 de setembro de 2023",
+   "title": "Autoriza a disponibilização de sinal de Internet sem fio (WI-FI), nas repartições da Administração Pública Municipal Direta e Indireta e das Autarquias, para acesso universal e gratuita à população do Município de Porto Velho e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-09-01",
+   "published": "2023-09-08",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25705",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03080": {
+   "label": "Lei nº 3.080, de 1 de setembro de 2023",
+   "title": "Fica autorizada o Programa de divulgação de vagas escolares para o público da educação especial no município no município de Porto Velho e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-09-01",
+   "published": "2023-09-08",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25704",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03079": {
+   "label": "Lei nº 3.079, de 1 de setembro de 2023",
+   "title": "Determina às maternidades, hospitais e demais estabelecimentos congêneres da rede pública de saúde, fornecer tradutor e interprete de Libras, quando solicitado pela parturiente e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-09-01",
+   "published": "2023-09-08",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25703",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03078": {
+   "label": "Lei nº 3.078, de 1 de setembro de 2023",
+   "title": "Dispõe sobre a regulamentação das condições de repouso dos profissionais de enfermagem nas instituições de saúde pública e privadas do Município de Porto Velho, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2023-09-01",
+   "published": "2023-09-08",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25702",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03077": {
+   "label": "Lei nº 3.077, de 1 de setembro de 2023",
+   "title": "Determina a obrigatoriedade de distribuição de protetor e bloqueador solar pelo Município as pessoas com deficiência de albinismo.",
+   "kind": "law",
+   "enacted": "2023-09-01",
+   "published": "2023-09-08",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25701",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03076": {
+   "label": "Lei nº 3.076, de 1 de setembro de 2023",
+   "title": "Dispõe sobre a instalação de dispositivos de pânico com acionamento fácil das autoridades competentes em caso de iminente ameaça de agressão- o \"botão de pânico\", nas instituições públicas de Ensino no município de Porto Velho e Distritos.",
+   "kind": "law",
+   "enacted": "2023-09-01",
+   "published": "2023-09-08",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25700",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03075": {
+   "label": "Lei nº 3.075, de 1 de setembro de 2023",
+   "title": "Institui o Programa Municipal de Turismo Educativo - PROMTE, com a finalidade de possibilitar visitas monitoradas dos estudantes de escolas públicas ao patrimônio histórico, turístico, paisagístico e ambiental de Porto Velho e entre outras providências.",
+   "kind": "law",
+   "enacted": "2023-09-01",
+   "published": "2023-09-08",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25699",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-00947": {
+   "label": "Lei Complementar nº 947, de 31 de agosto de 2023",
+   "title": "Altera, acrescenta e revoga dispositivos da Lei Complementar n. 138, de 28 de dezembro de 2001 e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-08-31",
+   "published": "2023-09-01",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25712",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-00945": {
+   "label": "Lei Complementar nº 945, de 31 de agosto de 2023",
+   "title": "\"Dispões sobre a regulamentação e a estrutura básica da Superintendência Municipal de Licitações - SML, e dá outras providências\".",
+   "kind": "law",
+   "enacted": "2023-08-31",
+   "published": "2023-09-01",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25710",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03066": {
+   "label": "Lei nº 3.066, de 19 de julho de 2023",
+   "title": "\"Fica autorizado o programa terceira idade em atividade destinado a incentivar a inserção e manutenção de idosos no mercado de trabalho e dá outras providências\".",
+   "kind": "law",
+   "enacted": "2023-07-19",
+   "published": "2023-08-01",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25562",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03065": {
+   "label": "Lei nº 3.065, de 19 de julho de 2023",
+   "title": "Cria a premiação 'ALUNO NOTA DEZ\" e \"ESCOLA NOTA DEZ\" para estudante da rede pública de ensino.",
+   "kind": "law",
+   "enacted": "2023-07-19",
+   "published": "2023-08-01",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25561",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03064": {
+   "label": "Lei nº 3.064, de 19 de julho de 2023",
+   "title": "Dispõe sobre a divulgação da relação das obras civis contratadas pela Prefeitura do Município de Porto Velho e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-07-19",
+   "published": "2023-08-01",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25560",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03063": {
+   "label": "Lei nº 3.063, de 19 de julho de 2023",
+   "title": "Dispõe sobre a concessão de isenção do Imposto Predial e Territorial Urbano - IPTU, sobre imóvel integrante do patrimônio de portadores de doenças consideradas raras, ou que tenham dependentes nesta condição, e dá outras providências",
+   "kind": "law",
+   "enacted": "2023-07-19",
+   "published": "2023-08-01",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25559",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03062": {
+   "label": "Lei nº 3.062, de 19 de julho de 2023",
+   "title": "\"Autoriza os profissionais da saúde inserirem orientações que resultem na melhoria da qualidade de vida dos pacientes nos receituários médicos utilizados nas Unidades das Redes Pública e Privada de Saúde. \"",
+   "kind": "law",
+   "enacted": "2023-07-19",
+   "published": "2023-08-01",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25558",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-00944": {
+   "label": "Lei Complementar nº 944, de 18 de julho de 2023",
+   "title": "Suprime e acrescenta dispositivos na Lei 2.474, de 21 de dezembro de 2017, que dispõe sobre o parcelamento de débitos vencidos relativos a créditos tributários, não tributários e acrescenta as disposições de parcelamento do imposto sobre transmissão de bens imóveis.",
+   "kind": "law",
+   "enacted": "2023-07-18",
+   "published": "2023-08-01",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25555",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03053": {
+   "label": "Lei nº 3.053, de 27 de junho de 2023",
+   "title": "Torna obrigatório o desenvolvimento do \"Programa Saúde Bucal nas Escolas\" de ações afirmativas, propaganda, capacitação e incentivo financeiro para distribuição de kits para higiene bucal nas escolas e creches da rede pública de ensino do município de Porto Velho.",
+   "kind": "law",
+   "enacted": "2023-06-27",
+   "published": "2023-07-04",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25472",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03052": {
+   "label": "Lei nº 3.052, de 27 de junho de 2023",
+   "title": "\" Denominar o Estação Ferroviária da Estrada de Ferro Madeira Mamoré, como ESTAÇÃO FERROVIÁRIA JOSÉ BISPO DE MORAIS e dá outras providências\".",
+   "kind": "law",
+   "enacted": "2023-06-27",
+   "published": "2023-07-04",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25471",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-03085",
+   "short": "Lei 3085/2023",
+   "title": "Lei nº 3.085, de 5 de setembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25798",
+   "first_law": "lei-2023-03085",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-18",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25798/lei__n_3.085_de_05_de_setembro_de_2023.pdf",
+     "sha256": "72b49908400bfde2be88a6d41261b0e15881a839adc15a6e4352459d8ff220c6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.085 DE 05 DE SETEMBRO DE 2023 \"Fica autorizada a Campanha Permanente de Conscientização contra a importunação sexual no Município de Porto Velho e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do\n§ 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Município deverá desenvolver uma campanha permanente de conscientização contra a importunação sexual.\nParágrafo Único. O órgão competente instituirá uma comissão responsável pela parte criativa da campanha, priorizando a composição majoritária por mulheres.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A campanha deverá ocorrer nos seguintes locais, por meio de material impresso e digital:\nI - No transporte público e locais de grande circulação;\nII - Nas escolas e os órgãos públicos municipais;\nIII - Nos grandes eventos promovidos na cidade com a utilização de recursos públicos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São diretrizes da campanha:\nI - Conscientizar e combater a importunação sexual;\nII - Informar as vítimas sobre os seus direitos;\nIII - Divulgar as penalidades previstas em Lei para o agressor;\nIV - Expor telefones de órgãos públicos responsáveis no auxílio das vítimas do referido crime;\nV - Constranger a prática e incentivar a denúncia desses casos às autoridades competentes.\n.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para fins de execução da presente Lei, o Poder Executivo poderá firmar convênios a fim de garantir os recursos e a promoção da campanha contra a importunação sexual na Cidade.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 05 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.085, de 5 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03084",
+   "short": "Lei 3084/2023",
+   "title": "Lei nº 3.084, de 1 de setembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25709",
+   "first_law": "lei-2023-03084",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-08",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25709/lei_no_3.084_de_01_de_setembro_de_2023.pdf",
+     "sha256": "065b6ec2b7aec957011468d63c0f252e9e5363b10184085dd8d4077edfc1ef8d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.084 DE 01 DE SETEMBRO DE 2023 \"Fica autorizada a proibição e utilização de animais em atividades desportivas com emissão de regras de aposta em jogos de azar no âmbito do Município de Porto Velho e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do\n§ 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam proibidas atividades desportivas que utilizem animais, como corridas, disputas ou qualquer outra prova, com a respectiva emissão de regras de apostas, ainda que por meio digital ou virtual.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os estabelecimentos que desenvolvem atividades como as descritas no artigo anterior deverão cessar essas atividades no prazo de 180 (cento e oitenta) dias, a partir da publicação desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O descumprimento ao disposto nesta Lei sujeitará os infratores às seguintes penas:\nI - advertência para a regularização no prazo de 30 (trinta) dias;\nII - na reincidência, multa de R$ 200,00 (duzentos reais) multiplicados pela capacidade de frequentadores;\nIII - se decorridos 30 (trinta) dias ou mais, contados da última autuação, sem a regularização do estabelecimento, o alvará de funcionamento será suspenso.\nParágrafo único. O valor da multa será reajustado anualmente pela variação do Índice de Preços ao Consumidor Amplo - IPCA, apurado pelo Instituto Brasileiro de Geografia e Estatística - IBGE, sendo que, no caso de extinção deste índice, será adotado outro criado pela legislação federal e que reflita a perda do poder aquisitivo da moeda.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação, independentemente de regulamentação.\nCâmara Municipal de Porto Velho, 01 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.084, de 1 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03083",
+   "short": "Lei 3083/2023",
+   "title": "Lei nº 3.083, de 1 de setembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25707",
+   "first_law": "lei-2023-03083",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-08",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25707/lei_no_3.083_de_01_de_setembro_de_2023.pdf",
+     "sha256": "28b33151c14b15addf92fb42772784c226f1f9b2e36586b253e3facbbcfa3f4e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.083 DE 01 DE SETEMBRO DE 2023 \"Em obediência à Lei Federal nº 11.901, de 12 de janeiro de 2009, obriga a manutenção de equipe de brigada profissional, composta por bombeiros civis, nos estabelecimentos da cidade de Porto Velho.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do\n§ 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica obrigatória a manutenção de equipe de brigada profissional, composta por bombeiros civis, nos seguintes estabelecimentos da cidade de Porto Velho:\nI - shopping centers;\nII - casas de shows e de espetáculos cuja capacidade de lotação seja de, no mínimo, 400 (quatrocentas) pessoas;\nIII - hipermercados;\nIV - grandes lojas de departamentos;\nV - campus universitários;\nVI - edificações ou plantas cuja ocupação ou cujo uso exijam a presença de bombeiros civis, conforme legislação estadual de proteção contra incêndios do Corpo de Bombeiros Militar do Estado de Rondônia;\nVII - balneários ou clubes de recreação.\nParágrafo único. Em caso de alguns dos estabelecimentos referidos nos incisos do caput deste artigo estarem vinculados a um shopping center, a equipe de brigada profissional poderá ser única para o atendimento de ambos os estabelecimentos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para fins desta Lei considera-se:\nI - bombeiro civil: aquele que, habilitado nos termos da Lei Federal nº 11.901, de 12 de janeiro de 2009, exerça, em caráter habitual, função remunerada e exclusiva de prevenção e combate a incêndio, como empregado contratado diretamente por empresas privadas ou públicas, sociedades de economia mista ou empresas especializadas em proteção de serviços de prevenção e combate a incêndio;\nII - shopping center: o empreendimento empresarial que reúna lojas comerciais, restaurantes e cinemas em um só conjunto arquitetônico;\nIII - casa de shows e de espetáculos: o empreendimento destinado à apresentação de shows artísticos ou de peças teatrais, bem como à realização de reuniões públicas;\nIV - hipermercado: o mercado grande que venda, além dos produtos tradicionais, eletrodomésticos, roupas e acessórios para veículos, como fluídos, pneus e baterias, entre outros;\nV - campus universitário: a faculdade ou escola para especialização profissional e científica de nível superior:\nVI - balneário ou clube de recreação: estabelecimento disposto de trecho de rio, piscina de água corrente ou piscina convencional que comporte mais de 200 (duzentos) frequentadores, ou conforme legislação respectiva em vigor.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As atividades básicas de bombeiro civil durante suas rotinas de trabalho no âmbito do estabelecimento contratante são constituídas pelos seguintes procedimentos:\nI - ações de prevenção:\na) avaliar riscos existentes;\nb) elaborar relatório das irregularidades encontradas nos sistemas preventivos;\nc) inspecionar periodicamente os equipamentos de proteção contra incêndio e rotas de fuga, e quando detectada qualquer anormalidade, comunicar a quem possa saná-la na maior brevidade possível, registrando em livro próprio a anormalidade verificada;\nd) informar ao CBMRO, com antecedência mínima de 48 (quarenta e oito) horas, citando o dia e hora de exercícios simulados;\ne) planejar ações pré-incêndio;\nf) supervisionar as válvulas de controle do sistema de chuveiros automáticos;\ng) conhecer o plano de emergência contra incêndio do projeto onde presta serviço;\nh) implementar o plano de combate e abandono.\nII - ações de emergência:\na) identificação da situação;\nb) atuar no controle do pânico;\nc) auxílio no abandono da edificação;\nd) acionar imediatamente o CBMRO, independente de análise de situação;\ne) verificar a transmissão do alarme aos ocupantes;\nf) combater os incêndios em sua fase inicial, de forma que possam ser controlados por extintores ou mangueiras de incêndio a própria edificação e onde não haja necessidade de uso de equipamentos de proteção individual específicos;\ng) realizar a retirada de materiais para reduzir as perdas patrimoniais devido a sinistros;\nh) interromper o fornecimento de energia elétrica e gás liquefeito de petróleo quando da ocorrência de sinistro;\ni) estar sempre em condições de fornecer dados gerais sobre o evento bem como, promover o rápido e fácil acesso aos dispositivos de segurança.\nParágrafo único. Os bombeiros civis, voluntários e municipais só devem atuar nas atividades básicas em que estejam plenamente capacitados e tenham EPI's e os recursos necessários disponíveis.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Cada equipe de brigada profissional de que trata esta Lei deverá:\nI - atender às disposições da legislação estadual, bem como à normatização da Associação Brasileira de Normas Técnicas (ABNT);\nII - ser composta por, no mínimo, 1 (um) bombeiro civil do sexo feminino;\nIII - dispor de:\na) materiais para inspeções preventivas e ações de resgate em locais de difícil acesso, conforme os riscos de cada planta;\nb) kit completo de primeiros socorros para ações de suporte básico à vida, incluindo o desfibrilador externo automático, além de profissionais comprovadamente capacitados para sua utilização.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os bombeiros civis e os estabelecimentos referidos nesta Lei que contarem com o apoio ou o auxílio municipal para análise e desenvolvimento de projetos ou ações sociais deverão apresentar documentação comprovando o cumprimento de disposições legais.\nParágrafo único. A documentação referida no caput deste artigo será analisada por órgão definido pelo Executivo Municipal, ao qual caberá a liberação e os encaminhamentos pertinentes ao andamento dos projetos e das ações sociais, bem como a fiscalização desses e do cumprimento desta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º No processo de concessão de alvará ou licença, o Executivo Municipal deverá instruir o interessado a requerer consulta prévia no Corpo de Bombeiros Militar do Estado de Rondônia, para vistoria das instalações, visando ao cumprimento das exigências básicas de segurança contra incêndio e pânico em conformidade com a Lei Federal nº 13.425, de 30 de março de 2017.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Fica o Poder Executivo responsável pela forma de cobrança no caso de descumprimento ao disposto nesta Lei.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º No atendimento a sinistro em que atuem em conjunto os bombeiros civis e o Corpo de Bombeiros Militar, a coordenação e a direção das ações caberão, com exclusividade e em qualquer hipótese, à corporação militar.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º As disposições estabelecidas nesta Lei não se aplicam:\nI - às edificações residenciais;\nII - às microempresas;\nIII - às entidades maçônicas, confessionais ou religiosas.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 As atividades de empresas que prestam serviços e/ou qualificação profissional de bombeiros civis ou capacitação nas áreas como: Brigadista efetivo, Eventual, Intermediário, e Avançado, deverão ser ministradas por instrutores ou responsável técnico nível médio, tendo qualificação em Bombeiro Profissional Civil nas áreas afins, como também, habilitado nos níveis de especialistas Bombeiros Civil classes l, ll, Ill, lV e/ou superior em Segurança do Trabalho, especialidade em segurança contra incêndio e pânico e/ou gerenciamento prevenção e combate incêndio e pânico, e/ou nas áreas afins dessa norma.\nParágrafo Único. Brigadistas efetivos, eventual ou intermediário e/ ou avançado não se equipara ao Bombeiro Civil Efetivo, nem aos seus níveis Técnicos ou coordenadores nas especialidades de classes l, ll, lll, lV das NBR's 16877 e 14608 vigentes, também, na ausência do Técnico de Prevenção e Combate Incêndio, os especialistas serão responsáveis pelas Brigadas efetivas de Bombeiros civis nas edificações, os técnicos, coordenadores devem ser credenciado em seus respectivos Conselhos de Classes, e comprovado suas especializações superior e/ou Técnica nível Médio nas áreas afins dessas Normas.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 O Atestado de Brigada Contra Incêndio e Pânico ou Certificado de Formação de Brigadista deverá ser ministrado por instrutores qualificados conforme as NBR's 14608 e/ou 16877 e nas unidades de competências 1 à 6 desta norma vigentes. Mantido na edificação ou área de risco e será exigido do proprietário ou responsável pela edificação durante a inspeção para emissão do AVCIP. Deverá ser atualizado o certificado do curso anualmente.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 As escolas de formação de Bombeiros Civis e/ou empresas de treinamentos nas áreas afins de qualificação e de atualização de Bombeiros civis conforme as NBR, s 14608 e 16877, seus coordenadores e instrutores devem seguir ao caput do artigo 10, como também, devem obedecer às normas estabelecidas referentes aos centros de treinamentos que são:\nParágrafo Único. As instalações para treinamentos práticos de combate a incêndio e resgate técnico são classificadas em quatro níveis:\nI - nível 1 - básico;\nII - nível 2 - intermediário;\nIII - nível 3 - avançado para Brigadistas e Bombeiro Civil classe I;\nIV - nível 4 - Brigadista (quando for aplicável) e Bombeiro Civil classe II e III nível superior.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 O nível das instalações deve ser utilizado conforme o nível de treinamento requisitado, para brigadistas de acordo com a NBR14277 de 2020 e 14276, para bombeiros civis de acordo com as NBR 16877 e NBR 14608, para a execução de todos os conteúdos de ensino prático. As empresas ou escolas de formação e/ou de treinamentos nas áreas afins destas NBR's, que não obedecerem aos critérios impostos por artigo ou esses incisos não poderão formar ou dar cursos de atualização para Bombeiros Civis ou outros profissionais similares a estas NBR'S.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14 As edificações comerciais, fábricas, industrias, residenciais e institucionais, dentro das especificidades de cada uma, deverão ter manutenção periódica de forma preventiva, por bombeiros civis qualificados em conformidade com a NBR 16877.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15 As edificações onde forem encontradas irregularidades, na execução do Projeto de Prevenção e Combate a Incêndio e Pânico, constatados pelo Corpo de Bombeiros do Estado de Rondônia, e que forem exigidos por esse órgão a necessidade de Brigada de Bombeiros Civis, estas Brigadas, deverão ser composta obrigatoriamente por Brigada de Bombeiros Civis Básico, Coordenadores Técnicos com Níveis I, II, III e lV em suas respectivas competências, tais como:\nI - Especialista em Segurança do Trabalho;\nII - Especialista em Prevenção e Combate a Incêndio e Pânico, e/ou nas áreas afins conforme NBR 16877 vigentes;\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16 Os empregadores ou empresa contratada deverão entrar em comum acordo a referente compra dos equipamentos de proteção individual (EPI), Roupa de Combate Incêndio Estrutural completa, EPRA e outros necessários.\nParágrafo Único. Fica obrigatória a contratação de empresas de prestação de serviços de Bombeiros Civis, as empresa devem ser credenciadas ao Corpo de Bombeiros Militar do Estado de Rondônia, sob a Coordenadoria de Atividades Técnicas (CAT), em locais de reunião de público, tais como:\nI - shows, grandes casas de eventos, em ambientes abertos, instalações temporárias e centro esportivos e de exibição, não poderão ser contratados Brigadistas efetivos tanto do quadro de funcionários e serviços do evento como seguranças, garçons, staff etc.\nII - É vedado a qualquer agente colaborador do evento atuar como Bombeiro Civil e/ou brigadista efetivo sem a devida certificação/autorização das normas reguladoras vigentes.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17 A adequação de quantidade de Bombeiros Civis, deverão obedecer a seguinte proporção:\nI - Locais de lotação com até 700 pessoas serão recomendados 04 Bombeiros Civis;\nII - de 701 da 1.000 no mínimo 5 ou mais Bombeiros civis;\nIII - De 5.000 mil pessoas deverá compor a partir de 10 Bombeiros Civis e a partir de 01 coordenador técnico;\nIV - De 5.001 a 10.000 deverá ter 15 ou mais Bombeiros Civis.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18 Todos com seus certificados de APH e Prevenção Combate Incêndios em dias.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19 As ambulâncias particulares deverão estar equipadas conforme exigência desta, que suplementa os dispositivos federais reguladores dos Bombeiros Civis.\n§ 1º Deverá ser especificado o tipo de ambulância e profissionais habilitados para os eventos, conforme a normas técnicas da vigilância sanitária municipal vigente, das disposições do Corpo de Bombeiros Militar do Estado de Rondônia.\n§ 2º O grau de risco do evento, será avaliada a necessidade da categoria da ambulância, acompanhada do contrato de prestação de serviços médicos e pré-hospitalares, incluindo ambulância por empresas especializadas.\n§ 3º Na solicitação da vistoria de liberação das ambulâncias, deverão estar acompanhadas de informações descritas nas seguintes alíneas:\nI - Ser guarnecidas por condutor (a) com habilitação profissional como motorista de veículos de transporte de pacientes, de acordo com a legislação em vigor (Código Nacional de Trânsito);\nII - Ser guarnecidas por profissional de enfermagem: enfermeiro (a), técnico (a) de enfermagem ou auxiliar de enfermagem;\nIII - Possuir sinalizador óptico e acústico;\nIV - Possuir maca com rodas para transporte de passageiros em decúbito horizontal;\nV - Possuir suporte para soro e oxigênio medicinal.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20 Os componentes da ambulância (motorista e profissional de enfermagem) deverão apresentar cópias autenticadas das documentações que comprovem as informações necessárias para guarnecer o veículo.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21 Os eventos com lotação acima de 15.000 pessoas deverão possuir posto médico composto por, no mínimo, um (a) médico (a) e um (a) enfermeiro (a), dispostos permanentemente, para atendimentos de emergências ao público durante todo o período do evento.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22 Os eventos com lotação acima de 15.000 pessoas devem ser compostas por Brigada de Bombeiros Civis, com no mínimo de 20 Bombeiros Civis, com seus certificados de APH E Prevenção Combate Incêndio atualizados conforme NBR's nº 14.608 e 16.877 vigentes.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23 Institui o Dia do Bombeiro Civil no âmbito do município de Porto Velho e Distritos.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24 As despesas decorrentes da presente lei, correrão por conta de dotações orçamentárias próprias, suplementadas oportunamente se necessário.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25 Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 01 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.083, de 1 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03082",
+   "short": "Lei 3082/2023",
+   "title": "Lei nº 3.082, de 1 de setembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25706",
+   "first_law": "lei-2023-03082",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-08",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25706/lei_no_3.082_de_01_de_setembro_de_2023.pdf",
+     "sha256": "c507da0cf77ef6ad4778708ae70dc2bb6f5f7fe38f1e9e279af5e79026f3ead7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.082 DE 01 DE SETEMBRO DE 2023 \"Cria o Índice de Segurança das Escolas Municipais de Porto Velho e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do\n§ 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado o Índice de Segurança das Escolas Municipais no âmbito do Município de Porto Velho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Cada unidade escolar, por meio de seu gestor, informará à Secretaria Municipal de Educação o nível de segurança e violência dentro da unidade e no entorno dela, visando à construção do índice supracitado.\nParágrafo único. A informação citada no caput deste artigo dar-se-á de forma em que o responsável pela unidade escolar atribuirá, anualmente, uma nota de zero a dez para o nível de segurança percebido no interior e no entorno da escola, correspondendo às seguintes notas:\nI - de zero a três: nenhuma segurança/muita violência;\nII - de quatro a seis: relativa segurança/violência em situações excepcionais;\nIII - de sete a dez: total segurança/nenhuma violência.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O índice citado no art. 1º desta Lei será construído pela Secretaria Municipal de Educação a partir das informações fornecidas pela unidade escolar municipal e terá seus resultados publicados no Site Oficial do Município na Internet.\n§ 1º Os resultados publicados deverão conter a nota atribuída em cada unidade escolar e a média geral.\n§ 2º A partir da segunda publicação dos resultados, esta deverá conter as médias de cada unidade escolar e a média geral das últimas publicações, permitindo o comparativo e o atingimento dos objetivos da existência do índice, identificando pontos de melhora e de piora, regiões críticas e áreas com iniciativas bem-sucedidas a serem reproduzidas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A publicação do Índice de Segurança das Escolas Municipais ficará a critério da Secretaria de Educação, devendo escolher o mês e a data para divulgação do índice, a partir do ano posterior ao da publicação desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo Municipal regulamentará a presente Lei no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 01 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.082, de 1 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03081",
+   "short": "Lei 3081/2023",
+   "title": "Lei nº 3.081, de 1 de setembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25705",
+   "first_law": "lei-2023-03081",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-08",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25705/lei_no_3.081_de_01_de_setembro_de_2023.pdf",
+     "sha256": "76e72f5c969996c5efb88677432b26e6d647d0194b38e3132644954e02a2960e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.081 DE 01 DE SETEMBRO DE 2023 \"Autoriza a disponibilização de Sinal de Internet sem Fio (Wi-Fi) nas repartições da Administração Pública Municipal Direta e Indireta e das Autarquias, para acesso universal e gratuito à população do Município de Porto Velho/RO, e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do\n§ 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizada a disponibilização de Sinal de Internet sem Fio (Wi-Fi) nas repartições da Administração Pública Municipal Direta e Indireta e das Autarquias, para acesso universal e gratuito à população do município de Porto Velho/RO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os órgãos públicos da Administração Municipal que estão conectados na rede mundial de Internet deverão compartilhar o sinal de forma gratuita aos cidadãos e cidadãs através de conexão sem fio Wi-Fi.\nParágrafo único. A disponibilidade de conexão deverá ser feita através de cartaz informativo fixado em parede de fácil visualização, contendo:\nI - nome da rede Wi-Fi;\nII - senha da rede Wi-Fi;\nIII - código QR-Code de acesso direto à rede Wi-Fi.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O canal de conexão deverá funcionar em horário determinado pelo órgão e caberá à Administração Pública tomar as medidas necessárias, podendo realizar parcerias para funcionamento da rede no entorno do prédio onde estiver instalado o órgão.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os órgãos e as Secretarias deverão dotar o canal disponibilizado de filtros que impeçam o acesso a pornografia e conteúdo impróprio, bem como poderão dotar o sistema de dispositivo que detecte a possível existência de crimes como a pedofilia e a obtenção indevida de dados bancários, além de outros crimes que possam ser detectados pela rede.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Para ter acesso à Internet por meio de rede Wi-Fi, o usuário que possui aparelho móvel (smartphone, notebook, tablete e outros) com capacidade de comunicação sem fio deve estar no raio de ação ou área de cobertura do ponto de acesso.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 01 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.081, de 1 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03080",
+   "short": "Lei 3080/2023",
+   "title": "Lei nº 3.080, de 1 de setembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25704",
+   "first_law": "lei-2023-03080",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-08",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25704/lei_no_3.080_de_01_de_setembro_de_2023.pdf",
+     "sha256": "9c5bd5affec8d9d7e5a04029d21de29ceb5225f806948880e8c2edb769d6624c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.080 DE 01 DE SETEMBRO DE 2023 \"Fica autorizado o Programa de Divulgação de Vagas Escolares para o público da educação especial no Município de Porto Velho e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do\n§ 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado no Município de Porto Velho o Programa de Divulgação de Vagas Escolares para o público da educação especial.\nParágrafo único. Para os fins da presente Lei, considera-se Público da Educação Especial crianças, adolescentes, jovens e adultos com deficiência, Transtornos Globais do Desenvolvimento (Autistas e Espectros Autistas).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O programa instituído por esta Lei destina-se a promover a divulgação de informações referentes às matrículas destinadas para o público da educação especial da Rede Municipal de Ensino.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Secretaria Municipal de Educação da cidade de Porto Velho deverá promover a divulgação de informações referentes às matrículas para o público da educação especial nos seguintes meios de comunicações:\nI - divulgações veiculadas em redes televisivas e jornais de grande circulação;\nII - divulgações veiculadas em transportes públicos do Município;\nIII - divulgação em hospitais, UBS's, Centros de Atenção Psicossocial - CAPS e instituições que ofereçam tratamentos para crianças e adolescentes com deficiências físicas e intelectuais;\nIV - elaboração de materiais informativos sobre as vagas de matrículas destinadas ao público da educação especial.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo Municipal regulamentará esta Lei, no que couber, no prazo de 90 (noventa) dias a partir da sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 01 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.080, de 1 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03079",
+   "short": "Lei 3079/2023",
+   "title": "Lei nº 3.079, de 1 de setembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25703",
+   "first_law": "lei-2023-03079",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-08",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25703/lei_no_3.079_de_01_de_setembro_de_2023.pdf",
+     "sha256": "f3786e23017ff4c0c750c98c8a58aec758cb080592c46825e243258a9aaaa465",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.079 DE 01 DE SETEMBRO DE 2023 \"Determina às maternidades, hospitais e demais estabelecimentos congêneres da rede pública de saúde, fornecer tradutor e intérprete de Libras, quando solicitado pela parturiente e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do\n§ 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º As maternidades, casas de partos e estabelecimentos hospitalares da rede pública e privada de saúde ficam obrigados a permitir a presença de tradutor e intérprete da Língua Brasileira de Sinais (Libras), inclusive no momento do parto, bem como fornecer o profissional qualificado.\nParágrafo único. Os serviços de saúde, sempre que solicitado pela paciente surda ou com deficiência auditiva, impossibilitada de se comunicar com o médico ou sua equipe, gozará deste direito que será obrigatório na Unidade de Saúde, inclusive no momento do parto, observadas as normas de segurança da unidade de saúde, regulamentos e a compatibilidade com o serviço prestado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas decorrentes da execução desta Lei ocorrerão à conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 01 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.079, de 1 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03078",
+   "short": "Lei 3078/2023",
+   "title": "Lei nº 3.078, de 1 de setembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25702",
+   "first_law": "lei-2023-03078",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-08",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25702/lei_no_3.078_de_01_de_setembro_de_2023.pdf",
+     "sha256": "9abcf161ec9112be8269301b5a749173b148e32108622932b4b6cd8d140c7f00",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.078 DE 01 DE SETEMBRO DE 2023 \"Dispõe sobre a regulamentação das condições de repouso dos profissionais de enfermagem nas instituições de saúde públicas e privadas do Município de Porto Velho.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do\n§ 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º As instituições de saúde públicas e privadas, ofertarão aos profissionais de enfermagem condições adequadas de repouso, durante todo o horário de trabalho.\nParágrafo único. A enfermagem é exercida privativamente pelo enfermeiro, pelo técnico de enfermagem, pelo auxiliar de enfermagem e pela parteira, respeitados os respectivos graus de habilitação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os locais de repouso dos profissionais de enfermagem deverão dispor das seguintes condições:\nI - ser arejado;\nII - ser provido de mobiliário adequado;\nIII - ser equipado com instalações sanitárias;\nIV - ser dotado de conforto térmico e acústico;\nV - ser destinado especificamente para o descanso dos trabalhadores; e\nVI - ter área útil compatível com a quantidade de profissionais diariamente em serviço.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 01 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.078, de 1 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03077",
+   "short": "Lei 3077/2023",
+   "title": "Lei nº 3.077, de 1 de setembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25701",
+   "first_law": "lei-2023-03077",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-08",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25701/lei_no_3.077_de_01_de_setembro_de_2023.pdf",
+     "sha256": "27a3d2fa53d9859ffaa54c6dc1313be261866a439f3acd2a78ea5444fbf32494",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.077 DE 01 DE SETEMBRO DE 2023 \"Determina a obrigatoriedade de distribuição de protetor e bloqueador solar pelo Município às pessoas com deficiência de albinismo.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do\n§ 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica determinada a obrigatoriedade do Poder Público Municipal distribuir, periodicamente, protetor e bloqueador solar às pessoas com deficiência de albinismo, e, compatíveis com a necessidade, em quantidade e fator de proteção devidamente especificada por profissional da área médica.\nParágrafo único. É condição para o recebimento dos protetores e bloqueadores solares o prévio cadastramento de pessoas com albinismo na Secretaria Municipal de Saúde, conforme for estabelecido pelo Executivo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para atender o disposto nesta Lei serão utilizadas as dotações orçamentárias específicas, suplementadas se necessário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação, revogando as disposições contrárias.\nCâmara Municipal de Porto Velho, 01 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.077, de 1 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03076",
+   "short": "Lei 3076/2023",
+   "title": "Lei nº 3.076, de 1 de setembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25700",
+   "first_law": "lei-2023-03076",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-08",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25700/lei_no_3.076_de_01_de_setembro_de_2023.pdf",
+     "sha256": "782e7094119dad480e31e1804f38a74802784bb5fb3a1db19e82f38ad0035800",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.076 DE 01 DE SETEMBRO DE 2023 \"Dispõe sobre a instalação de dispositivos de pânico com acionamento fácil das autoridades competentes em caso de iminente ameaça de agressão - o \"botão de pânico\", nas Instituições Públicas de Ensino no Município de Porto Velho e Distritos.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica estabelecida a instalação de dispositivos de pânico com acionamento fácil das autoridades competentes em caso de iminente ameaça de agressão - o \"botão de pânico\", nas Instituições de ensino de iniciativa pública em todo o Município de Porto Velho e Distritos.\nParágrafo único. Para efeitos desta Lei, os dispositivos podem ser físicos, utilizando sistemas específicos ou a critério do Executivo, implantar aplicativo que corresponda a mesma finalidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os botões de pânico devem ser instalados em locais visíveis e de fácil acesso dentro das dependências da escola.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O objetivo dos botões de pânico é acionar imediatamente as autoridades competentes em caso de situações de emergência, como ameaças à integridade física de alunos, professores e funcionários, ou outras situações de risco.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para a implantação do botão de pânico, o Poder Público poderá realizar convênios e parcerias com órgãos e instituições parceiras e vinculadas ao serviço público e aos sistemas de Segurança Pública.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei ocorrerão à conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 01 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.076, de 1 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03075",
+   "short": "Lei 3075/2023",
+   "title": "Lei nº 3.075, de 1 de setembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25699",
+   "first_law": "lei-2023-03075",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-08",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25699/lei_no_3.075_de_01_de_setembro_de_2023.pdf",
+     "sha256": "b1eda30d7379331d1deb66de1311ba168deb7778d7588f320c140353b86b0880",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.075 DE 01 DE SETEMBRO DE 2023 \"Institui o Programa Municipal de Turismo Educativo - PROMTE, com a finalidade de possibilitar visitar monitoradas dos estudantes de escolas públicas ao patrimônio histórico, turístico, paisagístico e ambiental de Porto Velho e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei institui o Programa Municipal de Turismo Educativo - PROMTE, com a finalidade de possibilitar visitas monitoradas dos estudantes de escolas públicas ao patrimônio histórico, turístico, paisagístico e ambiental, entre outras providências.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São objetivos do PROMTE:\nI - possibilitar acesso dos alunos ao acervo cultural, artístico e turístico nacional;\nII - promover a valorização do patrimônio histórico, turístico, paisagístico e ambiental;\nIII - garantir a democratização das informações culturais, artísticas, turísticas e históricas;\nIV - desenvolver nos alunos uma compreensão integrada do conhecimento cultural, histórico, artístico e ambiental;\nV - estimular e fortalecer a consciência crítica sobre a problemática ambiental, cultural e social;\nVI - incentivar a participação individual e coletiva, permanente e responsável, na preservação do patrimônio histórico, cultural e paisagístico.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O PROMTE consiste na realização de visitas monitoradas dos alunos da rede pública de ensino aos parques, praças, ruas, bairros históricos, monumentos, teatro, biblioteca e universidades.\nParágrafo único. Caberá à Secretaria de Turismo preparar roteiros de visitas, por região, bem como escala de participação das escolas no Projeto, de forma que todas as escolas possam participar do programa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As escolas públicas que aderirem ao PROMTE poderão celebrar Termos de Cooperação ou qualquer outro instrumento administrativo junto às Secretarias de Educação e de Turismo, com vistas ao recebimento de apoio financeiro na realização de visitas monitoradas dos alunos da rede pública de ensino aos parques, praças, ruas, bairros históricos, monumentos, teatro, biblioteca e universidades.\n§ 1º As escolas públicas deverão formalizar solicitação de apoio financeiro nos termos especificados pelas Secretarias de Educação e do Turismo.\n§ 2º O montante total passível de repasse a cada escola será determinado por ato das Secretarias de Educação e do Turismo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei ocorrerão à conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCâmara Municipal de Porto Velho, 01 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.075, de 1 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-00947",
+   "short": "LC 947/2023",
+   "title": "Lei Complementar nº 947, de 31 de agosto de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25712",
+   "first_law": "lc-2023-00947",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-01",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25712/lei_comp._no_947_de_31.08.2023.pdf",
+     "sha256": "54e40f05a5ccbb406da120e28a7071c74adf3568a7f54be4bd86ba5be03b95ad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 947 , DE 31 DE AGOSTO DE 2023.\nAltera, acrescenta e revoga dispositivos da Lei Complementar nº 138, de 28 de dezembro de 2001 e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO, no uso das atribuições que lhe são conferidas no inciso IV, do Art. 87 da Lei Orgânica do Município de Porto Velho, FAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera e acresce dispositivos à Lei Complementar nº 138, de 28 de dezembro de 2001, que passam a vigorar com a seguinte redação:\n\"Art. 212-A. Para efeitos da aplicação deste código e fiscalização quanto a poluição sonora, considera-se como período diurno o horário entre as 6 h (seis horas) até 22 h (vinte e duas horas), sendo obrigado o respeito aos padrões especificados no Art. 215, sob pena de multa e outras punições previstas neste Código. (AC)\n"
+      },
+      "art-0212-b": {
+       "label": "Art. 212-B",
+       "kind": "article",
+       "text": "Art. 212-B. Os corredores, especificados no Art. 90 da Lei Complementar nº 97, de 29 de dezembro de 1999 terão os limites máximos de 65 dB até o início do horário noturno. (AC)\n"
+      },
+      "art-0213": {
+       "label": "Art. 213",
+       "kind": "article",
+       "text": "Art. 213. (…) (…)\nVI - Zona de Permissão: Zonas especiais, com limites definidos por ato do poder executivo municipal onde, devido às suas características históricas, culturais, tradicionais e/ou turísticas serão permitidas emissões sonoras além dos critérios estabelecidos no Art. 215 desta lei Complementar. (AC) (...)\n"
+      },
+      "art-0222": {
+       "label": "Art. 222",
+       "kind": "article",
+       "text": "Art. 222. As Zonas de Permissão deverão ser regulamentadas, por ato do Poder Executivo Municipal, devendo constar no Decreto de sua constituição: (NR)\nI - os limites da Zona de Permissão, especificando as ruas que limitam a Zona de Permissão; (AC)\nII - os Horários que poderão exceder o especificado no Art. 215 da presente Lei Complementar; e (AC)\nIII - o período do ano, em caso de festas tradicionais, culturais e/ou religiosas. (AC)\nParágrafo único. os limites de horário nas Zonas de Permissão não poderão exceder o horário de 01 h (uma hora) da manhã devendo, após esse horário, serem respeitados os limites estabelecidos no Art. 215 da presente Lei Complementar. (AC)\"\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nArt. 3º Revogam-se os §§ 1º e 2º do Art. 215 da Lei Complementar nº 138, de 28 de dezembro de 2001.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 947, de 31 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-00945",
+   "short": "LC 945/2023",
+   "title": "Lei Complementar nº 945, de 31 de agosto de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25710",
+   "first_law": "lc-2023-00945",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-01",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25710/lei_comp._no_945_de_31.08.2023.pdf",
+     "sha256": "be2ad26c1e60bc4b336cdea77b549460677e3bab6201fb42d7605e138771d837",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 945 , DE 31 DE AGOSTO DE 2023.\nDispõe sobre a regulamentação e a estrutura básica da Superintendência Municipal de Licitações - SML e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO, usando das atribuições que lhes são conferidas no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte, LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS DISPOSIÇÕES GERAIS\nArt. 1º À Superintendência Municipal de Licitações - SML compete a organização, coordenação, modernização e operacionalização das licitações, no âmbito do Poder Executivo, mediante a formulação da política licitatória de compras, obras e serviços, a respectiva padronização, além do gerenciamento dos cadastros de fornecedores, cotações, atualizações e reequilíbrio de preços e sistema de registro de preços, podendo ainda:\nI - promover regulamentação operacional objetivando maior eficiência, eficácia e efetividade nas licitações e compras;\nII - designar as comissões de licitações e pregoeiros para realização das licitações;\nIII - escolher a modalidade licitatória;\nIV - deliberar acerca de recursos contra atos das comissões de licitações e pregoeiros;\nV - adjudicar o objeto da licitação quando houver recurso contra ato do presidente da Licitação ou Pregoeiro;\nVI - homologar as licitações no âmbito da Administração Direta.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA ESTRUTURA ORGANIZACIONAL BÁSICA\nArt. 2º Integram a Estrutura Organizacional Básica da Superintendência Municipal de Licitações:\nI - em nível de direção superior, a instância administrativa referente ao cargo de Superintendente Municipal de Licitações e Superintendente Municipal Adjunto de Licitações, subsidiariamente;\nII - em nível de Apoio e Assessoramento:\na) Gestão de Atos e Procedimentos Licitatórios;\nb) Assessoria Especial Compliance e normas licitatórias;\nc) Assessoria de Transparência Governamental;\nd) Secretaria Executiva de Gabinete;\ne) Assessoria de Análises Processuais;\nf) Assessoria de Comunicação;\ng) Protocolo;\nh) Assessoria Técnico Jurídico;\ni) Assessoria Técnico Administrativo;\nj) Assessoria Técnico Contábil;\nk) Assessoria Técnico de Engenharia.\nIII - em nível de operacionalização e execução dos procedimentos licitatórios:\na) Agente de Contratação:\n1. Equipe de Apoio - Agentes de Contratação;\n2. Gerente da Divisão de Avaliação de Bens e Serviços.\nb) Diretor do Departamento de Editais e Normas Licitatórias:\n1. Equipe de Apoio do Departamento de Editais e Normas Licitatórias;\n2. Assessoria de Cadastro de Fornecedores;\n3. Equipe de Apoio de Pesquisa Mercadológica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA COMPETÊNCIA DOS ÓRGÃOS E UNIDADES\n## SEÇÃO I DO SUPERINTENDENTE MUNICIPAL DE LICITAÇÕES\nArt. 3º Ao Superintendente Municipal de Licitações compete:\nI - estabelecer diretrizes a serem seguidas pelos agentes públicos hierarquicamente subordinados;\nII - planejar, organizar, coordenar e operacionalizar o sistema de licitações da Administração Direta do Município;\nIII - desenvolver planos de trabalho;\nIV - estabelecer as Políticas e as Diretrizes a serem adotadas pela Superintendência Municipal de Licitações, tais como:\na) Instruções Normativas;\nb) Portarias; e\nc) demais normas concernentes à Licitação.\nV - propor a apuração dos indícios de fraudes e direcionamentos das Licitações nos moldes da lei;\nVI - garantir o cumprimento da legislação vigente;\nVII - propor capacitação e treinamento para os agentes públicos da Superintendência Municipal de Licitações;\nVIII - controlar e direcionar os procedimentos licitatórios da Administração Direta do Município;\nIX - promover consultas no âmbito de sua competência, sempre que se fizer necessário;\nX - Promover o desenvolvimento de mecanismos de divulgação de informações sobre licitações;\nXI - promover estudos necessários à melhoria dos serviços no âmbito de sua competência;\nXII - delegar ou avocar atividades específicas de outros órgãos ou agentes públicos da Superintendência Municipal de Licitações, quando julgar necessário;\nXIII - designar o Agente de Contratação/Pregoeiro/Comissão de Contratação para conduzir os certames licitatórios;\nXIV - acompanhar, supervisionar e avaliar os atos praticados pelo Agente de Contratação/Pregoeiro/Comissão de Contratação;\nXV - determinar a modalidade licitatória;\nXVI - indicar a substituição das Comissões, Agentes de Contratação, Pregoeiros e Equipes de Apoio nos casos de ausência e/ou impedimentos legais dos titulares;\nXVII - indicar a substituição dos Agente de Contratação e Pregoeiros dentre os servidores efetivos ou empregados públicos dos quadros permanentes da Administração Pública, nos termos do Art. 10, § 3º do Decreto Federal nº 11.246, de 27 de outubro de 2022, capacitados e qualificados para a condução do Certame Licitatório, nos casos de ausência e/ou impedimentos legais dos titulares;\nXVIII - revogar as licitações em virtude de critérios de ordem administrativa ou por razões de interesse público, decorrente de fatos supervenientes devidamente comprovados, pertinentes e suficientes para justificar tal conduta;\nXIX - anular a licitação, mediante ato escrito e fundamentado, de ofício ou por provocação de terceiro, em razão de comprovado vício de legalidade;\nXX - praticar os atos de aplicação de sanções administrativas na esfera de sua competência;\nXXI - adjudicar o objeto da licitação quando houver recurso contra ato do Agente de Contratação/Pregoeiro/Comissão de Contratação;\nXXII - homologar as licitações no âmbito da Administração Direta;\nXXIII - acompanhar, supervisionar e avaliar os trabalhos dos agentes públicos lotados na Superintendência Municipal de Licitações;\nXXIV - promover reuniões sempre que necessário para o bom andamento das atividades da Superintendência Municipal de Licitações;\nXXV - resolver os casos omissos, bem como esclarecer as dúvidas suscitadas na execução desta Lei Complementar, expedindo para tal fim os atos necessários;\nXXVI - desempenhar outras atividades correlatas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## SEÇÃO II DO SUPERINTENDENTE MUNICIPAL ADJUNTO DE LICITAÇÕES\nArt. 4º Ao Superintendente Municipal Adjunto de Licitações compete:\nI - substituir o Superintendente Municipal de Licitações em suas ausências e impedimentos;\nII - coordenar as atividades de auxílio ao titular do órgão no desempenho das atribuições do órgão;\nIII - desenvolver outras atividades delegadas pelo Superintendente\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## SEÇÃO III DO GESTOR DE ATOS E PROCEDIMENTOS LICITATÓRIOS\nArt. 5º Compete ao Gestor de Atos e Procedimentos Licitatórios:\nI - auxiliar diretamente o(a) Superintendente Municipal de Licitações;\nII - coordenar as atividades das Unidades no âmbito da Superintendência Municipal de Licitações;\nIII - atualizar e organizar o sistema de licitações sempre que necessário;\nIV - promover estudos necessários à melhoria dos serviços da Superintendência Municipal de Licitações, no âmbito de sua competência;\nV - expedir documentos relativos às atividades na sua área de atuação;\nVI - acompanhar, supervisionar e avaliar os trabalhos dos agentes públicos lotados na Superintendência Municipal de Licitações;\nVII - acompanhar os projetos de organização, reorganização, racionalização e normatização no âmbito da Superintendência Municipal de Licitações;\nVIII - elaborar relatórios em sua área de competência, sempre que solicitado pelo(a) Superintende Municipal de Licitações;\nIX - comunicar ao nível hierárquico superior competente o conhecimento da\nX - desempenhar outras atividades delegadas pelo(a) Superintendente\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## SEÇÃO IV DO ASSESSOR ESPECIAL COMPLIANCE E NORMAS LICITATÓRIAS\nArt. 6º Compete ao Assessor Especial Compliance e normas licitatórias:\nI - assistir ao Gabinete da Superintendência quanto às estratégias voltadas à contenção de danos aos cofres públicos;\nII - apontar ao Gabinete da Superintendência estratégias preventivas visando a gestão de riscos, controle interno, e ao incremento da transparência da gestão no âmbito da administração pública municipal;\nIII - planejar regras de compliance no setor público;\nIV - coordenar as ações relacionadas à orientação técnica visando a elaboração e a revisão de normativos internos;\nV - coordenar as atividades de interlocução junto aos órgãos de controle e acompanhar os processos de interesse da Prefeitura, contribuindo para que as intervenções necessárias sejam deliberadas e tempestivamente adotadas;\nVI - coordenar e acompanhar as atividades referentes às manifestações relacionadas às recomendações e deliberações do Tribunal de Contas do Estado e da União, de competência da Superintendência, bem como o atendimento a outras demandas provenientes dos órgãos de controle interno;\nVII - coordenar, assessorar e acompanhar as atividades de elaboração de respostas às requisições, requerimentos e notificações do Poder Legislativo, Ministério Público, Tribunal de Contas do Estado, Tribunal de Contas da União, Controladoria Geral do Município, endereçados ao Superintendente, resguardadas as competências inerentes à Procuradoria Geral do Município;\nVIII - acompanhar e adotar as medidas necessárias, em conjunto com os Setores pertinentes, para o atendimento de diligências e solicitações de ordem técnica, cadastral e documental, expedidas pelos órgãos de controle e fiscalização;\nIX - exercer outras atividades correlatas às suas competências e que lhe forem determinadas pelo Superintendente Municipal de Licitações.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## SEÇÃO V DO ASSESSOR DE TRANSPARÊNCIA GOVERNAMENTAL\nArt. 7º Compete ao Assessor de Transparência Governamental:\nI - planejar medidas para a melhoria dos controles, para a mitigação de riscos, aumento da disponibilidade e da confiabilidade das informações e fomento da transparência e do acesso à informação na Superintendência;\nII - coordenar e avaliar o cumprimento do dever de transparência dos atos praticados pela Superintendência;\nIII - orientar os setores da Superintendência Municipal de Licitações no que se refere ao tratamento (produção, recepção, classificação, utilização, acesso e controle de informação) e a qualidade (autenticidade, integridade, primariedade e disponibilidade de informação) da informação;\nIV - planejar medidas para aperfeiçoar as normas e procedimentos necessários ao acesso à informação no âmbito da Superintendência;\nV - elaborar relatórios em sua área de competência, sempre que solicitado pelo(a) Superintende Municipal de Licitações;\nVI - comunicar ao nível hierárquico superior competente o conhecimento da\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## SEÇÃO VI DA SECRETÁRIA EXECUTIVA DE GABINETE\nArt. 8º Compete à Secretária Executiva de Gabinete:\nI - planejar, organizar e dirigir os serviços de Secretária;\nII - assistir e assessorar o(a) Superintendente Municipal de Licitações e o Gestor de Atos e Procedimentos Licitatórios;\nIII - elaborar relatórios de acompanhamentos de todos os Processos Administrativos no âmbito da Superintendência;\nIV - organizar os documentos da Superintendência Municipal de Licitações;\nV - analisar, acompanhar, controlar os processos administrativos da Superintendência;\nVI - prestar informações de tramitação dos processos administrativos, no âmbito de sua competência;\nVII - elaborar ofícios, memorandos e despachos de mero expediente dos assuntos relacionados aos processos administrativos e de interesse da Superintendência Municipal de Licitações;\nVIII - organizar e manter atualizada a agenda do(a) Superintendente Municipal de Licitação;\nIX - desempenhar outras atividades correlatas, delegadas pelo(a) Superintendente Municipal de Licitações.\nParágrafo único. Não se aplica à Secretária Executiva de Gabinete da SML, as atribuições previstas no item 127 do Anexo I, da Lei Complementar nº 883, de 25 de fevereiro de 2022.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## SEÇÃO VII DO ASSESSOR DE ANÁLISES PROCESSUAIS\nArt. 9º Compete ao Assessor de Análises Processuais:\nI - assessorar o Superintendente Municipal de Licitações no encaminhamento de matérias e questões em geral que envolvam aspectos administrativos;\nII - assessorar no acompanhamento de processos administrativos e nas atividades de elaboração de relatórios, análises, instrução técnica e estudos, bem como auxiliar no levantamento de informações solicitadas pelo Superintendente Municipal de Licitações;\nIII - assessorar nas atividades referentes à elaboração de peças informativas solicitadas no âmbito de processos administrativos;\nIV - desempenhar outras atividades delegadas pelo(a) Superintendente\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## SEÇÃO VIII DO ASSESSOR DE COMUNICAÇÃO\nArt. 10. Compete ao Assessor de Comunicação:\nI - assessorar nas atividades de redação associada à criação e divulgação de matérias de propaganda e marketing relacionadas às ações da Superintendência Municipal de Licitações;\nII - assessorar nas atividades de elaboração e gerenciamento das matérias inseridas na página da Superintendência;\nIII - assessorar e verificar junto aos Setores sugestões de pauta e solicitar matérias do Setor de Comunicação da Prefeitura a serem tratadas;\nIV - assessorar nas atividades de pesquisa de informações relevantes da Superintendência e de interesse público a serem divulgadas à sociedade por meio de matérias na página da Superintendência;\nV - elaborar relatórios em sua área de competência, sempre que solicitado pelo(a) Superintende Municipal de Licitações;\nVI - desempenhar outras atividades delegadas pelo(a) Superintendente\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "## SEÇÃO IX DO ASSESSOR NÍVEL II\nArt. 11. Compete ao Assessor Nível II:\nI - assessorar nas atividades de organização do plano de trabalho da unidade, bem como na distribuição, orientação e controle da execução dos serviços da Superintendência;\nII - assessorar nas atividades de elaboração de propostas e medidas no sentido de melhorar a execução dos serviços da Superintendência;\nIII - assessorar nas atividades de apresentação de relatórios de trabalhos e atividades desenvolvidas pela Superintendência;\nIV - desenvolver outras atividades correlatas.\nParágrafo único. Não se aplica ao Assessor Nível II da SML, as atribuições previstas no item 038 do Anexo I, da Lei Complementar nº 883, de 25 de fevereiro de 2022.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "## SEÇÃO X DO RESPONSÁVEL PELO PROTOCOLO\nArt. 12. Compete ao Responsável pelo Protocolo:\nI - atendimento ao público;\nII - recebimento, registro, distribuição, controle da tramitação, arquivo e controle do fluxo documental, com vistas ao fornecimento de informações aos usuários internos e externos;\nIII - comunicar ao nível hierárquico superior competente o conhecimento da\nIV - desempenhar outras atividades designadas pelo(a) Superintendente Municipal de Licitação.\nParágrafo único. Não se aplica ao Responsável pelo Protocolo da SML, as atribuições previstas no item 123 do Anexo I, da Lei Complementar nº 883, de 25 de fevereiro de 2022.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "## SEÇÃO XI DO ASSESSOR TÉCNICO JURÍDICO\nArt. 13. Compete ao Assessor Técnico Jurídico:\nI - assessorar o Gabinete e os Agentes de Contratação nas atividades de elaboração de minutas de pareceres, despachos, projetos de leis e atos normativos, informação, contestação, recursos, bem como acompanhamentos de processos judiciais e administrativos e peticionamento físico e eletrônico;\nII - assessorar nas ações de expedição de relatórios, elaboração de minutas, bem como outros documentos a serem emitidos pela direção superior;\nIII - assessorar nas atividades de consultas e pesquisas visando manter atualizada a jurisprudência e o conhecimento de temas úteis ao desempenho das atividades da Superintendência;\nIV - assessorar nas atividades de elaboração o plano anual de trabalho da Superintendência, bem como auxiliar no acompanhamento de sua execução;\nV - assessorar nas atividades e processos de coleta e divulgação sistemática de informações jurídicas;\nVI - assessorar nas atividades de elaboração de relatórios sobre o desenvolvimento dos trabalhos da Superintendência;\nVII - assessorar nas atividades voltadas para a promoção e aperfeiçoamento do pessoal técnico e administrativo mediante a organização de cursos, seminários, treinamentos e outras iniciativas semelhantes;\nVIII - assessorar nas atividades e serviços voltados para manutenção e organização do acervo bibliográfico, leis, decretos, portarias, pareceres e outros documentos oficiais de interesse da Procuradoria;\nIX - assessorar nas ações de acompanhamento e controle dos registros sistemáticos de pareceres e trabalhos forenses, bem como da legislação, doutrina e jurisprudência relacionadas com as atividades da Administração Pública.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "## SEÇÃO XII DO ASSESSOR TÉCNICO ADMINISTRATIVO\nArt. 14. Compete ao Assessor Técnico Administrativo:\nI - assessorar diretamente o Gabinete, no exercício de suas funções;\nII - levantar e controlar, junto com o Gerente da Divisão de Avaliação de Bens e Serviços, as necessidades dos recursos materiais de expediente, informática e outros no âmbito da Superintendência Municipal de Licitações;\nIII - prestar informações em processos encaminhados à Assessoria Técnica, pelas Unidades da Secretaria Municipal de Administração;\nIV - elaborar memorando ao Gabinete, devidamente fundamentado e nos moldes legais, a respeito de pedido de abertura de processo administrativo de licitação de interesse da Superintendência Municipal de Licitações;\nV - assessorar quando solicitado pelas Unidades funcionais da Superintendência Municipal de Licitações, nos esclarecimentos e/ou dúvidas na instrução processual de licitações referente à matéria específica de sua área de atuação;\nVI - comunicar ao nível hierárquico superior competente o conhecimento da\nParágrafo único. Não se aplica ao Assessor Técnico Administrativo da SML, as atribuições previstas no item 040 do Anexo I, da Lei Complementar nº 883, de 25 de fevereiro de 2022.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## SEÇÃO XIII DO ASSESSOR TÉCNICO CONTÁBIL\nArt. 15. Compete ao Assessor Técnico Contábil:\nI - analisar a Minuta do Edital no que se refere aos aspectos relativos aos índices econômico-financeiros;\nII - elaborar pareceres contábeis devidamente assinados, referente à análise do balanço Patrimonial e Demonstrações financeiras do último exercício apresentado na forma da Lei, para comprovar a boa situação financeira da empresa, com objetivo de assegurar se as licitantes estão aptas a prosseguir nas licitações;\nIII - assessorar quando solicitado pelo Agente de Contratação/Pregoeiro/Comissão de Contratação nos processos licitatórios quanto aos pedidos de esclarecimentos, impugnações ou recursos administrativos referente a sua área de atuação;\nIV - auxiliar o Superintendente Municipal de Licitações na Proposta Orçamentária e no Planejamento Plurianual da Superintendência Municipal de Licitações;\nV - expedir documentos relativos às atividades na sua área de atuação;\nVI - comunicar ao nível hierárquico superior competente o conhecimento da\nVII - manter arquivo atualizado da legislação e jurisprudência aplicável a sua área de atuação;\nVIII - desempenhar outras atividades delegadas pelo(a) Superintendente\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "## SEÇÃO XIV DO ASSESSOR TÉCNICO DE ENGENHARIA\nArt. 16. Compete ao Assessor Técnico de Engenharia:\nI - elaborar pareceres técnicos devidamente assinados, nos processos administrativos de obras e serviços de engenharia, quanto as composições de preços, memoriais descritivos, cumprimento de normas técnicas, benefícios e despesas diretas e indiretas, aplicabilidade de encargos sociais, bem como, outras atividades que lhe forem correlatas, no âmbito de sua área de atuação;\nII - assessorar quando solicitado pelo Agente de Contratação/Pregoeiro/Comissão de Contratação nos processos licitatórios quanto aos pedidos de esclarecimentos, impugnações ou recursos administrativos no âmbito de sua área de atuação;\nIII - expedir documentos relativos às atividades na sua área de atuação;\nIV - comunicar ao nível hierárquico superior competente o conhecimento da\nV - manter arquivo atualizado da legislação e jurisprudência aplicável a sua área de atuação;\nVI - desempenhar outras atividades delegadas pelo(a) Superintendente\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "## SEÇÃO XV DO AGENTE DE CONTRATAÇÃO\nArt. 17. Compete ao Agente de Contratação:\nI - representar oficialmente o Superintendente Municipal de Licitações, perante o Órgão da Administração Municipal, fornecedores e entidades representativas, prestando as informações que se fizerem necessárias sobre os Procedimentos Licitatórios;\nII - convocar e presidir reuniões para discutir os procedimentos relativos às licitações, tais como:\na) divisão de tarefas;\nb) análises de processos;\nc) diligências;\nd) verificação de preços;\ne) pesquisas;\nf) estudos; e\ng) demais atos correlatos, sempre que julgar necessário.\nIII - abrir, conduzir e encerrar as sessões públicas e rubricar as atas;\nIV - preencher os dados do Edital e seus anexos;\nV - coordenar os trabalhos, promovendo os meios necessários para o funcionamento e o exato cumprimento das Leis, Decretos, Regulamentos e Instruções relativas aos procedimentos licitatórios;\nVI - decidir motivadamente, sobre impugnação do edital;\nVII - prestar informações e esclarecimentos de dúvidas sobre o edital;\nVIII - decidir motivadamente sobre a conformidade da proposta, bem como das planilhas que a acompanham;\nIX - decidir motivadamente, sobre a habilitação dos licitantes;\nX - decidir motivadamente, sobre a aceitabilidade da proposta, bem como das planilhas que a acompanham;\nXI - negociar com o licitante que ofereceu o menor lance, de forma a obter a proposta mais vantajosa para a Administração;\nXII - inquirir sobre a motivação do recurso durante a sessão;\nXIII - decidir motivadamente, sobre o recurso e, negando o provimento, encaminhar ao Superintendente Municipal de Licitação, devidamente instruído;\nXIV - decidir motivadamente sobre a aplicação da legislação em casos omissos;\nXV - prestar informações em Mandado de Segurança impetrado contra ato do Agente de Contratação e aos órgãos de controle;\nXVI - conferir, quando julgar necessário, os documentos elaborados pelos demais membros da Equipe de Apoio - Agente de Contratação;\nXVII - encaminhar ao(à) Superintendente Municipal de Licitações os recursos instruídos para decisão superior;\nXVIII - encaminhar ao(à) Superintendente Municipal de Licitações, processos e expedientes sujeitos à homologação e/ou adjudicação;\nXIX - apresentar ao(à) Superintendente Municipal de Licitações, relatório mensal e anual dos trabalhos realizados pela Equipe;\nXX - solicitar auxílio a membros de outras Equipes de Licitação, quando houver necessidade, mediante convocação devidamente justificada e, desde que autorizada pelo(a) Superintendente Municipal de Licitações;\nXXI - promover estudos necessários à melhoria dos serviços no âmbito de sua competência;\nXXII - garantir o cumprimento das legislações vigentes e demais correlatas;\nXXIII - informar ao(à) Superintendente Municipal de Licitações quaisquer irregularidades detectadas nos procedimentos licitatórios;\nXXIV - expedir documentos relativos às atividades na sua área de atuação;\nXXV - comunicar ao nível hierárquico superior competente o conhecimento\nXXVI - desempenhar outras atividades delegadas pelo(a) Superintendente\nParágrafo único. Para o desenvolvimento de suas atividades, as Equipes de Apoio - Agente de Contratação serão divididas em 8 equipes para subsidiar os procedimentos licitatórios no âmbito da Superintendência Municipal de Licitações.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "## SEÇÃO XVI DA EQUIPE DE APOIO - AGENTES DE CONTRATAÇÃO\nArt. 18. Compete à Equipe de Apoio - Agentes de Contratação:\nI - receber, registrar e controlar a movimentação de processos e demais documentos submetidos à Equipe de Apoio - Agentes de Contratação;\nII - disponibilizar o Edital devidamente preenchido, após a aprovação jurídica e publicação do Aviso da Licitação, a quaisquer interessados, de acordo com as regras preestabelecidas;\nIII - confeccionar os avisos para publicação de atos inerentes aos procedimentos licitatórios;\nIV - providenciar a confecção de Erratas, Termos de Retificação, Despachos e outros documentos necessários ao bom andamento das licitações;\nV - receber as impugnações ao Edital e das demais dúvidas dos licitantes;\nVI - examinar as impugnações e demais dúvidas dos licitantes, encaminhando ao Agente de Contratação para decisão;\nVII - identificar os representantes dos licitantes, distinguindo os que possuem poderes para fazer lance e para recorrer, entregando crachás de identificação;\nVIII - credenciar os licitantes;\nIX - receber os envelopes de proposta e habilitação;\nX - proceder à abertura de envelopes;\nXI - proceder ao exame de conformidade das propostas, quanto ao objeto e preço indicados, encaminhando ao Agente de Contratação para decisão;\nXII - auxiliar na organização da fase de lances;\nXIII - analisar a habilitação, encaminhando ao Agente de Contratação para decisão;\nXIV - elaborar a ata da sessão;\nXV - receber e examinar os recursos, encaminhando ao Agente de Contratação para decisão;\nXVI - disponibilizar o processo e fornecer cópias, quando necessário;\nXVII - efetuar a remessa do processo;\nXVIII - realizar a juntada de documentos e prestação de informações, em geral, ressalvadas aquelas de competência exclusiva do Agente de Contratação/Pregoeiro/Comissão de Contratação;\nXIX - auxiliar na elaboração das informações em Mandado de Segurança impetrados contra ato do Agente de Contratação;\nXX - manter arquivo organizado e atualizado de todas as Atas, homologação, adjudicação, e demais documentos e papéis do Agente de Contratação/Pregoeiro/Comissão de Contratação;\nXXI - elaborar o quadro comparativo de valores das licitações contendo os seguintes:\na) número do processo;\nb) número de ordem da licitação;\nc) objeto, especificação do bem ou serviço a ser adquirido;\nd) unidade;\ne) quantidade;\nf) valor estimado;\ng) valores ofertados pelas empresas;\nh) menor valor ofertado;\ni) classificação das licitantes;\nj) data de elaboração;\nk) nome e assinatura do responsável pela elaboração; e\nl) outros dados que forem necessários.\nXXII - elaborar o Check-List contendo todas as informações do processo licitatório, tais como:\na) número do processo;\nb) número de ordem da licitação;\nc) objeto;\nd) procedimentos pré-licitatórios;\ne) procedimentos licitatórios demonstrando todas as fases da licitação até o quadro/relatório de economicidade;\nf) data de elaboração; e\ng) identificação dos responsáveis pela sua elaboração.\nXXIII - encaminhar ao(à) Superintendente Municipal de Licitações relatório do andamento das licitações, no âmbito de sua competência;\nXXIV - consultar no Sistema de Gerenciamento de Pessoal da Prefeitura do Município de Porto Velho todos os nomes constantes nos documentos apresentados pelas empresas, para garantir o cumprimento ao Art. 9º da Lei Federal nº 8.666, de 21 de junho de 1993 - Lei de Licitação;\nXXV - elaborar a Declaração de Consulta ao Cadastro Nacional de Empresas Inidôneas e Suspensas (CEIS) e do Sistema de Gerenciamento de Pessoal da Prefeitura Municipal de Porto Velho;\nXXVI - promover estudos necessários à melhoria dos serviços no âmbito de sua competência;\nXXVII - garantir o cumprimento das legislações vigentes e demais correlatas;\nXXVIII - informar ao(à) Superintendente Municipal de Licitações quaisquer irregularidades detectadas nos procedimentos licitatórios;\nXXIX - expedir documentos relativos às atividades na sua área de atuação;\nXXX - comunicar ao nível hierárquico superior competente o conhecimento\nXXXI - desempenhar outras atividades delegadas pelo Agente de Contratação e/ou pelo(a) Superintendente Municipal de Licitações.\n§ 1º A composição das Equipes de Apoio será designada por meio de Ato Administrativo do(a) Superintendente Municipal de Licitações, devendo observar suas atribuições.\n§ 2º As Equipes de Apoio juntamente ao Agente de Contratação terão responsabilidade de conferir a documentação apresentada pelas empresas.\n§ 3º Todos da Equipe de Apoio desempenharão outras atividades específicas atribuídas pelo Agente de Contratação, desde que devidamente anotadas nos autos ou encaminhada por meio de documento oficial.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "## SEÇÃO XVII DO GERENTE DA DIVISÃO DE AVALIAÇÃO DE BENS E SERVIÇOS\nArt. 19. Compete ao Gerente da Divisão de Avaliação de Bens e Serviços:\nI - coordenar e controlar, em conjunto com a Assessoria Técnica da Secretaria Municipal de Administração - ASTEC/SEMAD, o levantamento das necessidades de materiais e equipamentos no âmbito da Superintendência Municipal de Licitações;\nII - coordenar e controlar, em conjunto com a Assessoria Técnica da Secretaria Municipal de Administração - ASTEC/SEMAD, o estoque de entrada e saída de materiais e equipamentos no âmbito da Superintendência Municipal de Licitações;\nIII - fiscalizar os contratos que a Superintendência Municipal de Licitações atuar como órgão requisitante para o desempenho de suas atividades fins;\nIV - supervisionar os serviços de aquisição de materiais permanentes e de consumo no âmbito da Superintendência Municipal de Licitações;\nV - manter em sistema adequado a aquisição dos materiais e serviços no âmbito da Superintendência Municipal de Licitações;\nVI - comunicar ao nível hierárquico superior competente o conhecimento da\nVII - manter arquivo atualizado da legislação e jurisprudência aplicável a sua área de atuação;\nVIII - desempenhar outras atividades correlatas e/ou delegadas pelo(a) Superintendente Municipal de Licitações.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "## SEÇÃO XVIII DO DIRETOR DO DEPARTAMENTO DE EDITAIS E NORMAS LICITATÓRIAS\nArt. 20. Compete ao Diretor do Departamento de Editais e Normas\nI - representar oficialmente o Departamento, perante o Órgão da Administração Municipal, e entidades representativas, prestando as informações que se fizerem necessárias no âmbito de sua Competência;\nII - convocar e presidir reuniões para discutir os procedimentos relativos aos trabalhos, tais como:\na) divisão de tarefas;\nb) análises de processos;\nc) diligências;\nd) verificação de preços;\ne) pesquisas;\nf) estudos; e\ng) outros, sempre que julgar necessário.\nIII - coordenar os trabalhos, promovendo os meios necessários para o funcionamentoe o exato cumprimento das Leis, Decretos, Regulamentos e Instruções relativas aos procedimentos processuais;\nIV - analisar, instruir e responder quaisquer questionamentos sobre os trabalhos executados pelo Departamento, com o auxílio da Equipe de Apoio do Departamento de Editais e Normas Licitatórias e/ou demais setores quando necessário;\nV - distribuir os processos administrativos para a equipe para análise processual;\nVI - revisar os trabalhos da equipe;\nVII - orientar sua equipe para melhor andamento dos processos administrativos;\nVIII - desempenhar outras atividades demandadas pelo(a) Superintendente\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "## SEÇÃO XIX DA EQUIPE DE APOIO DO DEPARTAMENTO DE EDITAIS E NORMAS LICITATÓRIAS\nArt. 21. Compete à Equipe de Apoio do Departamento de Editais e Normas\nI - receber os processos administrativos para análise e manifestação quanto à regularidade da minuta do Termo de Referência/Projeto Básico no âmbito de sua competência;\nII - providenciar a elaboração, ressalvadas as hipóteses específicas definidas em Lei, dos Termos de Referência/Projeto Básico definitivos, Despachos e outros documentos necessários ao bom andamento dos trabalhos no Departamento;\nIII - auxiliar na proposta de elaboração de normas, Regulamentos, Decretos, Portarias e demais instrumentos normativos referentes às licitações;\nIV - manter arquivo organizado e atualizado dos documentos elaborados pela equipe;\nV - elaborar relatórios referente aos processos contendo os seguintes:\na) número do processo;\nb) objeto;\nc) modalidade;\nd) especificação do bem ou serviço a ser adquirido;\ne) unidade;\nf) quantidade;\ng) valor estimado;\nh) data de elaboração;\ni) nome e assinatura do responsável pela elaboração; e\nj) outros dados que forem necessários.\nVI - elaborar o Check-List contendo todas as informações do processo licitatório, tais como:\na) número do processo;\nb) número de ordem da licitação;\nc) objeto;\nd) procedimentos pré-licitatórios;\ne) procedimentos licitatórios com a data de elaboração; e\nf) identificação dos responsáveis pela sua elaboração.\nVII - comunicar ao Diretor do Departamento o andamento das análises, no âmbito de sua competência;\nVIII - desempenhar outras atividades demandadas pelo(a) Diretor(a) do Departamento e/ou pelo Superintendente Municipal de Licitações.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "## SEÇÃO XX DO ASSESSOR DE CADASTRO DE FORNECEDORES\nArt. 22. Compete ao Assessor de Cadastro de Fornecedores:\nI - organizar o cadastro de fornecedores utilizado na Administração Pública Municipal;\nII - cadastrar os fornecedores, bem como emitir certificado de registro de cadastro de fornecedores das pessoas físicas e jurídicas contratadas;\nIII - atender aos fornecedores no cadastramento e na atualização do cadastro;\nIV - promover reuniões e implementar ações junto aos fornecedores para demonstrar a importância do cadastramento no âmbito municipal;\nV - promover, anualmente, publicação através da imprensa oficial e/ou jornal diário de grande circulação, do Chamamento Público para atualização dos registros existentes e o ingresso de novos interessados;\nVI - emitir certidões de registro de cadastro de fornecedores das pessoas físicas e jurídicas cadastradas;\nVII - informar ao(a) Superintendente Municipal de Licitações quaisquer irregularidades detectadas nos procedimentos licitatórios;\nVIII - expedir documentos relativos às atividades na sua área de atuação;\nIX - comunicar ao nível hierárquico superior competente o conhecimento da\nX - manter arquivo atualizado da legislação e jurisprudência aplicável a sua área de atuação;\nXI - desempenhar outras atividades delegadas pelo(a) Superintendente\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "## SEÇÃO XXI DA EQUIPE DE APOIO DE PESQUISA MERCADOLÓGICA\nArt. 23. Compete à Equipe de Apoio de Pesquisa Mercadológica:\nI - receber os processos administrativos para a devida Cotação de Preços;\nII - receber, registrar e controlar os processos encaminhados ao Departamento;\nIII - executar as atividades atribuídas pelo Diretor;\nIV - prestar informações de caráter público, no âmbito de sua competência;\nV - manter arquivo atualizado de documentos e papéis da Pesquisa Mercadológica;\nVI - organizar e manter atualizada toda a legislação relativa à Comissão de Cotação de preços;\nVII - elaborar cotação de preços e planilhas conforme comandos normativos vigentes;\nVIII - realizar cotações conforme instruções, regulamentos, normas vigentes, verificar e atestar se os preços cotados estão compatíveis com os praticados no mercado;\nIX - elaborar e atestar o Quadro Comparativo de Preços com no mínimo 3 (três) agentes públicos designados pelo Superintendente Municipal de Licitações;\nX - verificar se as empresas participantes pertencem ao ramo de atividade do objeto pleiteado no processo;\nXI - elaborar o Check-list contendo todas as informações necessárias do procedimento de cotações, tais como:\na) nome da empresa;\nb) CNPJ;\nc) data da cotação;\nd) número de processo administrativo;\ne) validade da proposta;\nf) prazo de entrega;\ng) marca do produto\nh) especificações conforme termo de referência;\ni) valores preenchidos; e\nj) quadro comparativo devidamente assinado e de acordo com as cotações.\nXII - desempenhar outras atividades delegadas pelo(a) Diretor(a) do Departamento e/ou pelo(a) Superintendente Municipal de Licitações.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS DISPOSIÇÕES FINAIS\nArt. 24. As gratificações dos cargos em comissão serão estabelecidas no Anexo Único desta Lei Complementar.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. O Chefe do Poder Executivo Municipal poderá regulamentar no que couber, eventuais disposições desta Lei Complementar.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. A Superintendência elaborará o seu Regimento Interno, definindo as atribuições e competências, a ser aprovado por ato normativo regulamentador competente.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. O custeio e o dispêndio da Superintendência Municipal de Licitações - SML correrão por conta do orçamento do órgão da Administração Municipal a que ela estiver vinculada, nos termos do Art. 52 da Lei Complementar nº 882, de 25 de fevereiro de 2022.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29. Revogam-se em todos os seus termos os seguintes:\nI - a Lei Complementar nº 654, de 06 de março de 2017;\nII - a competência dos seguintes itens constantes no Anexo I - atribuições dos Cargos em Comissão, da Lei Complementar nº 883, de 25 de fevereiro de 2022:\na) 041 - ASSESSOR TÉCNICO CONTÁBIL;\nb) 043 - ASSESSOR TÉCNICO DE ENGENHARIA;\nc) 045 - ASSESSOR TÉCNICO DE SUPRIMENTOS FARMACOLÓGICOS E EQUIPAMENTOS MÉDICO HOSPITALARES;\nd) 046 - ASSESSOR TÉCNICO DE TECNOLOGIA DA INFORMAÇÃO;\ne) 099 - EQUIPE DE APOIO;\nf) 111 - GESTOR DE ATOS E PROCEDIMENTOS LICITATÓRIOS;\ng) 114 - MEMBRO DE COMISSÃO PERMANENTE DE LICITAÇÃO;\nh) 117- PREGOEIROS;\ni) 119 - PRESIDENTE DE COMISSÃO PERMANENTE DE LICITAÇÃO.\nIII - Anexo XXII da Lei Complementar nº 883, de 25 de fevereiro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 945, de 31 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03066",
+   "short": "Lei 3066/2023",
+   "title": "Lei nº 3.066, de 19 de julho de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25562",
+   "first_law": "lei-2023-03066",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-01",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25562/lei__n_3.066_de_19_de_julho_de_2023.pdf",
+     "sha256": "c3253af6cee2eaa7bc805cca540af6648ffd9e95bd15c4925286ec37b73bc4c6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.066 DE 19 DE JULHO DE 2023 \"Fica autorizado o programa terceira idade em atividade destinado a incentivar a inserção e manutenção de idosos no mercado de trabalho e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado o Programa Terceira Idade em Atividade, destinado a incentivar a inserção e a manutenção de idosos no mercado de trabalho.\nParágrafo único. Para os fins desta Lei, considera-se idosa a pessoa com idade igual ou superior a 60 (sessenta) anos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Programa Terceira Idade em Atividade constitui-se de um conjunto de ações destinadas a:\nI - estimular a contratação, por pessoas jurídicas sediadas no Município de Porto Velho, de trabalhadores idosos e de serviços prestados por pessoas idosas;\nII - incentivar a prática de trabalho voluntário por parte de pessoas idosas;\nIII - criar um cadastro único para intermediar trabalhadores idosos e vagas no mercado de trabalho, bem como registrar idosos que exerçam atividade autônoma;\nIV - fornecer cursos e projetos de capacitação e reciclagem profissional para idosos;\nV - realizar campanhas informativas e de conscientização, visando à redução do preconceito de idade no mercado de trabalho;\nVI - estimular o convívio de pessoas idosas em sociedade, através da promoção de eventos de integração, buscando minimizar fatores de isolamento social;\nVII - aumentar o acesso de pessoas idosas em concursos públicos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para a implantação das ações do Programa Terceira Idade em Atividade, o Poder Público poderá celebrar convênios, acordos de cooperação e protocolos de intenções com organizações da sociedade civil, instituições de ensino nacionais e internacionais, públicas ou privadas, empresas e entidades do serviço social autônomo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As pessoas jurídicas sediadas no Município que, na qualidade de empregadores, aderirem ao Programa Terceira Idade em Atividade, reservando percentual de 5% (cinco por cento) de vagas para empregados idosos, poderão gozar de um dos seguintes benefícios fiscais:\nI - isenção de 5% (cinco por cento) do valor devido mensalmente a título de Imposto sobre Serviços de Qualquer Natureza - ISSQN; ou\nII - isenção de 5% (cinco por cento) do valor do Imposto sobre a Propriedade Predial e Territorial Urbana - IPTU devido pela pessoa jurídica por imóvel de sua propriedade, utilizado na respectiva atividade;\n§ 1º Os benefícios fiscais previstos no caput serão concedidos às pessoas jurídicas portadoras do certificado \"Amigo do Idoso\", a ser expedido pelo Poder Público após cumprimento da exigência de reserva de vagas pelo prazo de 12 (doze) meses ininterruptos.\n§ 2º A pessoa jurídica portadora do certificado \"Amigo do Idoso\" poderá optar por apenas um dos benefícios fiscais previstos nesta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Programa Terceira Idade em Atividade implementará reserva, para pessoas idosas, de 5% (cinco por cento) das vagas oferecidas nos concursos públicos para provimento de cargos efetivos e empregos públicos integrantes dos quadros permanentes de pessoal do Poder Público Municipal.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo regulamentará esta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 19 de julho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.066, de 19 de julho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03065",
+   "short": "Lei 3065/2023",
+   "title": "Lei nº 3.065, de 19 de julho de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25561",
+   "first_law": "lei-2023-03065",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-01",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25561/lei__n_3.065_de_19_de_julho_de_2023.pdf",
+     "sha256": "858257599fa76feb2e7f3836937abab624dbc51d9904646cb85394bd0f980817",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.065 DE 19 DE JULHO DE 2023 \"Cria a premiação \"Aluno Nota Dez\" e \"Escola Nota Dez\" para os estudantes da rede pública de ensino.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criada a premiação \"Aluno Nota Dez\" e \"Escola Nota Dez\", ao final de cada ano letivo, para os estudantes da rede de educação pública.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Será homenageado o melhor aluno de cada série do ensino médio que obtiver no boletim escolar o maior número de pontuação e o melhor rendimento de forma global.\nParágrafo único. Em havendo empate, serão utilizadas nesta ordem os seguintes critérios de desempate:\nI - menor número de faltas durante o ano letivo;\nII - maior nota das disciplinas de português e matemática;\nIII - histórico de comportamento escolar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Secretaria de Educação Municipal enviará ofícios a todas as escolas da Rede Pública no início do ano letivo informando da premiação e suas regras, assim como ficará responsável pela divulgação e execução do projeto.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A homenagem aos alunos será realizada através da entrega de diplomas, devendo ocorrer entre a penúltima e a última semana do calendário escolar.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Aos vencedores da premiação será conferido o diploma \"Aluno Nota Dez\", sendo confeccionado especialmente para fim expresso nesta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 19 de julho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.065, de 19 de julho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03064",
+   "short": "Lei 3064/2023",
+   "title": "Lei nº 3.064, de 19 de julho de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25560",
+   "first_law": "lei-2023-03064",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-01",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25560/lei__n_3.064_de_19_de_julho_de_2023.pdf",
+     "sha256": "c76fb3e6f6b7da051a93bfa393f6a0957b84c95bf75445c9a5fb7858d6c970dd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.064 DE 19 DE JULHO DE 2023 \"Dispõe sobre a divulgação da relação das obras civis contratadas pela Prefeitura do Município de Porto Velho e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo deverá divulgar, até o dia 30 de janeiro de cada exercício, no Diário Oficial da Prefeitura, e disponibilizar para consultas na rede mundial de computadores, internet, redes sociais e plataformas digitais da Prefeitura, a relação completa das obras civis, relativas a estradas, asfaltamento, infraestrutura, pontes, aplicação de tubos e bueiros, estruturas prediais, inclusive as obras de embelezamento da cidade, bem como das relativas a portos e escadarias, contratadas no exercício anterior.\nParágrafo único. A relação de que trata o caput deverá conter, de cada obra, no mínimo:\nI - o tipo e a sua descrição;\nII - a data da contratação e a data do início da execução;\nIII - a sua localização;\nIV - a extensão da obra;\nV - o valor total e o valor efetivamente pago até dia 31 de dezembro do ano a que se refere a relação;\nVI - a situação da obra, se em andamento ou paralisada, indicando o percentual que já foi executado;\nVII - a data prevista para a sua conclusão;\nVIII - a empresa ou pessoa física responsável pela execução, relacionadas por cada parcela da obra, quando esta for licitada de forma fragmentada;\nIX - a fonte dos recursos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Revogam-se as disposições em contrário.\nCâmara Municipal de Porto Velho, 19 de julho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.064, de 19 de julho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03063",
+   "short": "Lei 3063/2023",
+   "title": "Lei nº 3.063, de 19 de julho de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25559",
+   "first_law": "lei-2023-03063",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-01",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25559/lei__n_3.063_de_19_de_julho_de_2023.pdf",
+     "sha256": "9003be75651165d841249446203dd6af719fc592df58d3040aef5d1845b34d5e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.063 DE 19 DE JULHO DE 2023 \"Dispõe sobre a concessão de isenção do Imposto Predial e Territorial Urbano - IPTU, sobre imóvel integrante do patrimônio de portadores de doenças consideradas raras, ou que tenham dependentes nesta condição, e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a conceder isenção de IPTU (Imposto Predial e Territorial Urbano) ao imóvel que seja de propriedade e residência do contribuinte, cônjuge e/ou filhos dos mesmos que sejam comprovadamente aposentados por invalidez.\n§ 1º A isenção de que trata o artigo 1º será concedida somente para um único imóvel do qual o aposentado por invalidez seja proprietário/dependente ou responsável pelo recolhimento dos tributos municipais e que seja utilizado exclusivamente como sua residência e de sua família, independentemente do tamanho do referido imóvel.\n§ 2º Entende-se por Doenças Raras, para efeitos desta Lei, as doenças que, segundo a Organização Mundial de Saúde (OMS), afetam até 65 (sessenta e cinco) pessoas em cada 100.000 (cem mil) indivíduos.\n.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A isenção de que trata o artigo 1º será concedida somente para um único imóvel do qual o portador da doença considerada rara seja proprietário/dependente ou responsável pelo recolhimento dos tributos municipais e que seja utilizado exclusivamente como sua residência e de sua família, independentemente do tamanho do referido imóvel.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para ter direito à isenção, o requerente deve apresentar cópias dos seguintes documentos:\nI - documento hábil comprobatório de que, sendo portador da doença, é o proprietário do imóvel no qual reside juntamente com sua família;\nII - quando o imóvel for alugado, contrato de locação no qual conste o requerente como principal locatário;\nIII - documento de identificação do requerente Cédula de Identidade (RG) e/ou Carteira de Trabalho e Previdência Social (CTPS) e quando o dependente do proprietário for o portador da doença, juntar documento hábil a fim de se comprovar o vínculo de dependência (cópia da certidão de nascimento/casamento e/ou cópia da declaração de imposto de renda);\nIV - documento de identificação do requerente;\nV - cadastro de Pessoa Física (CPF);\nVI - atestado médico fornecido pelo médico que acompanha o tratamento, contendo:\na) Diagnóstico expressivo da doença (anatomopatológico);\nb) Estágio clínico atual;\nc) Classificação Internacional de Doença (CID);\nd) Carimbo que identifique o nome e o número de registro do médico no Conselho Regional de Medicina (CRM).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A isenção do Imposto Predial e Territorial Urbano (IPTU) não desobriga o contribuinte do pagamento das taxas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os benefícios de que trata a presente Lei, quando concedidos, serão válidos por 1 (um) ano, após o que deverá ser novamente requerido, nas mesmas condições já especificadas, para um novo período de 1 (um) ano e assim sucessivamente sem limite, e cessará quando deixar de ser requerido.\nParágrafo único. A insenção de que trata a presente Lei se destina às pessoas que estão sob vulnerabilidade socioeconômica. (AC)\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias, suplementadas se necessário.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCâmara Municipal de Porto Velho, 19 de julho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.063, de 19 de julho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03062",
+   "short": "Lei 3062/2023",
+   "title": "Lei nº 3.062, de 19 de julho de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25558",
+   "first_law": "lei-2023-03062",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-01",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25558/lei__n_3.062_de_19_de_julho_de_2023.pdf",
+     "sha256": "973015e7bbbbc9d1ea0a0e503f5fcb60386034e58cf1d1e3352b7943a1a4403c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.062 DE 19 DE JULHO DE 2023 \"Autoriza os profissionais de saúde inserirem orientações que resultem na melhoria da qualidade de vida dos pacientes nos receituários médicos utilizados nas Unidades das Redes Pública e Privada de Saúde.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os profissionais das Unidades das Redes Pública e Privada de Saúde, localizadas no Município de Porto Velho, ficam autorizados a inserir no verso de seus receituários médicos orientações que resultem/contribuam na melhoria da qualidade de vida dos pacientes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A escolha das orientações de que trata esta Lei ficará a critério da Unidade de Saúde.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo fica autorizado por meio desta Lei, a regulamentar a presente norma no que lhe couber.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 19 de julho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.062, de 19 de julho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-00944",
+   "short": "LC 944/2023",
+   "title": "Lei Complementar nº 944, de 18 de julho de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25555",
+   "first_law": "lc-2023-00944",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-01",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25555/lei_complementar_n_944_de_19_de_julho_de_2023.pdf",
+     "sha256": "56da66a62f984fa6b6c7a0c504c695d2e996f0ae71cfe6105494c3ef8b94f16d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 944 DE 19 DE JULHO DE 2023 \"Suprime e acrescenta dispositivos na Lei 2.474, de 21 de dezembro de 2017, que dispõe sobre o parcelamento de débitos vencidos relativos a créditos tributários, não tributários e acrescenta as disposições de parcelamento do Imposto sobre Transmissão de Bens Imóveis (ITBI).\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica suprimido o inciso II, do § 1º, do Art. 3º, da Lei 2.474, de 21 de dezembro de 2017, que dispõe sobre o parcelamento de débitos vencidos relativos a créditos tributários e não tributários, e dá outras providências.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ficam acrescidos na Lei 2.474, de 21 de dezembro de 2017, os artigos \"3º-A, 3º-B, 3º-C, 3º-D, 3º-E, 3º-F\", com as seguintes redações:\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º-A O imposto sobre a Transmissão de Bens Imóveis por Ato Oneroso \"Inter Vivos\" - ITBI poderá ser parcelado em até 06 (seis) parcelas mensais e sucessivas, a serem definidas pelo Poder Executivo Municipal.\n§ 1º O parcelamento de que trata o caput deste artigo poderá ser solicitado pelo proprietário do imóvel ou por terceiro interessado com procuração simples.\n§ 2º As escrituras públicas de compra e venda já existentes até a data da publicação da presente Lei não terão o direito ao parcelamento do ITBI.\nArt. 3º-B O parcelamento do ITBI será concedido durante a lavratura do instrumento que servirá de base à transmissão do bem imóvel e somente alcança os imóveis que não possuam débitos de qualquer natureza com o município.\n§ 1º A primeira parcela do parcelamento do imposto de que trata o Art. 1º desta Lei Complementar, deverá ser paga no ato do parcelamento.\n§ 2º Em se tratando de documentos expedidos pelo Poder Judiciário autorizando a transferência, o contribuinte terá o prazo de até 10 (dez) dias úteis, contados da publicação dos atos para solicitar o parcelamento do ITBI.\nArt. 3º-C Somente após a quitação integral do parcelamento será autorizado o registro do instrumento que servir de base para a transmissão do bem imóvel.\nParágrafo único. O cartório de notas ficará responsável em notificar o município do andamento processual da lavratura da escritura do bem imóvel.\nArt. 3º-D O lançamento do parcelamento do ITBI deverá ocorrer isoladamente, não sendo permitido fazê-lo em conjunto com qualquer outro crédito de natureza tributária ou não tributária, inscrito ou não em dívida ativa.\nArt. 3º-E O valor correspondente ao ITBI já parcelado, não poderá ser reparcelado ou repactuado em nova condição de pagamento.\nArt. 3º-F O imóvel que possua em sua inscrição municipal, lançamento do ITBI, com parcelas vincendas e/ou vencidas, ficará impedido de nova transmissão, independente que desta venha a provir imunidade, isenções, tributações de impostos distintos, incidência ou não do ITBI.\nArt. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revogam-se as disposições em contrário.\nCâmara Municipal de Porto Velho, 19 de julho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 944, de 18 de julho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03053",
+   "short": "Lei 3053/2023",
+   "title": "Lei nº 3.053, de 27 de junho de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25472",
+   "first_law": "lei-2023-03053",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-07-04",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25472/lei_3.053.pdf",
+     "sha256": "27aa7c252880b62a883f4538c479910256dadff55c02d7da6da336b19a495206",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.053 DE 27 DE JUNHO DE 2023 \"Torna obrigatório o desenvolvimento do \"Programa Saúde Bucal nas Escolas\" de ações afirmativas, propaganda, capacitação e incentivo financeiro para distribuição de kits para higiene bucal nas escolas e creches da rede pública de ensino do Município de Porto Velho\".\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nL E I :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o \"Programa Saúde Bucal nas Escolas\", mediante implementação de ações afirmativas, de propaganda, de capacitação profissional e no incentivo financeiro para distribuição trimestral de kits para higiene bucal nas escolas e creches da rede pública de ensino.\n§ 1º O programa consiste na implementação de campanhas de conscientização, mutirões de capacitação, e a distribuição trimestral de kits de higiene bucal para os profissionais e alunos da rede pública de ensino.\n§ 2º As medidas do \"Programa Saúde Bucal nas Escolas\" serão implementadas pelo Executivo Municipal através das Secretarias da Saúde e Educação.\n§ 3º O Executivo Municipal poderá, alternativamente, estabelecer parcerias com instituições públicas de assistência social, Organizações Não Governamentais - ONGs, Associações Sem Fins Lucrativos, organizações da iniciativa privada e outras entidades da sociedade civil com o intuito de efetivar as ações do \"Programa Saúde Bucal nas Escolas\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O \"kit de higiene bucal\" integrará o material escolar básico, a ser utilizado por todos os alunos da rede pública de ensino, adequando-o à faixa etária e a fase do processo educacional no qual estejam inseridos, de acordo com ato conjunto expedido pelos Ministérios da Saúde e Educação.\n§ 1º Para recebimento do incentivo financeiro, a entidade de ensino deverá realizar cadastro seguindo critérios pré-estabelecidos por ato conjunto expedido pelas Secretarias de Saúde e Educação.\n§ 2º Para recebimento do material, os alunos deverão estar regularmente matriculados em unidades públicas de ensino.\n§ 3º A disponibilização trimestral do \"kit de higiene bucal\" estará condicionada a verificação do cumprimento do disposto no artigo 2º desta Lei e a verificação da assiduidade do aluno.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A composição do \"kit para higiene bucal\" será estabelecida por ato conjunto expedido pelas Secretarias da Saúde e Educação e deverá conter, no mínimo, escovas de dentes, fio dental, cremes dentais, sem prejuízo da inclusão de outros elementos descritos no ato a ser exarado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Incumbirá à instituição pública de ensino, através de seus gestores, professores, estagiários ou funcionários a obrigação de fazer com que todos os seus alunos realizem a utilização correta dos itens de higiene durante o horário escolar.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Incumbirá às Secretarias de Saúde e Educação estabelecerem calendário de conscientização e capacitação dos profissionais de saúde da rede pública acerca da necessidade e dos benefícios da higiene bucal.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As despesas decorrentes da execução desta Lei ocorrerão à conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 27 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.053, de 27 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03052",
+   "short": "Lei 3052/2023",
+   "title": "Lei nº 3.052, de 27 de junho de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25471",
+   "first_law": "lei-2023-03052",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-07-04",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25471/lei_3.052.pdf",
+     "sha256": "6f05c5cf41f0d7a07a0733a0aff40979fba718813b13f0b4e017798f32efc29b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.052 DE 27 DE JUNHO DE 2023 \"Denominar a Estação Ferroviária da Estrada de Ferro Madeira Mamoré, como ESTAÇÃO FERROVIÁRIA JOSÉ BISPO DE MORAIS e dá outras providências\".\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nL E I :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica denominado como ESTAÇÃO FERROVIÁRIA JOSÉ BISPO DE MORAIS, a estação do Complexo da Estrada de Ferro Madeira Mamoré.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 27 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.052, de 27 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
