@@ -1,0 +1,1308 @@
+{
+ "country": {
+  "code": "BR-RO-PORTO-VELHO",
+  "name": "Porto Velho",
+  "slug": "brazil-porto-velho-city",
+  "lang": "pt",
+  "tz": "America/Porto_Velho",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Porto Velho (SAPL)",
+   "email": "sapl@portovelho.ro.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Porto Velho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.portovelho.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Porto Velho, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Porto Velho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.portovelho.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "18 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-03120": {
+   "label": "Lei nº 3.120, de 5 de dezembro de 2023",
+   "title": "Dispõe sobre o Serviço de Inspeção Municipal de Produtos de Origem Animal no Município de Porto Velho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-12-05",
+   "published": "2023-12-06",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25986",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-00964": {
+   "label": "Lei Complementar nº 964, de 5 de dezembro de 2023",
+   "title": "Dispõe sobre a concessão de benefícios fiscais às habitações de Empreendimentos Habitacionais de Interesse Social (EHIS) e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-12-05",
+   "published": "2023-12-06",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25989",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03116": {
+   "label": "Lei nº 3.116, de 23 de novembro de 2023",
+   "title": "\"Dispõe sobre a proibição de manter animais acorrentados ininterruptamente no âmbito do Município de Porto Velho, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2023-11-23",
+   "published": "2023-11-27",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25975",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-00963": {
+   "label": "Lei Complementar nº 963, de 23 de novembro de 2023",
+   "title": "\"Altera e acrescenta dispositivos à Lei Complementar nº 258, de 06 de setembro de 2006, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2023-11-23",
+   "published": "2023-11-29",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25985",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03115": {
+   "label": "Lei nº 3.115, de 16 de novembro de 2023",
+   "title": "\"Desobriga profissionais responsáveis por entrega a domicílio de adentrar os espaços de acesso restrito de condomínios domiciliares verticais e horizontais\".",
+   "kind": "law",
+   "enacted": "2023-11-16",
+   "published": "2023-11-27",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25974",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03114": {
+   "label": "Lei nº 3.114, de 14 de novembro de 2023",
+   "title": "Autoriza que o Hospital Maternidade Municipal de Porto Velho (RO) ofereça treinamento e orientações sobre a \"Manobra de Heimlich\", aos pais e responsáveis de recém-nascidos para o Socorro em caso de engasgamento, aspiração de corpo estranho e prevenção de morte súbita.",
+   "kind": "law",
+   "enacted": "2023-11-14",
+   "published": "2023-11-17",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25973",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03110": {
+   "label": "Lei nº 3.110, de 26 de outubro de 2023",
+   "title": "\"Declara Patrimônio Cultural Imaterial do Município de Porto Velho o Veículo Fusca.\"",
+   "kind": "law",
+   "enacted": "2023-10-26",
+   "published": "2023-11-01",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25970",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03109": {
+   "label": "Lei nº 3.109, de 26 de outubro de 2023",
+   "title": "Dispõe sobre o reconhecimento da expressão \"VIRA-LATA CARAMELO\" como manifestação cultural imaterial do Município de Porto Velho.",
+   "kind": "law",
+   "enacted": "2023-10-26",
+   "published": "2023-11-01",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25969",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03102": {
+   "label": "Lei nº 3.102, de 17 de outubro de 2023",
+   "title": "\"Autoriza o Poder Executivo a implantar a telessaúde na rede municipal do município de Porto Velho/RO e da outras providencias.\"",
+   "kind": "law",
+   "enacted": "2023-10-17",
+   "published": "2023-10-26",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25880",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-00955": {
+   "label": "Lei Complementar nº 955, de 11 de outubro de 2023",
+   "title": "\"Dispõe sobre a alteração da Lei Complementar n. 258, de 06 de setembro de 2006\".",
+   "kind": "law",
+   "enacted": "2023-10-11",
+   "published": "2023-10-13",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25877",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03100": {
+   "label": "Lei nº 3.100, de 28 de setembro de 2023",
+   "title": "\"Cria Auxílio a ser pago a crianças e adolescentes em situação de orfandade decorrente de feminicídio e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2023-09-28",
+   "published": "2023-10-04",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25812",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03099": {
+   "label": "Lei nº 3.099, de 28 de setembro de 2023",
+   "title": "Dispõe sobre a Denominação \"Professor Amizael Gomes da Silva\", ao viaduto localizado na bifurcação da BR-364 com BR-319, em perímetro administrativo do município de Porto Velho.",
+   "kind": "law",
+   "enacted": "2023-09-28",
+   "published": "2023-10-04",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25811",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03098": {
+   "label": "Lei nº 3.098, de 28 de setembro de 2023",
+   "title": "Determina a substituição dos sinais sonoros nos estabelecimentos de ensino público privado, em atenção aos alunos com transtorno do espectro autista.",
+   "kind": "law",
+   "enacted": "2023-09-28",
+   "published": "2023-10-04",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25810",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03097": {
+   "label": "Lei nº 3.097, de 28 de setembro de 2023",
+   "title": "Fica autorizada a ozonioterapia dentre os tratamento oferecidos pelas unidades de saúde do SUS no Município de Porto Velho e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-09-28",
+   "published": "2023-10-04",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25809",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03093": {
+   "label": "Lei nº 3.093, de 19 de setembro de 2023",
+   "title": "Assegura às mães, aos pais ou responsáveis o direito de frequentar a escola ou a universidade com seus filhos de até 12 anos incompletos",
+   "kind": "law",
+   "enacted": "2023-09-19",
+   "published": "2023-09-26",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25806",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03092": {
+   "label": "Lei nº 3.092, de 19 de setembro de 2023",
+   "title": "\"Autoriza os Poderes Executivo, Legislativo e demais órgãos e entidades do Município de Porto Velho a priorizar o pagamento de benefícios, auxílios, verbas indenizatórias, rescisórias e quaisquer pecúnias as mulheres vítimas de violência doméstica.\"",
+   "kind": "law",
+   "enacted": "2023-09-19",
+   "published": "2023-09-26",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25805",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03091": {
+   "label": "Lei nº 3.091, de 19 de setembro de 2023",
+   "title": "Dispõe sobre a obrigatoriedade de instalação de banheiros químicos, de uso gratuito, junto de todas as bancas examinadoras da pratica de direção veicular do Município de Porto Velho, em dias de prova, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-09-19",
+   "published": "2023-09-26",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25804",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-00953": {
+   "label": "Lei Complementar nº 953, de 14 de setembro de 2023",
+   "title": "Reestrutura o Conselho Municipal de Desenvolvimento Rural - CMDR, criado pelo artigo 233, VII, da Lei Orgânica do Município de Porto Velho",
+   "kind": "law",
+   "enacted": "2023-09-14",
+   "published": "2023-09-15",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25718",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-03120",
+   "short": "Lei 3120/2023",
+   "title": "Lei nº 3.120, de 5 de dezembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25986",
+   "first_law": "lei-2023-03120",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-06",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25986/lei_no_3.120_de_05.12.2023san_o_aoexpressapl4591.pdf",
+     "sha256": "ab44e9fc64e977ed33903a64661027e14a6bcf4c5a3f67e11c944e76d9a7cda1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.120 , DE 05 DE DEZEMBRO DE 2023.\nDispõe sobre o Serviço de Inspeção Municipal de Produtos de Origem Animal no Município de Porto Velho, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO, usando da atribuição que lhe são conferidas no inciso IV do Art. 87 da Lei Orgânica do Município de Porto Velho.\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS DISPOSIÇÕES GERAIS\nArt. 1º Fica implantado o Serviço de Inspeção Municipal de Produtos de Origem Animal de Porto Velho - SIM - PORTO VELHO, unidade vinculada à Secretaria Municipal de Agricultura e Abastecimento - SEMAGRIC, com fundamento no Art. 23, inciso II, combinado com o Art. 24, incisos V, VIII e XII da Constituição Federal, e em consonância com o disposto nas Leis Federais nº 1.283, de 18 de dezembro de 1950 e nº 7.889, de 23 de novembro de 1989 e do Sistema Unificado de Atenção à Sanidade Agropecuária - SUASA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Compete ao SIM - PORTO VELHO a responsabilidade pela inspeção higiênico-sanitária e tecnológica dos produtos de origem animal em todo o território municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º É estabelecida a obrigatoriedade da prévia fiscalização, sob os pontos de vista industrial e sanitário, de todos os produtos de origem animal, comestíveis e não comestíveis, sejam ou não adicionados de produtos vegetais, preparados, transformados, manipulados, recebidos, acondicionados, depositados e em trânsito no município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Município de Porto Velho, para facilitar o desenvolvimento das atividades executadas pelo Serviço de Inspeção Municipal - SIM, poderá:\nI - estabelecer parcerias e cooperação técnica com outros municípios, Estados, União e demais organismos, nacionais e internacionais;\nII - participar de consórcio público intermunicipal, o que permitirá a comercialização dos produtos inspecionados em toda área territorial dos municípios integrantes do Consórcio, conforme previsto em legislação pertinente;\nIII - solicitar adesão ao Sistema Brasileiro de Inspeção de Produtos de Origem Animal - SISBI, e do Sistema Unificado de Atenção à Sanidade Agropecuária - SUASA, o que permitirá que os produtos inspecionados pelo SIM - PORTO VELHO sejam comercializados em todo o território nacional, de acordo com a legislação vigente.\n§ 1º O Município poderá transferir a consórcio público a gestão, execução, coordenação e normatização do Serviço de Inspeção Municipal.\n§ 2º Na hipótese de gestão associada, o Município poderá ceder, com ou sem ônus, servidores ao consórcio.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Sujeitam-se à inspeção, reinspeção e fiscalização prevista nesta Lei:\nI - os animais destinados ao abate, seus produtos e subprodutos e matérias primas;\nII - o pescado e seus derivados;\nIII - o leite e seus derivados;\nIV - o ovo e seus derivados;\nV - os produtos das abelhas e seus derivados.\n§ 1º A inspeção e a fiscalização previstas no caput deste artigo são aplicáveis aos produtos comestíveis e não comestíveis, adicionados ou não de produtos vegetais.\n§ 2º Excluem-se das disposições do § 1º deste artigo os produtos que tenham finalidade medicamentosa ou terapêutica e as preparações opoterápicas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A fiscalização, de que trata esta lei, far-se-á:\nI - nas propriedades rurais fornecedoras de matérias-primas destinadas à manipulação ou ao processamento de produtos de origem animal;\nII - nos estabelecimentos que recebam as diferentes espécies de animais previstos na legislação para abate ou industrialização;\nIII - nos estabelecimentos que recebam o pescado e seus derivados para manipulação, distribuição ou industrialização;\nIV - nos estabelecimentos que produzam e recebam ovos e seus derivados para distribuição ou industrialização;\nV - nos estabelecimentos que recebam o leite e seus derivados para beneficiamento ou industrialização;\nVI - nos estabelecimentos que extraiam ou recebam produtos de abelhas e seus derivados para beneficiamento ou industrialização;\nVII - nos estabelecimentos que recebam, manipulem, armazenem, conservem, acondicionem ou expeçam matérias-primas e produtos de origem animal comestíveis e não comestíveis, procedentes de estabelecimentos registrados.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º É expressamente proibida, em todo o território municipal, para os fins desta Lei, a duplicidade de fiscalização industrial e sanitária em qualquer estabelecimento industrial ou entreposto de produtos de origem animal.\nParágrafo único. A fiscalização e a inspeção de alimentos disponibilizados para comercialização continuarão sendo efetuadas pelo serviço de Vigilância Sanitária do Município, órgão vinculado à Secretaria Municipal de Saúde - SEMUSA, em consonância com a legislação em vigor.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O exercício das funções de inspeção sanitária e industrial é de responsabilidade exclusiva do profissional médico veterinário, conforme determina a Lei Federal n° 5.517, de 23 de outubro de 1968.\n§ 1º O SIM - PORTO VELHO deverá ser coordenado por médico veterinário servidor ou empregado público.\n§ 2º O médico veterinário terá equipe de profissionais que lhe auxilie na realização das inspeções.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º É obrigatória a inspeção sanitária e industrial, em caráter permanente, nos estabelecimentos de abate de animais, a fim de acompanhar a inspeção ante mortem, post mortem e os procedimentos e critérios sanitários estabelecidos em normas complementares municipais.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. A inspeção e a fiscalização nos demais estabelecimentos de produtos de origem animal, não citados no Art. 9º desta Lei, se darão em caráter periódico, devendo esses atender aos procedimentos e critérios sanitários estabelecidos nesta Lei e em seu regulamento.\nParágrafo único. A frequência das fiscalizações e inspeções periódicas será estabelecida em normas complementares expedidas pela autoridade competente do SIM - PORTO VELHO, considerando o risco sanitário dos diferentes tipos de produtos, processos produtivos e escalas de produção.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. A regulamentação desta Lei abrangerá:\nI - a classificação dos estabelecimentos;\nII - as condições e exigências para registro, como também para as respectivas transferências de propriedade;\nIII - a higiene dos estabelecimentos;\nIV - as obrigações dos proprietários, responsáveis ou seus prepostos;\nV - a inspeção ante e post mortem dos animais destinados ao abate;\nVI - a inspeção e reinspeção de todos os produtos, subprodutos e matérias primas de origem animal durante as diferentes fases da industrialização e transporte;\nVII - o registro de produtos e derivados, de acordo com os tipos e os padrões fixados em legislação específica ou em fórmulas registradas;\nVIII - a verificação da rotulagem e dos processos tecnológicos dos produtos de origem animal quanto ao atendimento da legislação específica;\nIX - as penalidades a serem aplicadas por infrações cometidas;\nX - as análises laboratoriais fiscais que se fizerem necessárias à verificação da conformidade dos processos produtivos ou dos produtos de origem animal registrados no Serviço de Inspeção Municipal;\nXI - os meios de transporte de animais vivos e produtos derivados e suas matérias-primas destinados à alimentação humana;\nXII - o bem-estar dos animais destinados ao abate;\nXIII - quaisquer outros detalhes que se tornarem necessários para maior eficiência dos trabalhos de fiscalização sanitária.\nParágrafo único. O SIM - PORTO VELHO, para fins de classificação de risco de que trata a Lei Federal n° 13.874, de 20 de setembro de 2019 e suas regulamentações, e quaisquer outras classificações, utilizará o código da atividade constante na Classificação Nacional de Atividades Econômicas - CNAE.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "## CAPÍTULO II DO TRATAMENTO DIFERENCIADO\nArt. 12. O SIM - PORTO VELHO respeitará as especificidades dos diferentes tipos de produtos e das diferentes escalas de produção, provenientes da agricultura familiar, da agroindústria de pequeno porte e da produção artesanal, desde que atendidos os princípios básicos de higiene, a garantia da inocuidade dos produtos, não resultem em fraude ou engano ao consumidor e atendam as normas específicas vigentes.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Os agricultores familiares, identificados pela Declaração de Aptidão ao Programa Nacional de Fortalecimento da Agricultura Familiar - DAP, os estabelecimentos agroindustriais de pequeno porte, as pequenas e microempresas e o Microempreendedor Individual - MEI, amparados pelo Art. 143-A do Decreto Federal nº 5.741, de 30 de março de 2006, pela Lei Complementar Federal n° 123, de 14 de dezembro de 2006, pela Lei Federal n° 13.874, de 20 de setembro de 2019 e nas Resoluções do CGSIM, terão normas específicas relativas ao registro, inspeção e fiscalização dos estabelecimentos e seus produtos estabelecidas nesta Lei e em seu regulamento.\n§ 1º A fiscalização deverá ser, prioritariamente, orientadora quando a atividade ou situação, por sua natureza, comportar grau de risco compatível com esse procedimento.\n§ 2º Será observado o critério de dupla visita para lavratura de autos de infração, em conformidade com a Lei Complementar Federal nº 123, de 2006, salvo quando se tratar de reincidência, fraude, resistência ou embaraço à fiscalização.\n§ 3º A inobservância do critério de dupla visita implica nulidade do auto de infração lavrado sem cumprimento ao disposto neste artigo, independentemente da natureza principal ou acessória da obrigação.\n§ 4º O disposto no § 3º deste artigo não se aplica ao processo administrativo fiscal relativo a tributos.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. O registro, a classificação, o controle, a inspeção e a fiscalização sanitária de estabelecimentos que elaborem produtos alimentícios produzidos de forma artesanal, definidos conforme a Lei Federal nº 13.680, de 14 de junho de 2018, serão executados em conformidade com as normas federais, estaduais e municipais estabelecidas em seus regulamentos.\nParágrafo único. A inspeção e a fiscalização da elaboração dos produtos artesanais com o selo ARTE deverão ter natureza prioritariamente orientadora.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. A venda direta de produtos em pequenas quantidades, de acordo com o Decreto Federal nº 5.741, de 2006, seguirá o disposto na legislação complementar de âmbito federal.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "## CAPÍTULO III DO REGISTRO DOS ESTABELECIMENTOS\nArt. 16. Nenhum estabelecimento industrial de produtos de origem animal poderá funcionar no Município de Porto Velho, sem que esteja previamente registrado no órgão competente para a fiscalização da sua atividade.\nParágrafo único. Os requisitos para obtenção do registro no SIM - PORTO VELHO, objeto da presente Lei, serão regulamentados por decreto e normas complementares.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Atendidas as exigências estabelecidas nesta Lei, no decreto regulamentador e nas normas complementares, o responsável pelo SIM - PORTO VELHO emitirá o título de registro, que poderá ter formato digital, no qual constará:\nI - o número do registro;\nII - o nome empresarial;\nIII - classificação do estabelecimento;\nIV - a localização do estabelecimento.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. O título de registro emitido pelo responsável pelo SIM - PORTO VELHO é documento hábil para autorizar o funcionamento dos estabelecimentos.\nParágrafo único. Quando se tratar de estabelecimentos sob inspeção em caráter permanente, nos termos do Art. 9º desta Lei, além do título de registro, o início das atividades industriais estará condicionado à designação, pelo responsável pelo SIM - PORTO VELHO de equipe de servidores para as atividades de inspeção.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS RESPONSABILIDADES, INFRAÇÕES, PENALIDADES, PROCESSO ADMINISTRATIVO E FISCALIZAÇÃO\nArt. 19. As regras estabelecidas nesta Lei e em sua regulamentação têm por objetivo garantir a proteção da saúde da população, a identidade, qualidade e segurança higiênico-sanitária dos produtos de origem animal destinados aos consumidores.\nParágrafo único. Os produtores rurais, industriais, distribuidores, cooperativas e associações industriais e agroindustriais, e quaisquer outros operadores do agronegócio são responsáveis pela garantia da inocuidade e qualidade dos produtos de origem animal.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. Ao infrator das disposições desta Lei serão aplicadas, isolada ou cumulativamente, sem prejuízo das sanções de natureza civil e penal cabíveis, as seguintes penalidades e medidas administrativas:\nI - advertência, quando o infrator for primário e não se verificar circunstância agravante na forma estabelecida em Regulamento;\nII - multa, nos casos não compreendidos no inciso I, no valor de R$ 1.000,00 (mil reais) a R$ 25.000,00 (vinte e cinco mil reais), observadas as seguintes gradações:\na) para infrações leves, multa de um a quinze por cento do valor máximo;\nb) para infrações moderadas, multa de quinze a quarenta por cento do valor máximo;\nc) para infrações graves, multa de quarenta a oitenta por cento do valor máximo;\nd) para infrações gravíssimas, multa de oitenta a cem por cento do valor máximo.\nIII - apreensão da matéria-prima, produto, subproduto e derivados de origem animal, quando houver indícios de que não apresentam condições higiênico-sanitárias adequadas ao fim a que se destinam ou forem adulteradas;\nIV - condenação e inutilização da matéria-prima ou do produto, do subproduto ou do derivado de produto de origem animal, quando não apresentarem condições higiênico-sanitárias adequadas ao fim a que se destinam ou forem adulteradas;\nV - suspensão da atividade que cause risco ou ameaça à saúde, constatação de fraude ou no caso de embaraço à ação fiscalizadora;\nVI - interdição total ou parcial do estabelecimento, quando a infração consistir na adulteração ou falsificação habitual do produto, ou se verificar, mediante inspeção técnica realizada pela autoridade competente, a inexistência de condições higiênico-sanitárias adequadas;\nVII - cassação de registro ou de relacionamento do estabelecimento.\n§ 1º O não recolhimento da multa, no prazo legal, implicará sua inscrição na dívida ativa municipal, sujeitando o infrator à cobrança judicial, nos termos da legislação pertinente.\n§ 2º Para efeito da fixação dos valores das multas que trata o inciso II do caput deste artigo, levar-se-á em conta a gravidade do fato, os antecedentes do infrator, as consequências para a saúde pública e os interesses do consumidor e as circunstâncias atenuantes e agravantes, na forma estabelecida em regulamento.\n§ 3º A interdição e a suspensão poderão ser revogadas após o atendimento das exigências que motivaram a sanção.\n§ 4º Se a interdição ultrapassar doze meses será cancelado o registro do estabelecimento ou do produto junto ao órgão de inspeção e fiscalização de produtos de origem animal.\n§ 5º Ocorrendo a apreensão mencionada no inciso III do caput deste artigo, o proprietário ou responsável pelos produtos será o fiel depositário do produto, cabendo-lhe a obrigação de zelar pela conservação adequada do material apreendido.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. As despesas decorrentes da apreensão, da interdição e da inutilização de produtos e subprodutos agropecuários ou agroindustriais serão custeadas pelo proprietário.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. Os produtos apreendidos durante as atividades de inspeção e fiscalização nos estabelecimentos registrados, unicamente em decorrência de fraude econômica ou com irregularidades na rotulagem, poderão ser objeto de doação destinados, prioritariamente, aos programas de segurança alimentar e combate à fome, a critério da autoridade competente.\nParágrafo único. Não serão objeto de doações os produtos apreendidos sem registro no SIM - PORTO VELHO.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. As infrações administrativas serão apuradas em processo administrativo próprio, assegurado o direito à ampla defesa e ao contraditório, observadas as disposições desta Lei e de seu regulamento.\nParágrafo único. O regulamento desta Lei definirá o processo administrativo de que trata o caput deste artigo, inclusive os prazos de defesa e recursos, indicando ainda os casos que exijam ação ou omissão imediata do infrator.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. São autoridades competentes para lavrar auto de infração os servidores designados para as atividades de inspeção e fiscalização de produtos de origem animal.\n§ 1º O auto de infração conterá os seguintes elementos:\nI - o nome e a qualificação do autuado;\nII - o local, a data e a hora da sua lavratura;\nIII - a descrição do fato;\nIV - o dispositivo legal ou regulamentar infringido;\nV - o prazo de defesa;\nVI - a assinatura e a identificação do médico veterinário do SIM;\nVII - a assinatura do autuado ou, em caso de recusa ou impossibilidade, o fato deve ser consignado no próprio auto de infração.\n§ 2º O auto de infração não poderá conter emendas, rasuras ou omissões, sob pena de nulidade, sem prejuízo do disposto no § 3º deste artigo.\n§ 3º As omissões ou incorreções do auto de infração não acarretarão nulidade, quando do processo constarem elementos suficientes para determinação a infração.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. Os servidores designados para as atividades de inspeção e fiscalização ou autoridades do SIM - PORTO VELHO disporão de livre acesso aos estabelecimentos sujeitos à inspeção e fiscalização de produtos de origem animal e, sempre que julgarem necessário, poderão requisitar o auxílio de autoridade policial nos casos de risco à sua integridade física ou de impedimento à execução das suas atividades.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. O SIM - PORTO VELHO, no exercício de suas atividades, deve notificar o Serviço de Vigilância Sanitária local, sobre as enfermidades passíveis de aplicação de medidas sanitárias.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "## CAPÍTULO V DAS TAXAS\nArt. 27. As taxas pelo serviço de inspeção municipal de produtos de origem animal serão instituídas, posteriormente, em lei específica.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DO SISTEMA DE INFORMAÇÕES\nArt. 28. Será criado um sistema único de informações sobre todo o trabalho e procedimentos de inspeção e de fiscalização sanitária, gerando registros auditáveis.\n§ 1º É de responsabilidade do SIM - PORTO VELHO, vinculado à Secretaria Municipal de Agricultura e Abastecimento - SEMAGRIC, a manutenção e a alimentação do sistema de informações no que compete aos registros de estabelecimentos, produtos e procedimentos de inspeção e fiscalização de produtos de origem animal.\n§ 2º É obrigação dos estabelecimentos informarem ao SIM - PORTO VELHO qualquer alteração referente a dados cadastrais, estrutura física, processo de produção e produtos, bem como a alimentação do sistema de informações no que compete à produção dos produtos registrados.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS\nArt. 29. Os recursos financeiros arrecadados em decorrência da cobrança de taxas e multas, no âmbito do interesse do SIM - PORTO VELHO:\nI - devem ser depositados em conta específica;\nII - devem ser aplicados exclusivamente na melhoria, modernização, expansão, realização dos serviços de inspeção e fiscalização e de outras atividades do Serviço;\nIII - na hipótese de gestão associada, os valores do inciso I deste artigo podem ser utilizados para pagamento da referida atividade prevista no contrato de programa do consórcio público.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. Aos estabelecimentos em atividade, abrangidos por esta Lei, será concedido o prazo de doze meses, para cumprirem as exigências estabelecidas nesta, contados da data de sua publicação.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. As despesas decorrentes da execução desta Lei, correrão por conta de dotações orçamentárias próprias da Secretaria Municipal de Agricultura e Abastecimento - SEMAGRIC, de acordo com o objeto da despesa.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. Fica o Chefe do Poder Executivo autorizado a atualizar, anualmente, os valores das multas previstas no inciso II, do Art. 20 desta Lei, respectivamente, até o limite da variação do Índice de Preços ao Consumidor Amplo - IPCA, apurado pelo Instituto Brasileiro de Geografia e Estatística - IBGE.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. Os casos omissos ou as dúvidas que forem suscitadas na execução da presente Lei serão resolvidos pela Coordenação do SIM - PORTO VELHO.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34. O SIM - PORTO VELHO fica declarado como serviço de saúde pública de natureza essencial.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35. O Poder Executivo Municipal terá o prazo de 90 (noventa) dias para regulamentar a presente Lei Complementar a partir da data de sua publicação.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "Art. 36. Enquanto não forem editadas as normas regulamentadoras desta Lei, a legislação federal pertinente será utilizada como parâmetro para a inspeção e fiscalização.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37. Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "Art. 38. Revoga-se a Lei nº 1.449, de 28 de dezembro de 2001.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.120, de 5 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-00964",
+   "short": "LC 964/2023",
+   "title": "Lei Complementar nº 964, de 5 de dezembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25989",
+   "first_law": "lc-2023-00964",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-06",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25989/lei_comp._no_964_de_05.12.2023.pdf",
+     "sha256": "62141fcbdb7dd022bcf7ebd2ab6064504a5f2b1436af05adb022a253eddac5af",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 964, DE 05 DE DEZEMBRO DE 2023.\nDispõe sobre a concessão de benefícios fiscais às habitações de Empreendimentos Habitacionais de Interesse Social (EHIS) e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO, usando da atribuição que lhe é conferida no inciso IV do artigo 87 da Lei Orgânica do Município de Porto Velho, FAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Para a construção de unidades habitacionais multifamiliares, com o fim de atender famílias inscritas no Programa de Empreendimentos Habitacionais de Interesse Social (EHIS), o Município de Porto Velho concede os seguintes benefícios:\nI - Isenção integral à família beneficiária do programa:\na) do Imposto Sobre Transmissão \"inter-vivos\" a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos as suas aquisições (ITBI), incidentes sobre as transmissões de bens imóveis, quando da realização da transferência ao primeiro beneficiário;\nb) da Receita de Serviços Administrativos de Averbação incidente sobre a transmissão.\nII - Isenção integral ao construtor da EHIS do Imposto Sobre Serviços de Qualquer Natureza (ISSQN) para as prestações de serviços de construção das unidades habitacionais multifamiliares dos imóveis vinculados ao Programa de Empreendimentos Habitacionais de Interesse Social no Município de Porto Velho;\nIII - Isenção integral ao imóvel adquirido para construção de um EHIS:\na) do Imposto Predial e Territorial Urbano (IPTU) para os imóveis vinculados ao Programa de Empreendimentos Habitacionais de Interesse Social do Município de Porto Velho, exclusivamente, no período compreendido entre a expedição do Alvará de Construção e a entrega definitiva da unidade habitacional ao beneficiário final;\nb) das Taxas de Licença para Execução de Obras e de expedição de \"Habitese\".\nParágrafo único. Àqueles que desejarem usufruir os benefícios fiscais previstos nesta Lei Complementar, deverão ser enquadrados como Empreendimentos Habitacionais de Interesse Social (EHIS) nos termos da Lei nº 1.828, de 15 de julho de 2009.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo Municipal regulamentará a presente Lei Complementar para o seu fiel cumprimento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revogam-se as Leis Complementares nº 359, de 15 de julho de 2009\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 964, de 5 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03116",
+   "short": "Lei 3116/2023",
+   "title": "Lei nº 3.116, de 23 de novembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25975",
+   "first_law": "lei-2023-03116",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25975/lei_3.116_-2023.pdf",
+     "sha256": "bb65a7fb5b016d0988d285c7ec490d2c52cd23429c3af4af1e2d35b88e24d45c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.116 DE 23 DE NOVEMBRO DE 2023 \"Dispõe sobre a proibição de manter animais acorrentados ininterruptamente no âmbito do Município de Porto Velho, e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica proibida manter animais, especialmente cães e gatos constantemente presos em correntes ou assemelhantes em imóveis comerciais e residenciais ou qualquer outro espaço no Município de Porto Velho que impeça sua livre mobilidade e sobrevivência.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O descumprimento do disposto nesta Lei sujeita o infrator, proprietário dos animais, às seguintes sanções:\nI - Em caso de estabelecimentos comerciais, multa no valor de 10 UPF (Unidade Padrão Fiscal);\nII - Em caso de pessoa natural, multa no valor de 05 UPF (Unidade Padrão Fiscal).\n§ 1º As multas previstas no caput serão aplicadas progressivamente, a cada nova ocorrência.\n§ 2º Não se incluem nas proibições previstas nesta Lei as hipóteses em que:\nI - Os animais estejam em circulação com tutor, quando, portanto corrente, guia ou similar;\nII - Os animais fiquem acorrentados pontualmente para limpeza de calçada ou outras atividades temporárias, pelo tempo necessário à execução do serviço ou atividade;\nIII - O proprietário do animal, especialmente tratando-se de cães, estiver em residência, e seja estritamente necessário, por motivos de segurança, manter o animal acorrentado, inclusive na salvaguarda de sua vida.\nParágrafo único. Poderá o agente público responsável, no ato de fiscalização, se não constatar maus tratos ou perigo iminente ao animal, permitir a permanência temporária do animal acorrentado, por período determinado para a realização do obra de canil, desde que seja breve, ou outras situações que justifiquem tal medida.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As sanções previstas nesta Lei não elidem a aplicação das penas previstas na Lei n. 9.0605, de 12 de fevereiro de 1998, alterada pela Lei n. 14.064, de 29 de setembro de 2020.\nParágrafo único. Na regulamentação da presente Lei, deverá constar:\nI - A SEMA (Secretaria Municipal de Desenvolvimento Sustentável), como o órgão responsável pela fiscalização e aplicação das sanções da presente Lei, assim como as propostas educativas para sensibilização da população a respeito do tema afeto a esta Lei;\nII - As formas e os prazos para interposição de recurso administrativo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 23 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.116, de 23 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-00963",
+   "short": "LC 963/2023",
+   "title": "Lei Complementar nº 963, de 23 de novembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25985",
+   "first_law": "lc-2023-00963",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-29",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25985/lei_comp._no_963-2023.pdf",
+     "sha256": "ee5580b17f415c60f4038fd8286a75b86ecfe6f5ebceed2192379ac029dfdd4b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 963 DE 23 DE NOVEMBRO DE 2023 \"Altera e acrescenta dispositivos à Lei Complementar nº 258, de 06 de setembro de 2006, e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI COMPLEMENTAR :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O artigo 38, da Lei Complementar nº 258, de 06 de setembro de 2006, passa a vigorar com a seguinte redação:\n\" Art. 38 Além do vencimento e das vantagens previstas nesta Lei, serão atribuídas aos servidores do quadro de provimento efetivo da Câmara Municipal de Porto Velho as seguintes gratificações:\nI - Gratificação Especial;\nII - Adicional pela prestação de atividades insalubres, perigosas ou danosas;\nIII - Gratificação por titulação em curso de pós-graduação \"lato sensu\", mestrado ou doutorado.\nParágrafo único. As gratificações previstas no caput substituem a vantagem pessoal instituída pela Lei Complementar Municipal 860, de 28 de julho de 2021, sendo vedado ao servidor percebê-las simultaneamente. \"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O artigo 39, da Lei Complementar nº 258, de 06 de setembro de 2006, passa a vigorar com a seguinte redação:\n\" Art. 39 A Gratificação Especial será devida ao servidor do quadro efetivo da Câmara Municipal de Porto Velho que tenha concluído nível superior, a título de incentivo no percentual de 25% (vinte e cinco por cento) incidente sobre o vencimento.\n§ 1º Somente fará jus à gratificação especial o servidor do quadro de provimento efetivo da Câmara Municipal de Porto Velho, que apresentar, no Departamento de Recursos Humanos, a comprovação de ter concluído o curso de nível superior, através do diploma ou certificado de conclusão do curso, devidamente reconhecido.\n...\n§ 3º Não será concedido nenhum incentivo a servidor, com efeito retroativo a qualquer data que anteceda a apresentação da documentação exigida ao Departamento de Recursos Humanos.\n§ 4º Submetendo-se o servidor a um novo concurso público de provas ou de provas e títulos, para os fins de mudança de cargo público, cessa a concessão da gratificação especial.\n§ 5º A gratificação por titulação em curso de pós-graduação \"lato sensu\", mestrado ou doutorado é devido aos servidores do quadro de provimento efetivo e observará os seguintes percentuais:\nI - Pós-graduação \"lato sensu\" com duração mínima de 360 (trezentos e sessenta) horas, em curso correspondente à área de atuação, 30% (trinta por cento) sobre o valor de seu vencimento;\nII - Mestrado em curso correspondente à área de atuação, 35% (trinta e cinco por cento) sobre o valor de seu vencimento;\nIII - Doutorado em curso correspondente à área de atuação, 40% (quarenta por cento) sobre o valor de seu vencimento.\n§ 6º A gratificação por titulação em curso de pós-graduação \"lato sensu\", mestrado ou doutorado, não é cumulativa.\n§ 7º É permitido ao servidor requerer a concessão das gratificações previstas nos incisos I e III, do art. 38, com base no mesmo certificado ou diploma de escolaridade que utilizou para comprovar o preenchimento dos requisitos legais quando vigorava o texto original da Lei Complementar Municipal 258, de 06 de setembro de 2006. \"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 23 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 963, de 23 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03115",
+   "short": "Lei 3115/2023",
+   "title": "Lei nº 3.115, de 16 de novembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25974",
+   "first_law": "lei-2023-03115",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25974/lei_3.115-2023.pdf",
+     "sha256": "f5b0222cc6b94d08b0b8c450047f5698fddb53048473d579e53164bc7cb5aa7f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.115 DE 16 DE NOVEMBRO DE 2023 \"Desobriga profissionais responsáveis por entrega a domicílio de adentrar os espaços de acesso restrito de condomínios domiciliares verticais e horizontais.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os profissionais responsáveis por entregas a domicílio, de qualquer gênero de produtos, ficam desobrigados a adentrar os espaços de acesso restrito de condomínios verticais e horizontais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O destinatário da entrega é o responsável por apresentar-se ou enviar outra pessoa presente na mesma unidade condominial à portaria, à cancela, à guarita ou a qualquer lugar indicado como entrada, a fim de receber o pedido ou a encomenda entregue.\nParágrafo único. O disposto no caput não se aplica quando o destinatário, bem como outras pessoas presentes na mesma unidade condominial, for pessoa com deficiência ou tiver a mobilidade sensivelmente reduzida em razão de lesão, fratura, enfermidade, gestação, idade, entre outras.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Em caso de descumprimento, por parte do destinatário, do disposto no caput do art. 2º, o profissional responsável pela entrega fica autorizado a não concluí-la e a retornar com o pedido ou a encomenda ao ponto de origem, sendo vedada a aplicação de sanção pecuniária ou avaliativa por parte do remetente, da plataforma digital de entregas ou de qualquer contratante.\nParágrafo único. Em caso de abordagem por parte do cliente que submeta o profissional de entrega a constrangimento, vexame ou humilhação, aquele poderá responder por seus atos nos termos da legislação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Em caso de descumprimento, por parte do profissional de entrega, do disposto no parágrafo único do art. 2º, o destinatário poderá acionar o remetente, a plataforma digital de entrega ou qualquer outro responsável pelo serviço de entrega, sem prejuízo do acionamento de órgãos de defesa do consumidor.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os condomínios conservam autonomia para permitir ou vedar o ingresso de profissionais de entrega em suas instalações, respeitada a livre escolha do profissional para aceitar ou recusar sua própria entrada.\nParágrafo único. Em caso de vedação total ao ingresso de profissional de entrega no condomínio, este deverá incumbir seu(s) colaborador(es) da entrega direta ao destinatário, desde que não implique em dano ou prejuízo ao consumo do pedido ou da encomenda entregue.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 16 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.115, de 16 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03114",
+   "short": "Lei 3114/2023",
+   "title": "Lei nº 3.114, de 14 de novembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25973",
+   "first_law": "lei-2023-03114",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-17",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25973/lei__n_3.114_de_14_de_novembro_de_2023.pdf",
+     "sha256": "bf70f15068577cf348704ebec0963307286a786332236b14632e4a7108746a46",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.114 DE 14 DE NOVEMBRO DE 2023 \"Autoriza que o Hospital Maternidade Municipal de Porto Velho (RO) ofereça treinamento e orientações sobre a \"Manobra de Heimlich\", aos pais e responsáveis de recém-nascidos para o socorro em caso de engasgamento, aspiração de corpo estranho e prevenção de morte súbita.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado que o Hospital e Maternidade \"Mãe Esperança\" ofereça aos pais ou responsáveis por recém-nascidos, treinamento de primeiros socorros para aplicabilidade em caso de engasgamento, aspiração de corpo estranho e prevenção de morte súbita de bebês.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O treinamento a ser ministrado, deve versar sobre a forma e aplicação do socorro imediato ao recém-nascido com a Manobra de Heimlich.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O treinamento pode ser ministrado individualmente, ou em grupos de pais ou responsáveis pelos recém-nascidos, antes da alta do recém-nascido.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para a execução dos objetivos da presente Lei o Poder Executivo poderá estabelecer parceria com o Corpo de Bombeiros e demais entidades que julgar capaz.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Sugere-se seja afixado no Hospital e Maternidade \"Mãe Esperança\", em local visível a informação do treinamento a ser ministrado aos pais dos recém-nascidos.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 14 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.114, de 14 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03110",
+   "short": "Lei 3110/2023",
+   "title": "Lei nº 3.110, de 26 de outubro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25970",
+   "first_law": "lei-2023-03110",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-01",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25970/lei__3.110_26_de_outubro_de_2023.pdf",
+     "sha256": "caa3fe143347c404fbaf797bb170a189ccc4b2f21406451938a472109b7cfeda",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.110 DE 26 DE OUTUBRO DE 2023 \"Declara Patrimônio Cultural Imaterial do Município de Porto Velho o Veículo Fusca.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado Patrimônio Cultural Imaterial do Município de Porto Velho o Veículo Fusca.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para fins do disposto nesta Lei, o Poder Executivo Municipal de Porto Velho procederá aos registros necessários nos livros próprios do órgão competente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 26 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.110, de 26 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03109",
+   "short": "Lei 3109/2023",
+   "title": "Lei nº 3.109, de 26 de outubro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25969",
+   "first_law": "lei-2023-03109",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-01",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25969/lei_3.109_26_de_outubro_de_2023.pdf",
+     "sha256": "6d1a19084323f3d495e4981bd36fe9892cfa349eccb2e7c2de6761d1d86f1cbd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.109 DE 26 DE OUTUBRO DE 2023 \"Dispõe sobre o reconhecimento da expressão \"VIRA-LATA CARAMELO\" como manifestação cultural imaterial do Município de Porto Velho.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecida a expressão \"Vira-Lata Caramelo\" como manifestação cultural imaterial da cidade de Porto Velho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A celebração de que trata esta Lei poderá, a critério dos órgãos responsáveis pela política de patrimônio cultural do Município, ser objeto de proteção específica, conforme a legislação aplicável.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 26 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.109, de 26 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03102",
+   "short": "Lei 3102/2023",
+   "title": "Lei nº 3.102, de 17 de outubro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25880",
+   "first_law": "lei-2023-03102",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-26",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25880/lei_3.102_de_17_de_outubro_de_2023.pdf",
+     "sha256": "55e4040fe5eb4d4eecae3c259b45300d1a62ac67f9b1333e40167f5efbe2f46e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.102 DE 17 DE OUTUBRO DE 2023 \"Autoriza o Poder Executivo a implantar a telessaúde na rede municipal do Município de Porto Velho/RO e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizada no âmbito do Município de Porto Velho, a mobilidade de atendimento \"telessaúde\" nos termos e condições definidas por esta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para fins desta Lei considera-se telessaúde, entre outros, a transmissão segura de conteúdo audiovisual e de dados com informações de serviços clínicos, administrativos e educacionais em saúde, por profissionais de saúde, mediada por Tecnologia de Informação e Comunicação - TICs, através de textos, sons, imagens ou outras formas, necessárias para a assistência, prevenção, diagnóstico, tratamento, incluindo prescrições e acompanhamento de pacientes, educação e pesquisa em saúde, compreendida as seguintes atividades:\nI - Teleconsulta: é a consulta com profissional de saúde não presencial, com profissional e paciente localizados em diferentes espaços;\nII - Telemonitoramento: é o ato realizado sob coordenação, indicação, orientação e supervisão por profissional de saúde para monitoramento à distância de parâmetros de saúde e/ou doença, por meio de avaliação clínica e/ou aquisição direta de imagens, sinais e dados de equipamentos e/ou dispositivos agreados ou implantáveis nos pacientes;\nIII - Teletriagem: ato realizado por um profissional de saúde com avaliação dos sintomas à distância, para definição e direcionamento do paciente ao tipo adequado de assistência necessária ou a um especialista;\nIV - Teleconsultoria: consulta registrada e realizada entre trabalhadores, profissionais e gestores da área da saúde, por intermédio de instrumentos de telecomunicação bidirecional - internet, telefone, aplicativos, etc.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A telessaúde no município de Porto Velho respeitará os princípios da responsabilidade digital, da autonomia, do bem-estar, da justiça, da ética, da liberdade e independência do profissional de saúde.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ficará a cargo do órgão municipal competente a regulamentação dos procedimentos mínimos a serem observados para a prescrição de medicamentos no âmbito da telessaúde.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Serão considerados atendimentos por telessaúde, entre outros:\nI - a prestação de serviços de saúde, utilizando tecnologias da informação e comunicação - TICs;\nII - a teleconsulta com profissional de saúde não presencial, com profissional e paciente localizados em diferentes espaços;\nIII - a troca de informações e opiniões entre profissionais de saúde, com ou sem a presença dos pacientes, para auxílio diagnóstico ou terapêutico, clínico ou cirúrgico;\nIV - o ato médico à distância, com a transmissão, imagens e dados para emissão de laudo ou parecer;\nV - a triagem com avaliação dos sintomas à distância para definição e encaminhamento dos pacientes ao tipo adequado de assistência necessária ou à especialização aplicada;\nVI - o monitoramento para vigilância à distância de parâmetros da saúde e doença, por meio de disponibilização de imagens, sinais e dados de equipamentos ou dispositivos pareados ou conectáveis nos pacientes em regime de internação clínica ou domiciliar, em comunicação terapêutica em instituição de longa permanência de idosos ou no translado de pacientes até sua chegada ao estabelecimento de saúde;\nVII - a assessoria mediada por tecnologias remotas entre profissionais de saúde e gestores, profissionais e trabalhadores da área da saúde, com a finalidade de esclarecer dúvidas sobre procedimentos, ações de saúde e questões relativas ao processo de trabalho.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Será assegurado ao paciente a decisão de utilizar ou não a telessaúde, optando pela consulta presencial, se assim preferir.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Após sua implantação, o Município deve promover junto à Secretaria Municipal de Saúde - SEMUSA, campanhas informativas a fim de esclarecer à população sobre a modalidade de telessaúde no sistema municipal de saúde.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 17 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.102, de 17 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-00955",
+   "short": "LC 955/2023",
+   "title": "Lei Complementar nº 955, de 11 de outubro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25877",
+   "first_law": "lc-2023-00955",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-13",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25877/lei_comp._no_955_de_11.10.2023.pdf",
+     "sha256": "12193e622cff69a49f457dc5163dbf5cb7232466b267678482d702d0bd01f228",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 955 , DE 11 DE OUTUBRO DE 2023.\nDispõe sobre a alteração da Lei Complementar nº 258, de 06 de setembro de 2006.\nO PREFEITO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI COMPLEMENTAR :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Anexo I da Lei Complementar nº 258, de 06 de setembro de 2006, tabela de vencimento, passa a vigorar nos termos do Anexo Único desta Lei Complementar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O caput e os parágrafos § 1° e 4° do artigo 12 da Lei Complementar nº 258, de 06 de setembro de 2006, passam a vigorar com a seguinte redação:\n\"Art. 12. Os vencimentos bases dos grupos ocupacionais estão distribuídos em níveis e faixas, devidamente escalonados, observando o intervalo contínuo entre as faixas, conforme os Anexos I-A.1, I-A.2, 1-8 e I-C desta Lei Complementar.\n§ 1º Os intervalos entre os níveis variam na proporção contínua de 10% (dez por cento) e as faixas na proporção contínua de 5% (cinco por cento), não se aplicando esta regra para as tabelas I-A.1 e I-A.2.\n…………………….\n§ 4° A tabela salarial dos servidores do quadro de provimento efetivo da Câmara Municipal de Porto Velho, do quadro em extinção, para o nível fundamental completo e incompleto é a constante no Anexo 1 - A.1 , e para o nível médio é a constante do Anexo I-A.2, distribuídos em 17 (dezessete) níveis, contendo 21 (vinte e uma) faixas.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Revogam-se as disposições em contrário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nHILDON DE LIMA CHAVES Prefeito Projeto de Lei Complementar nº 1279/2023.\nAutoria: Mesa Diretora.\nANEXO I Lei Complementar nº 258, de 06 de setembro de 2006\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 955, de 11 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03100",
+   "short": "Lei 3100/2023",
+   "title": "Lei nº 3.100, de 28 de setembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25812",
+   "first_law": "lei-2023-03100",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-04",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25812/lei_no_3.100_de_28_de_setembro_de_2023.pdf",
+     "sha256": "8bbf80dbe82bb578b1526f9a4899ab3d196dc1995eb8804c0bb1ce5f8d8734dc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.100 DE 28 DE SETEMBRO DE 2023 \"Cria Auxílio a ser pago a crianças e adolescentes em situação de orfandade decorrente de feminicídio e dá outras providências\".\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizada a criação, no âmbito do Município de Porto Velho, do Auxílio a ser pago a crianças e adolescentes que tenham ficado órfãos em decorrência de feminicídio, nos termos da Lei Federal nº 13.104, de 09 de março de 2015.\nParágrafo único. A criança ou adolescente já considerada órfã, que venha a perder sua tutora ou responsável legal por falecimento em decorrência de feminicídio fará jus ao recebimento do auxílio.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São requisitos necessários para o recebimento do Auxílio:\nI - idade inferior a 18 (dezoito) anos de idade;\nII - residência e domicílio no Município de Porto Velho;\nIII - inscrição no CADÚNICO;\nIV - matrícula em instituição de ensino na Cidade de Porto Velho;\nV - guarda oficializada, responsabilidade legal da criança ou adolescente por família acolhedora ou tutela provisória;\nVI - renda familiar mensal per capita igual ou inferior a 1/4 (um quarto) do salário-mínimo nacional vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São requisitos necessários para a manutenção do Auxílio:\nI - atendimento aos requisitos previstos no art. 2º desta Lei;\nII - cumprimento do calendário nacional de vacinação e acompanhamento do estado nutricional, nos termos do regulamento;\nIII - frequência escolar mínima de 75% (setenta e cinco por cento);\nIV - acompanhamento da criança ou adolescente pela Secretaria Municipal de Assistência Social e da Família e Conselho Municipal dos Direitos da Criança e do Adolescente;\nV - ausência de prática de ato infracional, crime ou contravenção penal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Auxílio é direito da criança e do adolescente órfão em decorrência de feminicídio, devendo ser administrado pelo seu responsável legal, exceto de autor, coator ou partícipe do crime.\n§ 1º O Auxílio será pago até que o beneficiário complete 18 (dezoito) anos de idade.\n§ 2º O pagamento do Auxílio poderá ser estendido até que o beneficiário complete 24 (vinte e quatro) anos de idade, mediante parecer social favorável, desde que beneficiário em situação de vulnerabilidade social esteja regularmente matriculado em curso de graduação reconhecido pelo Ministério da Educação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O valor do auxílio não poderá ultrapassar o valor de 1 (um) salário mínimo nacional por criança ou adolescente, de acordo com a disponibilidade orçamentária e financeira.\nParágrafo único. O auxílio deverá ser depositado em conta corrente aberta em nome da criança ou do adolescente.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O auxílio a que se refere esta Lei não poderá ser acumulado com quaisquer benefícios relacionados à previdência social e à assistência social no âmbito municipal, estadual ou federal, assegurado ao beneficiário o direito de opção pelo benefício que considerar mais vantajoso.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Poder Executivo regulamentará a presente Lei.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 28 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.100, de 28 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03099",
+   "short": "Lei 3099/2023",
+   "title": "Lei nº 3.099, de 28 de setembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25811",
+   "first_law": "lei-2023-03099",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-04",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25811/lei_no_3.099_de_28_de_setembro_de_2023.pdf",
+     "sha256": "49dd540d4d785a05b26633d22be70d4876ea2fe7f506585605ff220c546b97e5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.099 DE 28 DE SETEMBRO DE 2023 \"Dispõe sobre a denominação \"Professor Amizael Gomes da Silva\", ao viaduto localizado na bifurcação da BR-364 com BR-319, em perímetro administrativo do município de Porto Velho\".\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O viaduto que se localiza na bifurcação da BR-364, sentido Cuiabá, em Porto Velho, a BR-319 para Manaus (Amazonas) e a BR-364, Rio Branco (Acre), passa a ser denominado \"Professor Amizael Gomes da Silva\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Executivo se comprometerá de fixar placas de identificação do viaduto, em posições que permitam a visibilidade de ambos os sentidos da via.\n.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei ocorrerão à conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 28 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.099, de 28 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03098",
+   "short": "Lei 3098/2023",
+   "title": "Lei nº 3.098, de 28 de setembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25810",
+   "first_law": "lei-2023-03098",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-04",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25810/lei_no_3.098_de_28_de_setembro_de_2023.pdf",
+     "sha256": "a9bccd080b836bd2d3e900d40aef84deaab2caaf60dcf896d7616928299b0f7f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.098 DE 28 DE SETEMBRO DE 2023 \"Determina a substituição dos sinais sonoros nos estabelecimentos de ensino público e privado, em atenção aos alunos com transtorno do espectro autista\".\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os estabelecimentos de ensino públicos e privados ficam obrigados a substituir os sinais sonoros por sinais musicais adequados aos alunos com Transtorno do Espectro Autista (TEA), para que estes não sejam submetidos a incômodos sensoriais ou risco de pânico.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O descumprimento ao disposto nesta Lei acarretará a imposição de multa, a ser graduada de acordo com a gravidade da infração, o porte econômico do infrator, a conduta e o resultado produzido.\n.Art. 3º A fiscalização do cumprimento dos dispositivos constantes desta Lei e a aplicação da sanção ficarão a cargo dos órgãos competentes da Administração Pública.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei ocorrerão à conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 28 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.098, de 28 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03097",
+   "short": "Lei 3097/2023",
+   "title": "Lei nº 3.097, de 28 de setembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25809",
+   "first_law": "lei-2023-03097",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-04",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25809/lei_no_3.097_de_28_de_setembro_de_2023.pdf",
+     "sha256": "e8e798a9d7daf911778b9aa44699ab559c6c1aedd97be80bc16a378274413b9e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.097 DE 28 DE SETEMBRO DE 2023 \"Fica autorizada a ozonioterapia dentre os tratamentos oferecidos pelas unidades de saúde do SUS no município de Porto Velho e dá outras providências\".\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta lei dispõe sobre a inclusão da ozonioterapia dentre os procedimentos oferecidos pelas unidades de saúde do SUS para o tratamento de vascolopatias e prejuízos decorrentes de diabetes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As ações e serviços públicos de saúde e os serviços contratados ou conveniados que integram o Sistema Único de Saúde (SUS) deverão oferecer a ozonioterapia para tratamento de vascolopatias e prejuízos decorrentes de diabetes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 28 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.097, de 28 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03093",
+   "short": "Lei 3093/2023",
+   "title": "Lei nº 3.093, de 19 de setembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25806",
+   "first_law": "lei-2023-03093",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-26",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25806/lei_no_3.093_de_19_de_setembro_de_2023.pdf",
+     "sha256": "c9e25328e472a9ff1da887ef687c8026995d359cbcf5c899db60364f838c9280",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.093 DE 19 DE SETEMBRO DE 2023 \"Assegura às mães, aos pais ou responsáveis o direito de frequentar a escola ou a universidade com seus filhos de até 12 (doze) anos incompletos\".\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º É assegurado às mães, aos pais ou responsáveis o direito de frequentar a escola ou a universidade com seus filhos de até 12 (doze) anos incompletos, desde que estejam matriculadas em instituições em ensino.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Independentemente da idade dos filhos, as instituições de ensino deverão buscar ativamente a efetivação do direito de educação às mães, por meio de seus regimentos, currículos, posturas administrativas e programações.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A inobservância do disposto nesta Lei sujeitará as instituições de ensino às sanções civis e administrativas cabíveis previstas na legislação em vigor, além de multa em caso de reincidência.\nParágrafo único. A pena de multa prevista no caput deste artigo será aplicada pela Secretaria Municipal de Educação, a depender do sistema de ensino ao qual esteja ligada a instituição de ensino, após a instauração de procedimento administrativo, assegurados o contraditório e a ampla defesa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As disposições desta Lei serão aplicadas em todo território do município de Porto Velho e alcançará as entidades que ofertam o ensino de forma pública e privada.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei ocorrerão à conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 19 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.093, de 19 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03092",
+   "short": "Lei 3092/2023",
+   "title": "Lei nº 3.092, de 19 de setembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25805",
+   "first_law": "lei-2023-03092",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-26",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25805/lei_no_3.092_de_19_de_setembro_de_2023.pdf",
+     "sha256": "e8bb71b4bccf980f9b38864c6a7add81a9ecd5d05e08cbcf158cb088bc31b47c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.092 DE 19 DE SETEMBRO DE 2023 \"Autoriza os Poderes Executivo, Legislativo e demais órgãos e entidades do Município de Porto Velho a priorizar o pagamento de benefícios, auxílios, verbas indenizatórias, rescisórias e quaisquer pecúnias às mulheres vítimas de violência doméstica.\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza os Poderes Executivo, Legislativo e demais órgãos e entidades do Município de Porto Velho a priorizar o pagamento de benefícios, auxílios, verbas indenizatórias, rescisórias e quaisquer pecúnias às mulheres vítimas de violência doméstica.\n§ 1º O direito disposto no caput pode ser exercido, exclusivamente, pela vítima da violência doméstica, cuja situação deverá ser comprovada através de registro perante a Autoridade Policial, Ministério Público e/ou Poder Judiciário.\n§ 2º Para ser beneficiário do que determina o caput, é necessário que os créditos já tenham sido reconhecidos pela autoridade competente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado, como forma de assegurar o cumprimento da presente Lei, a quebra da ordem cronológica de pagamento nos casos estipulados no art. 1º.\nParágrafo único. Deverá ser criada ordem cronológica de pagamento própria para os casos estipulados nesta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O disposto nesta Lei não se aplicará aos créditos vinculados obrigatoriamente ao regime de pagamento por precatório.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revogam-se as disposições em contrário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Ao Poder Executivo competirá a regulamentação da presente Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 19 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.092, de 19 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03091",
+   "short": "Lei 3091/2023",
+   "title": "Lei nº 3.091, de 19 de setembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25804",
+   "first_law": "lei-2023-03091",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-26",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25804/lei_no_3.091_de_19_de_setembro_2023.pdf",
+     "sha256": "ba9a8b2982ced98882c4efac8eec9631c1ab6d3d08f21b2f43a7356956d55d97",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.091 DE 19 DE SETEMBRO DE 2023 \"Dispõe sobre a obrigatoriedade de instalação de banheiros químicos, de uso gratuito, junto de todas as bancas examinadoras da prática de direção veicular do município de Porto Velho, em dias de prova, e dá outras providências.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador MÁRCIO PACELE, Presidente da Câmara Municipal, promulgo, nos termos do\n§ 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nLEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Torna obrigatório aos Centros de Formações de Condutores do Município de Porto Velho providenciar a instalação de banheiros químicos, de uso gratuito, nas proximidades das bancas examinadoras da prática de direção veicular, para uso dos candidatos avaliados para a obtenção da carteira nacional de habilitação, dos examinadores de trânsito, dos instrutores de trânsito, em dia de prova.\nParágrafo único. Os banheiros químicos a que se refere o caput deste artigo deverão possuir áreas distintas para homens e mulheres com os respectivos lavatórios e sinalização indicativa de sua localização.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os Centros de Formações de Condutores requisitarão do Departamento Estadual de Trânsito - DETRAN as informações sobre o planejamento e localização do local onde ocorrerão as bancas examinadoras referidas no artigo anterior, para a fiel execução do disposto nesta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica autorizado aos Centros de Formações de Condutores a firmarem convênios e/ou parcerias, a fim de disponibilizar os banheiros e também os insumos indispensáveis para a higiene dos usuários dos banheiros químicos, de forma gratuita aos elencados no artigo 1º desta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 19 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.091, de 19 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-00953",
+   "short": "LC 953/2023",
+   "title": "Lei Complementar nº 953, de 14 de setembro de 2023",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/25718",
+   "first_law": "lc-2023-00953",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-15",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/25718/lei_comp._no_953_de_14.09.2023_cmdr_proc._00600-00035678-2023-30-e.pdf",
+     "sha256": "c155455946ba9ffa125b4f6de24e540a76beec2cc6889ba5c42e3122ec4391a2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 953 , DE 14 DE SETEMBRO DE 2023.\nReestrutura o Conselho Municipal de Desenvolvimento Rural - CMDR, criado pelo Art. 233, VII, da Lei Orgânica do Município de Porto Velho.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do Art. 87, da Lei Orgânica do Município de Porto Velho.\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte, LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Conselho Municipal de Desenvolvimento Rural - CMDR criado pelo Art. 233, inciso VII, da Lei Orgânica do Município de Porto Velho, tem por objetivo atuar como órgão consultivo e deliberativo no que se refere a política de desenvolvimento rural, no âmbito da atuação Municipal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O CMDR fica reestruturado nos termos desta Lei, vinculado à Secretaria Municipal da Agricultura e Abastecimento - SEMAGRIC.\nParágrafo único. O Presidente do CMDR é o Secretário Municipal titular da Secretaria Municipal de Agricultura e Abastecimento - SEMAGRIC e o Vice-Presidente será o Secretário Adjunto, devendo o Presidente indicar a Secretaria Executiva do Conselho entre os membros efetivos da SEMAGRIC.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Cabe ao CMDR, com a aprovação do seu Presidente, dispor a respeito de todos os assuntos relacionados as ações Municipais para o desenvolvimento rural, especialmente sobre:\nI - definição das prioridades da política agrícola;\nII - análise da viabilidade técnica e financeira do Plano Municipal de Desenvolvimento Rural;\nIII - elaboração do Plano de Desenvolvimento Rural;\nIV - critérios para a programação e execução financeiras e orçamentárias do Fundo Municipal de Desenvolvimento rural, bem como fiscalizar a movimentação e aplicação dos recursos;\nV - avaliação e acompanhamento da aplicação dos recursos do PRONAF e de outras fontes destinadas ao setor agropecuário;\nVI - aprovação de critério para a celebração de contratos e convênios entre o setor público e as entidades privadas que prestarem serviços de assistência técnica no setor agropecuário;\nVII - elaborar e aprovar seu regimento interno;\nVIII - garantir a participação dos agricultores nas decisões de interesse do setor agrícola.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Conselho Municipal de Desenvolvimento Rural - CMDR será composto por 34 (trinta e quatro) membros efetivos e igual número de suplentes, tendo a seguinte representação:\nI - 01 (um) representante da Secretaria Municipal de Agricultura e Abastecimento - SEMAGRIC;\nII - 01 (um) representante da Secretaria Municipal de Meio Ambiente e Desenvolvimento Sustentável - SEMA;\nIII - 01 (um) representante da Câmara Municipal de Porto Velho;\nIV - 01 (um) representante do Banco da Amazônia - BASA;\nV - 01 (um) representante do Banco do Brasil;\nVI - 01 (um) representante da Caixa Econômica;\nVII - 01 (um) representante da Cooperativa Central de Crédito do Norte do Brasil - SICOOB;\nVIII - 01 (um) representante do Banco do Povo - ACRECID;\nIX - 01 (um) representante da Empresa de Assistência Técnica e Extensão Rural - Emater;\nX - 01 (um) representante da Companhia Nacional de Abastecimento - CONAB;\nXI - 01 (um) representante da Empresa Brasileira de Pesquisa Agropecuária - EMBRAPA;\nXII - 01 (um) representante da Superintendência Federal a Agricultura - SFA;\nXIII - 01 (um) representante do Instituto de Colonização e Reforma Agrária - INCRA;\nXIV - 01 (um) representante da Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARON;\nXV - 01 (um) representante da Secretaria de Assistência Social - SEAS;\nXVI - 01 (um) representante do FAPERON/SENAR;\nXVII - 01 (um) representante da Secretaria de Educação do Município de PVH - SEMED;\nXVIII - 01 (um) Sindicato e Organização das Cooperativas Brasileiras - OCB/RO;\nXIX - 01 (um) Sindicato dos Trabalhadores e Trabalhadoras Rurais do Município de Porto Velho - STTR;\nXX - 01 (um) representante da Associação Rural de Jaci-Paraná - ARJAP;\nXXI - 01 (um) representante da Associação dos Pequenos Agrossilvicultores do Projeto Reca - RECA;\nXXII - 01 (um) representante da Associação Comunitária dos Produtores Rurais Hortifrutigranjeiros - Vale do Sol;\nXXIII - 01 (um) representante da Associação dos Produtores Rurais da Gleba Aliança - AGRILANÇA;\nXXIV - 01 (um) representante da Cooperativa de Agroextrativismo do Médio do Baixo Madeira - COOMADE;\nXXV - 01 (um) representante da Colônia dos Pescadores;\nXXVI - 01 (um) representante da Cooperativa dos Produtores Rurais Porto Verde - COOPVERDE;\nXXVII - 01 (um) representante da Associação dos Agricultores, Chacareiros, Hortifrutigranjeiros da Comunidade Terra Santa - ASSGRICTS;\nXXVIII - 01 (um) representante da Associação Café D'Arc da Linha 17;\nXXIX - 01 (um) representante da ARGLEC;\nXXX - 01 (um) representante da Associação do Bom Jesus;\nXXXI - 01 (um) representante da ASPROL Nova Esperança da Linha 27;\nXXXII - 01 (um) representante da ASPROL São Sebastião;\nXXXIII - 01 (um) representante da Associação das Mulheres de União Bandeirantes;\nXXXIV - 01 (um) representante da Associação do Desenvolvimento Agrícola e Ambiental dos Produtores Rurais do Vale Igarapé do Índio e Entorno - ADAPROVIN.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O exercício da função de Conselheiro do CMDR é considerado serviço público relevante, e não será remunerada, e obedecerá às disposições seguintes:\nI - substituirá o conselheiro titular, no caso de impedimento ou ausência, e suceder-lhe-á, no caso de vaga, o respectivo suplente;\nII - será destituído o conselheiro que, injustificadamente, faltar 02 (duas) reuniões consecutivas ou 03 (três) intercaladas no prazo de um ano.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A Secretaria Executiva do CMDR estará diretamente subordinada à Presidência, tem por finalidade prover o Conselho, do apoio técnico e administrativo necessário à execução de suas atividades.\n§ 1º A função de Secretária Executiva do Conselho, será exercida por um(a) dos servidores efetivos da SEMAGRIC.\n§ 2º A Secretaria Executiva poderá ser composta por até três servidores(as) designados pelo titular da SEMAGRIC.\n§ 3º Os servidores serão designados para exercer as funções de Secretário Executivo, Secretário e Auxiliar de Secretaria.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Compete ao(a) Secretário(a) Executivo(a):\nI - dirimir, supervisionar, coordenar e executar serviços técnicos e administrativos da Secretaria Executiva visando garantir seu eficiente funcionamento;\nII - assistir e instruir o Presidente do Conselho no encaminhamento e na coordenação das sessões do CMDR, secretariando as reuniões e demais procedimentos administrativos de estilo;\nIII - administrar o pessoal da Secretaria Executiva;\nIV - cumprir diligências autorizadas ou determinadas pelo presidente do Conselho;\nV - proceder o controle das faltas dos Conselheiros através de folhas de frequência;\nVI - receber e elaborar a correspondência sujeita ao conhecimento, apreciação e deliberação do Conselho;\nVII - efetuar a apresentação do Relatório Final das atividades do Conselho;\nVIII - providenciar a publicação das Atas das reuniões do Conselho, resoluções e decisões no Diário Oficial dos Municípios de Rondônia;\nIX - cumprir outros encargos que lhe forem atribuídos pelo Conselho Municipal de Desenvolvimento Rural.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Compete a (o) Secretário (a):\nI - auxiliar o(a) Secretário(a) Executivo(a) na coordenação dos trabalhos;\nII - substituir o(a) Secretário(a) Executivo(a) nos seus impedimentos ou faltas;\nIII - preparar a sala de reuniões providenciando, quando necessário, instalação de sistema de som e gravação;\nIV - cumprir outros encargos que lhe forem designados pelo(a) Secretário(a) Executivo(a) que visem garantir o eficiente funcionamento do CMDR.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Compete ao Auxiliar de Secretaria:\nI - dar suporte administrativo para a correta condução dos trabalhos do Conselho;\nII - controlar a tramitação dos documentos internos do CMDR;\nIII - auxiliar na transcrição das atas das reuniões do CMDR;\nIV - organizar o arquivo das atas de reuniões, resoluções e documentos do CMDR;\nV - manter cópia das atas das reuniões realizadas para conhecimento;\nVI - manter relações atualizadas, indicando o andamento dos processos, projetos e proposituras em tramitação no CMDR.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O funcionamento do CMDR será regido por Regimento Interno que adotar, respeitadas as seguintes normas:\nI - o Plenário é o órgão de deliberação máxima;\nII - reunir-se-á ordinariamente a cada três meses e, extraordinariamente, quando convocado pelo Presidente ou 2/3 (dois terços) de seus membros titulares;\nIII - as reuniões só terão caráter deliberativo com a presença do Presidente ou substituto legal e de 1/3 (um terço) de seus membros, sendo consideradas aprovadas as matérias que obtiverem a maioria absoluta de votos dos presentes;\nIV - o Presidente só votará em caso de empate;\nV - as reuniões serão públicas, podendo delas participar, com direito a voz, pessoas especialmente convidadas;\nVI - das reuniões do plenário será lavrada ata em livro próprio e baixadas Resoluções referentes as decisões tomadas;\nVII - cada membro titular terá direito a 01 (um) único voto.\nParágrafo único. O CMDR elaborará o seu Regimento Interno no prazo de 90 (noventa) dias a contar da publicação desta Lei Complementar.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. A SEMAGRIC prestará o apoio administrativo necessário ao funcionamento do CMDR.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. As despesas decorrentes desta Lei Complementar correrão por conta das dotações orçamentárias da Secretaria Municipal de Agricultura e Abastecimento - SEMAGRIC, ficando o Poder Executivo autorizado as suplementações necessárias.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Fica o Poder Executivo Municipal autorizado a regulamentar a presente lei complementar, no que for necessário a sua fiel execução.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Revogam-se as Leis Complementares nº 107, de 07 de dezembro de 2000; nº 114, de 30 de março de 2001; nº 198, de 10 de dezembro de 2004; nº 252, de 26 de dezembro de 2005; nº 263, de 20 de outubro de 2006; nº 749, de 19 de dezembro de 2018; e nº 920, de 09 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 953, de 14 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
