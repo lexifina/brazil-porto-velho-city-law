@@ -1,0 +1,1665 @@
+{
+ "country": {
+  "code": "BR-RO-PORTO-VELHO",
+  "name": "Porto Velho",
+  "slug": "brazil-porto-velho-city",
+  "lang": "pt",
+  "tz": "America/Porto_Velho",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Porto Velho (SAPL)",
+   "email": "sapl@portovelho.ro.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Porto Velho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.portovelho.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Porto Velho, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Porto Velho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.portovelho.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "21 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2025-03362": {
+   "label": "Lei nº 3.362, de 19 de dezembro de 2025",
+   "title": "Autoriza o Município de Porto Velho a denominar-se como Porto Velho a Capital Nacional da Pesca Esportiva.",
+   "kind": "law",
+   "enacted": "2025-12-19",
+   "published": "2025-12-19",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28721",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-01047": {
+   "label": "Lei Complementar nº 1.047, de 19 de dezembro de 2025",
+   "title": "Dispõe sobre a concessão de abono-FUNDEB/TEC ao pessoal de apoio técnico do Grupo Educacional, como medida excepcional e Transitória destinada a contribuir ao cumprimento do disposto no Art. 212-A, inciso XI da Constituição Federal e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-12-19",
+   "published": null,
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28717",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-01044": {
+   "label": "Lei Complementar nº 1.044, de 19 de dezembro de 2025",
+   "title": "Altera a Lei Complementar nº 878, de 17 de dezembro de 2021, que institui o Código Tributário e de Rendas do Município de Porto Velho, e Lei Complementar nº 456, de 03 de maio de 2012, que instituiu a Nota Fiscal de Serviços Eletrônica (NFS-e), e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-12-19",
+   "published": "2025-12-19",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28711",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-01042": {
+   "label": "Lei Complementar nº 1.042, de 8 de dezembro de 2025",
+   "title": "Altera a Lei Complementar nº 1.003, de 07 de março de 2025, para dispor sobre a forma de pagamento da Ajuda de Custo para Atividade Delegada Municipal - ACADM, o prazo para repasse dos convênios e incluir os Bombeiros Militares do Estado de Rondônia entre os profissionais autorizados a exercer atividades delegadas no âmbito municipal.",
+   "kind": "law",
+   "enacted": "2025-12-08",
+   "published": "2025-12-09",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28662",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03347": {
+   "label": "Lei nº 3.347, de 27 de novembro de 2025",
+   "title": "Dispõe sobre o Plano Plurianual do Município de Porto Velho para o quadriênio 2026 a 2029.",
+   "kind": "law",
+   "enacted": "2025-11-27",
+   "published": "2025-12-04",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28643",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03346": {
+   "label": "Lei nº 3.346, de 25 de novembro de 2025",
+   "title": "Declara a Bíblia Sagrada como Patrimônio Cultural e Imaterial do Município de Porto Velho e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-11-25",
+   "published": "2025-11-26",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28606",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-01040": {
+   "label": "Lei Complementar nº 1.040, de 24 de novembro de 2025",
+   "title": "\"Altera o art. 277 da Lei Complementar nº 138, de 22 de dezembro de 2001 - Código Municipal de Meio Ambiente, para estabelecer critérios diferenciados para a aplicação de penalidades administrativas a agricultores familiares e pequenos produtores rurais. \"",
+   "kind": "law",
+   "enacted": "2025-11-24",
+   "published": null,
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28613",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03341": {
+   "label": "Lei nº 3.341, de 19 de novembro de 2025",
+   "title": "Altera a Lei nº 3.044, de 14 de junho de 2023, que autoriza o Poder Executivo a contratar operação de crédito com o Banco do Brasil S/A e/ou Caixa Econômica Federal, ampliando o objeto de aplicação dos recursos.",
+   "kind": "law",
+   "enacted": "2025-11-19",
+   "published": "2025-11-21",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28590",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03340": {
+   "label": "Lei nº 3.340, de 19 de novembro de 2025",
+   "title": "Dispõe sobre o Serviço de Inspeção Municipal de Produtos de Origem Vegetal no Município de Porto Velho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-11-19",
+   "published": "2025-11-24",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28589",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-01039": {
+   "label": "Lei Complementar nº 1.039, de 19 de novembro de 2025",
+   "title": "Cria a Corregedoria e Ouvidoria da Guarda Municipal de Porto Velho e altera a Lei Complementar nº 1.012, de 12 de maio de 2025, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-11-19",
+   "published": "2025-11-24",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28588",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-01037": {
+   "label": "Lei Complementar nº 1.037, de 19 de novembro de 2025",
+   "title": "Acrescenta a alínea \"g\" ao inciso I do Art. 272 da Lei Complementar nº 878, de 17 de dezembro de 2021, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-11-19",
+   "published": "2025-11-24",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28586",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03335": {
+   "label": "Lei nº 3.335, de 3 de novembro de 2025",
+   "title": "Autoriza o uso de drones nas ações de prevenção e combate ao mosquito Aedes aegypti no Município de Porto Velho e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-11-03",
+   "published": "2025-11-05",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28520",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03334": {
+   "label": "Lei nº 3.334, de 3 de novembro de 2025",
+   "title": "Institui o dia municipal do(a) Farmacêutico(a) a ser comemorado anualmente no dia 20 de janeiro, no âmbito do Município de Porto Velho.",
+   "kind": "law",
+   "enacted": "2025-11-03",
+   "published": "2025-11-05",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28519",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03333": {
+   "label": "Lei nº 3.333, de 3 de novembro de 2025",
+   "title": "INSTITUI a campanha municipal de conscientização: criança não namora! nem de brincadeira!, e dá outras providencias",
+   "kind": "law",
+   "enacted": "2025-11-03",
+   "published": "2025-11-05",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28518",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03332": {
+   "label": "Lei nº 3.332, de 3 de novembro de 2025",
+   "title": "Institui o Ceasa Digital no Município de Porto Velho como plataforma de comercialização agropecuária e dá outras providências",
+   "kind": "law",
+   "enacted": "2025-11-03",
+   "published": "2025-11-05",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28517",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03331": {
+   "label": "Lei nº 3.331, de 3 de novembro de 2025",
+   "title": "Fica autorizada a criação de Política de Prevenção e Combate às Amputações em Pacientes Diabéticos no município de Porto Velho e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-11-03",
+   "published": null,
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28515",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03330": {
+   "label": "Lei nº 3.330, de 3 de novembro de 2025",
+   "title": "\"Institui o Programa \"Conhecendo Minha Cidade\" no âmbito do Município de Porto Velho - RO, com o objetivo de promover a valorização do patrimônio histórico, cultural e ambiental local junto aos estudantes da rede pública municipal de ensino, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2025-11-03",
+   "published": "2025-11-05",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28510",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03329": {
+   "label": "Lei nº 3.329, de 3 de novembro de 2025",
+   "title": "\"DISPÕE SOBRE A PRIORIDADE NO ATENDIMENTO ÀS MULHERES VÍTIMAS DE VIOLÊNCIA DE QUALQUER NATUREZA NO ÂMBITO DO MUNICÍPIO DE PORTO VELHO E DA OUTRAS PROVIDENCIAS\"",
+   "kind": "law",
+   "enacted": "2025-11-03",
+   "published": "2025-11-05",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28509",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03328": {
+   "label": "Lei nº 3.328, de 3 de novembro de 2025",
+   "title": "\"Estabelece a obrigatoriedade de reserva de percentual mínimo de 15% (quinze por cento) do quadro de empregados das empresas contratadas pela Administração Pública Municipal de Porto Velho para a contratação de homens e mulheres de meia-idade desempregados, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2025-11-03",
+   "published": "2025-11-05",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28508",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03326": {
+   "label": "Lei nº 3.326, de 3 de novembro de 2025",
+   "title": "Institui a Semana Municipal da Leitura no âmbito do Município de Porto Velho e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-11-03",
+   "published": "2025-11-05",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28498",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03295": {
+   "label": "Lei nº 3.295, de 28 de agosto de 2025",
+   "title": "Dispõe sobre a criação do Programa Acolhimento Escolar, voltado à capacitação específica em Análise do Comportamento Aplicada (ABA) para professores, cuidadores, acompanhantes e motoristas que atendem alunos com Transtorno do Espectro Autista (TEA) no município de Porto Velho. (PL 4728/2025, de aut. Ver. Pedro Geovar)",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-09-24",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28314",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2025-03362",
+   "short": "Lei 3362/2025",
+   "title": "Lei nº 3.362, de 19 de dezembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28721",
+   "first_law": "lei-2025-03362",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-19",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28721/lei_no_3.362_de_19.12.2025_san.expressa.pdf",
+     "sha256": "439c0a6f2e6965ee51b38945a501da13669d4a404b009ebc86907eb010c487ee",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.362, DE 19 DE DEZEMBRO DE 2025.\nAutoriza o Município de Porto Velho a denominar-se como Porto Velho a Capital Nacional da Pesca Esportiva.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Município de Porto Velho a denominar-se como Capital Nacional da Pesca Esportiva.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo poderá regulamentar esta Lei para fins de assegurar a sua fiel execução, definindo desde já a Secretaria Municipal de Turismo, Esporte e Lazer Trabalho - SEMTEL como responsáveis por estabelecer parcerias com Instituições de Pesquisa, Associações de Pesca e Organização de turismo sustentável para desenvolvimento de certificações, treinamentos e promoção da atividade, bem como pela execução, fiscalização e implantação do calendário anual de pesca esportiva nesta Capital.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 20/12/2025, às 12:47, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.362, de 19 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-01047",
+   "short": "LC 1047/2025",
+   "title": "Lei Complementar nº 1.047, de 19 de dezembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28717",
+   "first_law": "lc-2025-01047",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-19",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28717/lei_comp.no1.047_de_19.12.2025.pdf",
+     "sha256": "5259a37744f795604026f61b0b54e3f1a9aee8d08adff8d287c5f2c27c39902f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 1.047, DE 19 DE DEZEMBRO DE 2025.\nDispõe sobre a concessão de abono-FUNDEB/TEC ao pessoal de apoio técnico do Grupo Educacional, como medida excepcional e transitória destinada a contribuir ao cumprimento do disposto no Art. 212-A, inciso XI da Constituição Federal e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica concedido o Abono-FUNDEB/TEC ao pessoal de apoio da educação de que trata o art. 5º, incisos III, IV e V da Lei Complementar nº 360, de 4 de setembro de 2009 e que trata o art. 1º da Lei Complementar nº 778, de 4 de setembro de 2019, que estejam em efetivo exercício e lotados na Secretaria Municipal de Educação - SEMED, em caráter provisório, excepcional e de parcela única, que contribui para metas estabelecidas do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais de Educação - FUNDEB.\nParágrafo único. O valor destinado ao pagamento do incentivo previsto no caput, será de R$ 500,00 (quinhentos reais), utilizando recursos vinculados à Educação, será oriundo do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais de Educação - FUNDEB e cota parte da Educação relativos ao exercício de 2025.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Abono-FUNDEB/TEC previsto nesta lei não incorpora, para quaisquer efeitos, aos vencimentos ou vantagens recebidas pelos servidores beneficiados, não constitui base de incidência para cálculos de contribuição previdenciária, não gera direito adquirido e seu pagamento fica condicionado à disponibilidade financeira do Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei Complementar correrão por conta das dotações orçamentárias próprias da Secretaria Municipal de Educação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 20/12/2025, às 12:47, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 1.047, de 19 de dezembro de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-01044",
+   "short": "LC 1044/2025",
+   "title": "Lei Complementar nº 1.044, de 19 de dezembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28711",
+   "first_law": "lc-2025-01044",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-19",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28711/lei_complementar_no_1.044_de_19_de_dezembro_de_2025_sei.pdf",
+     "sha256": "5706f5054bad6194c85be21b20ee25ed2305061277b38fa5ffde32996b64b0ce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 1.044, DE 19 DE DEZEMBRO DE 2025.\nAltera a Lei Complementar nº 878, de 17 de dezembro de 2021, que institui o Código Tributário e de Rendas do Município de Porto Velho, e Lei Complementar nº 456, de 03 de maio de 2012, que instituiu a Nota Fiscal de Serviços Eletrônica (NFS-e), e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar nº 878, de 17 de dezembro de 2021, passa a vigorar com as seguintes alterações:\n\"Art. 77-A. Fica o Município de Porto Velho autorizado a integrar-se ao Cadastro Imobiliário Brasileiro (CIB), nos termos dos artigos 59, § 1º, III, § 2º, 256, 265 e 266, I, \"c\", todos da Lei Complementar nº 214, de 16 de janeiro de 2025, e da legislação pertinente. (NR) (...)\n"
+      },
+      "art-0110": {
+       "label": "Art. 110",
+       "kind": "article",
+       "text": "Art. 110. As omissões, incorreções, ou inexatidões verificadas após a ciência de qualquer dos instrumentos constitutivo definido no Art. 108 deste Código, e antes da submissão ao julgamento de primeira instância, cuja correção não importe mudança do sujeito passivo, inovação da motivação ou da penalidade aplicável, não constituem motivo de nulidade do ato, e serão sanadas, de ofício, pelo autor da peça básica, por meio da lavratura de nova Notificação de Lançamento, Notificação Fiscal de Lançamento ou Auto de Infração, cientificando-se o sujeito passivo e devolvendo-lhe prazo para impugnação, defesa ou pagamento do crédito tributário. (NR) (...)\n"
+      },
+      "art-0218": {
+       "label": "Art. 218",
+       "kind": "article",
+       "text": "Art. 218. O Imposto Predial e Territorial Urbano (IPTU) deverá ser pago até 05 de abril de cada ano, podendo ser parcelado em até 10 (dez) parcelas, nos termos do Regulamento. (NR) (...)\n§ 2º No caso de parcelamento do valor do tributo, as prestações serão mensais e sucessivas, com vencimento da primeira parcela no dia 05 de fevereiro de cada ano, cujo valor de quota parcelada não poderá ser inferior a 1 (uma) UPF. (NR) (...)\n"
+      },
+      "art-0264": {
+       "label": "Art. 264",
+       "kind": "article",
+       "text": "Art. 264. (...) (...)\nX - As pessoas físicas ou jurídicas tomadoras dos serviços de construção civil especificados nos subitens 7.02, 7.04 e 7.05, da Lista de Serviços, cujo prestador seja pessoa física. (NR) (...)\n"
+      },
+      "art-0274": {
+       "label": "Art. 274",
+       "kind": "article",
+       "text": "Art. 274. (...) (...)\n§ 6º Poderão ser adotados regramentos específicos para compartilhamento de informações, dados, metodologia de apuração e adequação ao modelo da NFS-e a ser utilizado no Ambiente de Dados Nacional (ADN) e no Módulo de Apuração Nacional (MAN), em decorrência da implantação do Imposto Sobre Bens e Serviços (IBS), inclusive na fase de transição, conforme previsto em normas nacionais e disciplinadas em Regulamento. (NR) (...)\n"
+      },
+      "art-0306": {
+       "label": "Art. 306",
+       "kind": "article",
+       "text": "Art. 306. (...) (...)\n§ 2º A retificação da declaração por iniciativa do próprio declarante obedecerá ao seguinte regime: (NR)\nI - quando visar exclusivamente à redução ou exclusão de tributo sem alteração das condições do licenciamento, só será admitida mediante comprovação do erro em que se funde, antes de notificado o lançamento, com abertura de processo específico; (NR)\nII - quando decorrer de erro material na declaração prestada no sistema integrador de licenciamento poderá ser requerida a qualquer tempo, independentemente de notificação de lançamento, nos termos do § 3º deste artigo. (NR)\n§ 3º A retificação da declaração validada no sistema integrador produzirá efeitos para fins de revisão do lançamento tributário, nos termos do art. 149 do Código Tributário Nacional, preservada a competência da Administração Tributária Municipal. (NR) (...)\n"
+      },
+      "art-0318": {
+       "label": "Art. 318",
+       "kind": "article",
+       "text": "Art. 318. (...)\n§ 1º As taxas de serviços relativas à coleta, transporte, tratamento e destinação final de resíduos sólidos domiciliares deverão ser pagas até 05 de abril de cada ano. (NR)\n§ 2º As taxas de serviços de que tratam o caput deste artigo poderão ser pagas em cota única ou em até 10 (dez) parcelas mensais e sucessivas, as prestações serão mensais e sucessivas, com vencimento da primeira parcela no dia 05 de fevereiro de cada ano, cujo valor de quota parcelada não poderá ser inferior a 1 (uma) UPF. (NR)\"\nArt. 2º Renumerar o parágrafo único e acrescer o § 2º ao Art. 83 da Lei Complementar nº 878, de 17 de dezembro de 2021, passa a vigorar com as seguintes alterações:\n\"Art. 83. (...)\n§ 1º A fiscalização, a auditoria e o lançamento tributários competem exclusivamente, aos servidores integrantes do cargo de Auditor Fiscal da Receita Municipal, pertencente à carreira específica da Administração Tributária, em conformidade com suas competências. (NR)\n§ 2º Sem prejuízo do disposto no §1º deste artigo, as vistorias, aferições, medições e demais atos administrativos que precedem ou que são supervenientes ao lançamento tributário poderão ser realizados por outros servidores integrantes ou não integrantes da Administração Tributária, observadas as normas que regulamentam suas atribuições, resguardadas por responsabilidades e o compromisso de manutenção da confidencialidade e sigilo de dados e informações aos quais tenha acesso em razão das atividades desempenhadas. (NR)\"\nArt. 3º A Lei Complementar nº 456, de 03 de maio de 2012, passa a vigorar com as seguintes alterações:\n\"Art. 1º (....) (...)\n§ 8º O contencioso decorrente de autuações previstas nesta Lei Complementar obedecerá ao rito estabelecido na Lei Complementar n° 878, de 17 de dezembro de 2021, ou em norma superveniente que a vier substituir, inclusive de âmbito nacional, em relação à implementação do Imposto Sobre Bens e Serviços (IBS).\n(NR)\n§ 9º A Nota Portovelhense passa a incorporar todos os \"campos\" definidos no leiaute da Nota Fiscal de Serviços Eletrônica Nacional (NFS-e), observando-se os regramentos específicos e restritos para a utilização do emissor próprio, enquanto mantido, e as integrais adequações ao modelo nacional, em havendo a opção pelo emissor nacional. (NR)\"\nArt. 2º (...)\nParágrafo único. (...) (...)\nIII - as pessoas físicas que tomarem serviços de Microempreendedor Individual (MEI), enquadradas no regime de arrecadação definido na Lei Complementar nº 123, de 14 de dezembro de 2006 e suas alterações, os quais efetuam o recolhimento do ISSQN de forma unificada e mensal por meio do Documento de Arrecadação do Simples Nacional (DAS-MEI); (NR) (...)\nArt. 3º O crédito a que se refere o Art. 2° desta Lei Complementar poderá ser utilizado pelo tomador do serviço pessoa física, exclusivamente, para abatimento de até 30% (trinta por cento) do valor do Imposto Predial e Territorial Urbano (IPTU), conforme disciplinado no Regulamento. (NR)\"\nArt. 4º As alterações promovidas na Lei Complementar nº 456, de 03 de maio de 2012, passam a produzir seus efeitos a partir de 1º de janeiro de 2026.\nArt. 5º Esta Lei Complementar entra em vigor na data de sua publicação.\nArt. 6º Revoga-se o § 7º do Art. 1º, da Lei Complementar nº 456, de 03 de maio de 2012.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 1.044, de 19 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-01042",
+   "short": "LC 1042/2025",
+   "title": "Lei Complementar nº 1.042, de 8 de dezembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28662",
+   "first_law": "lc-2025-01042",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-09",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28662/lei_com._no_1.042_de_08.12._2025.sancionada.pdf",
+     "sha256": "2bb8c0a4b122aa9a375741a95cf23aa39ba47424a88ce527c4959fe8daa49b66",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 1.042, DE 08 DE DEZEMBRO DE 2025.\nAltera a Lei Complementar nº 1.003, de 07 de março de 2025, para dispor sobre a forma de pagamento da Ajuda de Custo para Atividade Delegada Municipal - ACADM, o prazo para repasse dos convênios e incluir os Bombeiros Militares do Estado de Rondônia entre os profissionais autorizados a exercer atividades delegadas no âmbito municipal.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprova e eu sanciono a seguinte:\nLEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar nº 1.003, de 07 de março de 2025, passa a vigorar com as seguintes alterações:\n\"Art. 1º Fica instituída, no âmbito do Município de Porto Velho, a Ajuda de Custo para Atividade Delegada Municipal - ACADM, destinada exclusivamente à cobertura de transporte, locomoção urbana e alimentação dos Policiais Militares, Policiais Penais, Policiais Civis e Bombeiros Militares do Estado de Rondônia que, de forma voluntária, desempenharem atividades de competência municipal, por força de convênio ou instrumento de cooperação celebrado entre o Estado de Rondônia e o Município de Porto Velho. (NR)\n§ 1º A Atividade Delegada Municipal será desenvolvida exclusivamente fora do horário regular de expediente e das escalas normais de serviço dos Policiais Militares, Bombeiros Militares, Policiais Penais e Policiais Civis, nos dias de folga, feriados e finais de semana. (NR) …………………………………………………………………………………………\n§ 3º O período em que os policiais e bombeiros exercerem as atividades de que trata esta lei, fora do horário regular de expediente e das escalas normais de serviço, não gerará a percepção de adicional de serviços extraordinários ou de diárias, bem como não poderá ser convertida em folga. (NR) …………………………………………………………………………………………\n§ 5º Somente Policiais Militares, Bombeiros Militares, Policiais Penais e Policiais Civis que estejam em pleno exercício de suas funções poderão exercer as atividades de que trata esta Lei. (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As atividades exercidas pelos profissionais mencionados no art. 1º, no âmbito da ACADM, deverão estar estritamente compatíveis com as atribuições legais e institucionais do respectivo cargo, sem prejuízo da jornada ordinária, e respeitado o disposto em regulamento.\n(NR)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Município de Porto Velho formalizará convênio com o Estado de Rondônia para regulamentar a atuação dos Policiais Militares, Bombeiros Militares, Policiais Penais e Policiais Civis na Atividade Delegada Municipal, observando as seguintes diretrizes: (NR)\nI - a definição clara das atribuições dos Policiais Militares, Bombeiros Militares, Policiais Penais e Policiais Civis no âmbito municipal, respeitando os limites constitucionais de sua atuação; (NR) …………………………………………………………………………………………\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O pagamento da ACADM será realizado diretamente pelo Município de Porto Velho, de forma individualizada aos Policiais Militares, Bombeiros Militares, Policiais Penais e Policiais Civis participantes, mediante crédito bancário próprio, conforme previsto no respectivo convênio e regulamentação específica. (NR)\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Para compensação pelo uso de viaturas e equipamentos da Polícia Militar, Bombeiro Militar, Polícia Penal e Polícia Civil nas atividades da Atividade Delegada Municipal, será repassado o valor de até 9% (nove por cento) da Unidade Padrão Fiscal (UPF) por hora trabalhada de cada Policial Militar, Penal e Civil que desempenhar a atividade delegada municipal, respectivamente, aos seguintes fundos: (NR) …………………………………………………………………………………………\nIV - Fundo Especial do Corpo de Bombeiros Militar do Estado de Rondônia - FUNESBOM.\n(NR)\nParágrafo único. O repasse financeiro relativo à execução do convênio do exercício anterior deverá ocorrer, impreterivelmente, até o mês de abril do ano subsequente, de modo a garantir a continuidade administrativa e a regularidade orçamentária do programa. (NR)\"\nArt. 2º O Poder Executivo regulamentará esta Lei Complementar, no que couber, no prazo de 30 (trinta) dias, disciplinando, entre outros aspectos, credenciamento, termo de adesão, controle e validação de horas, calendário de pagamento, glosa e devolução, fiscalização e prestação de contas.\nArt. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 08/12/2025, às 16:52, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 1.042, de 8 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03347",
+   "short": "Lei 3347/2025",
+   "title": "Lei nº 3.347, de 27 de novembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28643",
+   "first_law": "lei-2025-03347",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-04",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28643/lei_no_3347.pdf",
+     "sha256": "1078d1f06f280bbe0a98bd40ce441943a0812b8a0fd36c610697d4c1a60c22d3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.347, DE 27 DE NOVEMBRO DE 2025 Dispõe sobre o Plano Plurianual do Município de Porto Velho para o quadriênio 2026 a 2029.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO, usando da atribuição que lhe é conferida pelo inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho, FAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte Lei:\nDO PLANEJAMENTO GOVERNAMENTAL E DO PLANO PLURIANUAL\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Esta Lei institui o Plano Plurianual do município de Porto Velho para o quadriênio 2026 a 2029, em cumprimento ao disposto no art. 165, § 1º, da Constituição Federal e no art. 128, Inciso I, da Lei Orgânica do Município de Porto Velho, que define para o período os programas com seus objetivos, indicadores e respectivas ações, metas e montantes de recursos a serem aplicados em despesas de capital e outras delas decorrentes e nas despesas de duração continuada, na forma dos Anexos I, II, III, IV, V e VI.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Plano Plurianual está estruturado por programas dos Poderes Executivo e Legislativo, alinhados aos Eixos Estratégicos, Diretrizes e Macro Objetivos e às orientações gerais da administração municipal que compõem a sua Dimensão Estratégica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Para cumprimento da legislação que disciplina o Plano Plurianual e para efeito desta Lei, entende-se por:\nI - dimensão estratégica a visão de futuro para o município, com seus eixos de desenvolvimento, as diretrizes e objetivos estratégicos que o governo municipal pretende alcançar nos próximos quatro anos, orientando o desenvolvimento e a implementação das políticas públicas por meio dos programas elaborados no Plano.\nII - objetivo do programa: os resultados que se pretendem alcançar com a implementação dos Programas;\nIII - programa: conjunto articulado de ações visando à solução de problemas, aproveitamento de oportunidade e concretização de um objetivo comum, mensurado por indicadores e desdobrando-se em:\na) programa finalístico: resulta em bens e/ou serviços ofertados diretamente à sociedade;\nb) programa de apoio, manutenção e serviços: aquele voltado para a oferta de bens e serviços à administração municipal, para a gestão de políticas públicas, gestão de pessoal e para apoio administrativo;\nc) programas especiais: é o instrumento que reúne as ações cujas despesas não contribuem para a manutenção, expansão ou aperfeiçoamento das ações de governo, não resulta em um produto e não geram contraprestação direta sob a forma de bens ou serviços.\nIV - ação: operações das quais resultam bens e serviços que concorrem para atender aos objetivos de um programa, classificando-se em:\na) projeto: conjunto de operações das quais resulta um produto sendo limitado ao tempo;\nb) atividade: conjunto de operações que se realizam de modo contínuo e permanente, sendo que delas resulta um produto;\nc) operações especiais: as despesas que não contribuem para a manutenção das ações de governo, das quais não resulta um produto e que não geram contraprestação direta sob a forma de bens ou serviços;\nd) parcerias: ações executadas com instituições privadas e outros entes da federação que não envolvam recursos orçamentários.\nDA GESTÃO\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Os programas definidos nesta Lei e nas que a alterarem constituem a unidade básica de gestão do Plano Plurianual.\n§ 1º. Cabe aos Poderes Executivo e Legislativo definirem a forma de gerenciamento dos programas.\n§ 2º. São elementos essenciais para o gerenciamento dos programas: o gerente, o monitoramento contínuo, a gestão de restrições, a avaliação e a revisão.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. O monitoramento e avaliação sistemática do Plano Plurianual contribuirão para o aperfeiçoamento continuo dos programas que constituem o mesmo, a fim de promover modificações de concepção e execução que assegurem a obtenção dos resultados dos resultados planejados.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. A avaliação dos Programas Finalísticos constantes do Plano Plurianual terá caráter permanente e será divulgada anualmente até o final do primeiro quadrimestre de cada exercício, a partir dos dados do exercício anterior fornecidos pelos gerentes de programas das Unidades Orçamentárias executoras.\nParágrafo único. A avaliação dos Programas Finalísticos de que trata o \"caput\" deste artigo deverá ser efetivada a partir das análises:\nI - da execução física e financeira das ações constantes dos orçamentos fiscal, da seguridade social e do orçamento de investimento das empresas;\nII - da execução física e financeira das parcerias;\nIII - do gerenciamento das restrições enfrentadas;\nIV - dos resultados alcançados.\nDA REVISÃO\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. O Plano Plurianual deverá ser revisado, necessariamente, quando ocorrerem:\nI - modificação nas realidades sociais, econômica e financeira do Município e, consequentemente, na estruturação do gasto público;\nII - alterações na legislação que tratem ou tenham interferências substanciais nas finanças públicas.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. A alteração ou exclusão dos programas definidos nesta Lei ou a inclusão de novos programas deverá ser realizada por meio de lei de revisão do Plano ou de lei específica.\nParágrafo único. A inclusão a que se refere o \"caput\" deste artigo fica condicionada à evidência do problema que se deseja enfrentar, o aproveitamento de uma oportunidade ou a demanda da sociedade a ser atendida com o programa, devendo observar as disposições constantes do art. 17 da Lei Complementar nº 101, de 4 de maio de 2000, e conter, no mínimo:\nI - denominação e objetivo do programa;\nII - indicadores de avaliação;\nIII - ações e metas físicas e financeiras a serem atingidas;\nIV - indicação das fontes dos recursos que financiarão o programa.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. A inclusão, a alteração ou a exclusão de ações, de produtos, metas e naturezas de despesas constantes dos programas do Plano Plurianual, quando envolverem recursos do orçamento fiscal, da seguridade social e de investimentos de empresas, poderão ser realizadas a cada exercício, por meio das regras definidas pela lei de diretrizes orçamentárias e pela lei orçamentária anual, por meio de seus créditos.\n§ 1º. A inclusão, a alteração e a exclusão de que trata o \"caput\" deste artigo realizar-se-ão em conformidade com o objetivo e o público-alvo do programa e com a observância ao disposto no art.17 da Lei Complementar nº 101, de 4 de maio de 2000.\n§ 2º. As ações que requeiram investimento que ultrapasse um exercício financeiro não poderão ser incluídas na forma estabelecida neste artigo, em observância ao disposto no § 5º do art. 5º da Lei Complementar nº 101, de 2000.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10º",
+       "kind": "article",
+       "text": "Art. 10º. Fica o Poder Executivo autorizado a:\nI - efetuar adequações, quando se fizerem necessárias, nos indicadores dos programas;\nII - alterar as ações que não envolvam recursos do orçamento fiscal, da seguridade social e de investimento das empresas.\nDA PRIMEIRA INFÂNCIA E DA AGENDA TRANSVERSAL DOS DIREITOS DE CRIANÇAS E ADOLESCENTES\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. As Políticas Públicas destinadas à Primeira Infância - Marco Legal da Primeira Infância (Lei nº 13.257/2016) podem ser apoiadas, direta ou indiretamente, pelos Programas constantes no anexo VI desta Lei, destinados às áreas articuladas de Saúde, Educação e Assistência e Inclusão Social.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12.Considera-se Agenda Transversal um conjunto de políticas públicas de diferentes áreas, articuladas para enfrentar problemas complexos que afetam crianças e adolescentes no município.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. A Agenda Transversal de que trata o artigo anterior terá como foco a promoção e a garantia de direitos de crianças e adolescentes, consoante o Estatuto da Criança e do Adolescente e demais normas aplicáveis.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14 O Município terá o prazo de 120 (cento e vinte) dias, a contar da publicação desta Lei, para elaborar e divulgar oficialmente a Agenda Transversal de que trata esta Lei.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito do Município Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 01/12/2025, às 10:15, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.347, de 27 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03346",
+   "short": "Lei 3346/2025",
+   "title": "Lei nº 3.346, de 25 de novembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28606",
+   "first_law": "lei-2025-03346",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-26",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28606/leino3.346de25denovembrode2025..pdf",
+     "sha256": "7bd614fedcc3b877811c53fa82b6d3780a85607c4b42e22511238c678a1fb076",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.346, DE 25 DE NOVEMBRO DE 2025.\nDeclara a Bíblia Sagrada como Patrimônio Cultural e Imaterial do Município de Porto Velho e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte:\nLEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada a Bíblia Sagrada como patrimônio cultural e imaterial do Município de Porto Velho, em reconhecimento à sua relevância histórica, literária e formativa para os cidadãos porto-velhenses.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Público Municipal, por meio dos órgãos competentes, poderá desenvolver ações de valorização, preservação e divulgação da Bíblia Sagrada como bem cultural e imaterial do Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A declaração prevista nesta Lei não implica imposição religiosa, respeitando o princípio da laicidade do Estado e os direitos à liberdade de crença e de consciência.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação, revogando-se disposições em contrário.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4870/2025.\nAutoria: Vereador Pedro Geovar.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 27/11/2025, às 00:20, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.346, de 25 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-01040",
+   "short": "LC 1040/2025",
+   "title": "Lei Complementar nº 1.040, de 24 de novembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28613",
+   "first_law": "lc-2025-01040",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-24",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28613/leicomplementarnaa1.040de24denovembrode2025ver.adrianogomes.pdf",
+     "sha256": "49c4776f6cec73c1af4c2ad461e759e41f85a0896acc228cf172e145df5a41e4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 1.040 DE 24 DE NOVEMBRO DE 2025 \"Altera o art. 277 da Lei Complementar nº 138, de 22 de dezembro de 2001 - Código Municipal de Meio Ambiente, para estabelecer critérios diferenciados para a aplicação de penalidades administrativas a agricultores familiares e pequenos produtores rurais. \" FAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador FRANCISCO GEDEÃO BESSA HOLANDA DE NEGREIROS, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nL E I COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O inciso XX do art. 277 da Lei Complementar nº 138, de 28 de dezembro de 2001 - Código Municipal do Meio Ambiente, passa a vigorar com a seguinte redação:\n\"Art.277.............................................................................................................................. ...\n........................................................................................................................................\nXX - Fazer uso do fogo em áreas agropastoris sem autorização regulamentada em Lei Municipal, expedida pelo órgão competente ou em desacordo com a obtida: Pena:\nmulta de 50 (cinquenta) Unidades Padrão Fiscal do Município (UPF-PVH), por hectare ou fração.\na) Nas pequenas propriedades enquadradas como agricultura familiar, o valor da multa será reduzido para 10 (dez) Unidades Padrão Fiscal do Município, por hectare ou fração.\nb) A aplicação da multa aos produtores referidos na alínea anterior deverá ser precedida de notificação e advertência por escrito na primeira infração, salvo em caso de reincidência ou dano ambiental grave, devidamente justificado em relatório técnico. \" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei Complementar entra em vigor na data de sua publicação.\nCâmara Municipal de Porto Velho, 24 de novembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 1.040, de 24 de novembro de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03341",
+   "short": "Lei 3341/2025",
+   "title": "Lei nº 3.341, de 19 de novembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28590",
+   "first_law": "lei-2025-03341",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-21",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28590/lei_no_3.341_de_19_de_novembro_de_2025..pdf",
+     "sha256": "c0975848242ae4e616ffa6cb60d8398e9c4745637d440164ef9ed823598bb1ed",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.341, DE 19 DE NOVEMBRO DE 2025.\nAltera a Lei nº 3.044, de 14 de junho de 2023, que autoriza o Poder Executivo a contratar operação de crédito com o Banco do Brasil S/A e/ou Caixa Econômica Federal, ampliando o objeto de aplicação dos recursos.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei nº 3.044, de 14 de junho de 2023, passa a vigorar com as seguintes alterações:\n\"Art. 1º Fica o Poder Executivo autorizado a contratar operação de crédito junto ao Banco do Brasil S/A e/ou Caixa Econômica Federal, até o valor de R$ 35.000.000,00 (trinta e cinco milhões de reais) para renovação e expansão no parque de iluminação pública, destinados à redução do consumo de energia e aumento da eficiência do sistema de iluminação pública do Município de Porto Velho, bem como, para aplicação em investimento em infraestrutura e demais despesas de capital, observada a legislação vigente, em especial as disposições da Lei Complementar Federal nº 101, de 04 de maio de 2000 - Lei de Responsabilidade Fiscal.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 24/11/2025, às 10:26, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.341, de 19 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03340",
+   "short": "Lei 3340/2025",
+   "title": "Lei nº 3.340, de 19 de novembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28589",
+   "first_law": "lei-2025-03340",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-24",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28589/lei_no_3.340_de_19_de_novembro_de_2025..pdf",
+     "sha256": "c83d3d05c642f943146d33b6575a96de7168eb26282b7dc33201c0e8346b5bd8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.340, DE 19 DE NOVEMBRO DE 2025.\nDispõe sobre o Serviço de Inspeção Municipal de Produtos de Origem Vegetal no Município de Porto Velho, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO, usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI :\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS DISPOSIÇÕES GERAIS\nArt. 1º Fica instituído, no âmbito do Município de Porto Velho, o Serviço de Inspeção Municipal de Produtos de Origem Vegetal (SIMPOV), destinado à inspeção sanitária de atividades de industrialização, beneficiamento e comercialização de produtos de origem vegetal.\n§ 1º A instituição do SIMPOV observa o disposto no art. 23, incisos II, VI e VII, da Constituição Federal, bem como nas Leis Federais nº 9.972, de 25 de maio de 2000, e nº 14.515, de 29 de dezembro de 2022.\n§ 2º O Serviço de Inspeção Municipal dos Produtos de Origem Vegetal - SIMPOV, de que trata o caput deste artigo, fica vinculado ao Departamento de Inspeção de Produtos de Origem Animal e Vegetal - DIPOAV, subordinada à Secretaria Municipal de Agricultura, Pecuária e Abastecimento - SEMAGRIC.\n§ 3º A responsabilidade pela execução das atividades de inspeção e fiscalização de produtos de origem vegetal, seus subprodutos, resíduos de valor econômico em geral é do Departamento de Inspeção de Produtos de Origem Animal e Vegetal - DIPOAV.\n§ 4º A inspeção e a fiscalização de Produtos de Origem Vegetal serão exercidas em relação às condições higiênico-sanitárias e tecnológica dos estabelecimentos que se dediquem ao processamento, preparo, manipulação, fracionamento, conservação, industrialização, produção, padronização, envasilhamento e armazenamento, com finalidade comercial ou industrial de produtos de origem vegetal, seus subprodutos, resíduos de valor econômico que não estejam previstos na competência reguladora da Agência Nacional de Vigilância Sanitária - ANVISA.\n§ 5º São sujeitos à inspeção e fiscalização os estabelecimentos que trabalhem com os produtos abaixo relacionados:\nI - frutas;\nII - hortaliças;\nIII - cereais;\nIV - grãos;\nV - polpas;\nVI - raízes, tubérculos e seus derivados (farinhas); e\nVII - todos os derivados de produtos vegetais, os minimamente processados e inclusive os de origem extrativista.\n§ 6º Se houver outra área para inspeção e fiscalização, não especificada nos incisos I, II, III, IV, V e VI, e que apresentem interesse restrito ao município será normatizada em instrumento à parte.\n§ 7º Em se tratando de agricultura familiar, de acordo com a Lei Federal nº 11.326, de 24 de julho de 2006, no que se refere à produção de sucos e polpas, será seguido o disposto no Decreto Federal nº 10.026, de 25 de setembro de 2019.\n§ 8º A inspeção, fiscalização e controle sob o aspecto higiênico-sanitário e tecnológico dos estabelecimentos produtores de vinhos, derivados da uva e do vinho e bebidas em geral desde a produção até a comercialização ficam sob responsabilidade do Ministério da Agricultura, Pecuária e Abastecimento - MAPA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A implantação do Serviço de Inspeção Municipal de Produtos de Origem Vegetal - SIMPOV, obedecerá às normas dispostas nesta Lei, em consonância com as prioridades de saúde pública e abastecimento da população, bem como instruções, normas e legislações que venham a garantir a saúde pública.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficará a cargo do Secretário Municipal de Agricultura, Pecuária e Abastecimento, onde estiver alocada o Departamento de Inspeção de Produtos de Origem Animal e Vegetal, fazer cumprir as normas constantes nesta Lei, bem como outras que venham a ser implantadas por meio de dispositivos legais, que digam respeito à Inspeção Sanitária e Tecnológica dos estabelecimentos contemplados no Art. 1º desta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Além deste regulamento os outros que virão por força deste artigo, seguindo as atualizações do MAPA, poderão abranger as seguintes áreas:\nI - classificação do estabelecimento;\nII - condições e exigências para registro;\nIII - higiene dos estabelecimentos;\nIV - inspeção e reinspeção de todos os produtos, subprodutos e matérias primas de origem vegetal, durante as diferentes fases da comercialização, da produção ou industrialização;\nV - padronização dos produtos industrializados de origem vegetal;\nVI - registro de rótulos; e\nVII - análises laboratoriais.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Para os fins desta Lei, entende-se por estabelecimento de produtos de origem vegetal e seus derivados, qualquer instalação ou local nos quais são produzidos, recebidos, manipulados, elaborados, transformados, preparados, processados, fabricados, conservados, armazenados, depositados, acondicionados, embalados e rotulados, com finalidade comercial ou industrial, nas propriedades rurais ou não, com instalações adequadas para produção, preparo, industrialização, como as unidades de beneficiamento, as propriedades rurais, as fábricas de condimentos, conservas, e outras.\nParágrafo único. A simples designação \"estabelecimento\" abrange todos os tipos e modalidades de estabelecimentos previstos na classificação do presente Regulamento.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DOS ESTABELECIMENTOS DE PRODUTOS DE ORIGEM VEGETAL\nArt. 6º O registro dos estabelecimentos que trabalhem com os produtos relacionados no § 4º e § 5º do\nArt. 1º desta Lei, será realizado juntamente ao Departamento de Inspeção de Produtos de Origem Animal e Vegetal.\nParágrafo único. Os estabelecimentos de Produtos de Origem Vegetal não especificados e/ou aqueles que competem apenas à inspeção municipal deverão seguir norma complementar.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A licença de qualquer estabelecimento de produtos de origem vegetal dependerá da prévia aprovação do projeto de construção e instalação pelo Poder Público Municipal, por meio do seu órgão competente.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA MATÉRIA-PRIMA\nArt. 8º As matérias-primas a serem utilizadas pelos estabelecimentos referidos no § 4º e § 5º do Art. 1º desta Lei, deverão apresentar rastreabilidade de produção.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º A água utilizada para a irrigação da lavoura e/ou para lavagem dos vegetais deverá ser de boa procedência e livre de qualquer contaminante nocivo à saúde humana desde a sua captação, depósito e utilização final.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Só poderão ser adicionados aditivos coadjuvantes ou outras substâncias permitidas na legislação vigente.\nParágrafo único. Os aditivos coadjuvantes na tecnologia de produção deverão possuir registro no órgão competente e formulado até as proporções máximas permitidas pela legislação vigente.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. No caso de uso de agrotóxicos, o vegetal tratado com os mesmos só poderá ser utilizado como matéria-prima para alimentação depois de decorrido o período de carência recomendado pelo fabricante.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS ANÁLISES LABORATORIAIS\nArt. 12. A periodicidade e o tipo das análises laboratoriais dos produtos, água e outros a serem efetuados pelo estabelecimento registrado serão definidos pelo Serviço de Inspeção Municipal e controle de qualidade, observando a legislação pertinente.\n§ 1º Para realização das análises referentes a produtos de origem vegetal, o Serviço de Inspeção Municipal poderá utilizar laboratórios da rede oficial e/ou credenciados, caso necessário.\n§ 2º A coleta de análises oficial é obrigatória, definida e realizada de acordo com cronograma realizado pelo responsável do SIM.\n§ 3º É de responsabilidade exclusiva do estabelecimento a realização de análises laboratoriais constantes nesta Lei.\n§ 4º As análises laboratoriais deverão ser realizadas por laboratório autorizado e de idoneidade comprovada, e compreenderão as análises de composição, físico-química, microscópica e microbiológica, quando couber.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "## CAPÍTULO V DAS INFRAÇÕES E DAS PENALIDADES\nArt. 13. As infrações, medidas cautelares e penalidades previstas nesta Lei serão as mesmas estabelecidas pelo Ministério da Agricultura e Pecuária - MAPA, nos seguintes diplomas legais e regulamentares, e suas atualizações:\nI - Lei Federal nº 9.972, de 25 de maio de 2000;\nII - Decreto Federal nº 6.268, de 22 de novembro de 2007;\nIII - Lei Federal nº 8.918, de 14 de julho de 1994; e\nIV - Decreto Federal nº6.871, de 4 de junho de 2009.\nParágrafo único. A aplicação das penalidades não afasta, quando cabível, a responsabilidade civil e criminal do infrator.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. As infrações e multas, sem prejuízo das demais sanções previstas em legislação específica, poderão, no âmbito dos processos administrativos, ser reduzidas ou convertidas, total ou parcialmente, em:\nI - execução compulsória de atividades de educação sanitária; ou\nII - realização de investimentos corretivos no estabelecimento.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DOS PROCESSOS ADMINISTRATIVOS\nArt. 15. As normas e instruções referidas neste Capítulo disciplinam o processo das autuações, das defesas e dos recursos, estabelecendo prazos, procedimentos e competências.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. O Auto de Infração é o documento gerador do Processo Administrativo Punitivo e deverá ser lavrado em 3 (três) vias ou de forma digital, pelo fiscal do SIM com precisão, clareza, sem rasuras, sem emendas ou borrões, nos termos e modelos expedidos, devendo conter:\nI - nome do autuado, seu endereço, e-mail, bem como os demais elementos necessários à sua qualificação e identificação civil;\nII - data, local e hora na qual a irregularidade foi verificada;\nIII - descrição da infração e dos dispositivos legais ou regulamentares infringidos;\nIV - assinatura do autuado ou na sua recusa a identificação e firma de duas testemunhas, dando-lhe ciência de que responderá pelo fato em processo administrativo;\nV - local, data e hora da autuação;\nVI - penalidades às quais o autuado está sujeito;\nVII - prazo e local para interposição e apresentação de defesa; e\nVIII - identificação e assinatura da autoridade autuante.\n§ 1º As incorreções ou omissões do Auto de Infração não acarretarão sua nulidade, quando nele constarem elementos suficientes para determinar com segurança a infração e possibilitar a defesa do autuado.\n§ 2º Havendo circunstâncias ou fatos impeditivos à lavratura do Auto de Infração no lugar onde as irregularidades foram verificadas, este documento poderá ser lavrado em qualquer outro local, neste caso encaminhando-o ao autuado pelas vias legais.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. O autuado deverá ser notificado do Auto de Infração e dos demais atos de fiscalização ou de inspeção das seguintes formas:\nI - pessoalmente, se esta forma de notificação não prejudicar a celeridade do procedimento ou se for inviável a notificação por outra via;\nII - por meios digitais de comunicação como e-mails e aplicativos de mensagens instantâneas para o responsável pelo estabelecimento e/ou representante contábil cadastrado;\nIII - por via postal, desde que exista distribuição domiciliária na localidade de residência ou sede do notificado, com o devido Aviso de Recebimento - AR; ou\nIV - pelo Diário Oficial, caso o notificado esteja em lugar incerto e não sabido.\n§ 1º No caso de o autuado ou as testemunhas se recusarem a firmar a notificação ou o Auto de Infração o fato deverá ser mencionado pela autoridade, no documento lavrado, remetendo-se ao interessado uma de suas vias, nos termos do especificado nos incisos I a III ou, no caso destas formas restarem infrutíferas, do inciso IV, todos deste artigo.\n§ 2º No caso de publicação em Diário Oficial, especificado no inciso IV deste artigo, irá se considerar efetivada a notificação 5 (cinco) dias após a publicação.\n§ 3º Auto de infração poderá ser acompanhado de relatório técnico elaborado pelo fiscal que fez a infração para melhor esclarecimento do fato.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. A autoridade autuante é plenamente responsável pelas declarações que fizer nos documentos fiscais de sua lavra, estando sujeito às penalidades, por falta grave, em casos de falsidade ou omissão dolosa, em conduta apurada na forma regulamentar prevista.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Lavrado o Auto de Infração a autoridade autuante deverá:\nI - fornecer cópia da autuação ao proprietário pelo estabelecimento ou a quem o representa, informando-o do prazo concedido para contestar os motivos que o fundamentam e as penalidades a que está sujeito;\nII - vencido o prazo, apresentada ou não a defesa à autuação, remeter os autos acompanhados de relatório de ocorrência à Divisão de Controle e Análise Processual - DCAP; e\nIII - informar à DCAP a respeito do histórico do autuado no que se refere à observância das normas de defesa sanitária animal e vegetal.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. O autuado terá o prazo de 15 (quinze) dias do recebimento do Auto de Infração para apresentar sua defesa.\n§ 1º A contestação ou as razões de defesa do autuado deverão ser encaminhadas à DCAP, por meio do protocolo digital.\n§ 2º Todos os prazos mencionados nesta Lei são contados nos termos da legislação vigente, nos termos do disposto no ordenamento jurídico.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. A DCAP apreciará os aspectos técnicos relacionados à infração, bem como a defesa apresentada, onde poderá determinar o cumprimento de obrigações subsistentes por parte do autuado, encaminhando os autos ao Diretor do SIM.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. Uma vez realizadas as diligências necessárias pelo SIM, os autos serão encaminhados ao responsável pela DCAP, a qual proferirá sobre os fatos relacionados à autuação, lavrando decisão em primeira instância, em até 30 dias, nela discriminando os motivos determinantes.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. Da decisão de primeira instância cabe recurso ao Secretário Municipal de Agricultura, Pecuária e Abastecimento, interposto no prazo de 15 (quinze) dias a contar da ciência do autuado, da decisão final.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. Ao Secretário Municipal de Agricultura, Pecuária e Abastecimento, poderá solicitar parecer jurídico e procederá à análise detalhada dos fatos relacionados, até 30 dias, à autuação e depois lavrará a decisão absolutória ou condenatória julgando em segunda instância, nela discriminando os motivos determinantes de sua decisão final.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. Os valores de multas geradas serão cobrados pela Secretaria Municipal de Economia - SEMEC.\nParágrafo único. As infrações e multas, sem prejuízo das demais sanções previstas em legislação específica, dentro dos processos administrativos, as multas podem ser reduzidas ou convertidas, total ou parcialmente, em execução compulsória de atividades de educação sanitária ou de investimentos corretivos no estabelecimento.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DAS OBRIGAÇÕES\nArt. 26. Ficam os estabelecimentos, de que trata esta Lei, obrigados a:\nI - cumprir e fazer cumprir todas as exigências contidas nesta Lei;\nII - fornecer, quando necessário ou solicitado, material adequado e suficiente para a execução dos trabalhos de inspeção;\nIII - Identificar e manter profissional habilitado no conselho de classe, perante SIM;\nIV - acatar todas as determinações da inspeção sanitária e tecnológica, quanto ao destino dos produtos rejeitados;\nV - manter e conservar o estabelecimento de acordo com as normas desta Lei e suas atualizações;\nVI - recolher, se for o caso, todas as taxas de inspeção e outras que existam ou vierem a ser instituídas, de acordo com a legislação vigente; e\nVII - submeter-se à inspeção sanitária e tecnológica e acatar todas as exigências feitas pelo SIM.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "## CAPÍTULO VIII DA ORGANIZAÇÃO E DA ESTRUTURA DO SIM\nArt. 27. O Serviço de Inspeção Municipal dos Produtos de Origem Vegetal - SIMPOV, deverá dispor de pessoal técnico de nível superior (Engenheiro Agrônomo) e técnico de nível médio, em número adequado, devidamente capacitados para a realização de inspeção sanitária, tecnológica e fiscal, obedecendo à legislação vigente.\n§ 1º O pessoal técnico habilitado de nível superior, de que trata o caput deste artigo, será designado, por ato próprio do Poder Executivo, como fiscais, habilitados para desempenhar trabalhos de fiscalização no campo tecnológico e da higiene sanitária, tais como:\nI - inspecionar ambientes e estabelecimentos de alimentação e unidades de beneficiamento;\nII - auxiliar nas inspeções de agroindústrias, verificando o cumprimento das normas de higiene sanitária contidas na legislação em vigor;\nIII - proceder à fiscalização dos estabelecimentos de venda e produção de gêneros alimentícios, inspecionando a qualidade, o estado de conservação e as condições de armazenamento dos produtos oferecidos ao consumo;\nIV - realizar trabalhos e controles administrativos do serviço de inspeção;\nV - exercer atividades de planejamento, coordenação e execução das ações de fiscalização sanitária;\nVI - fiscalizar a qualidade das águas de uso coletivo; e\nVII - emitir laudos e pareceres sobre assuntos de sua responsabilidade.\n§ 2º Compete aos agentes do Serviço de Inspeção Municipal dos Produtos de Origem Vegetal - SIMPOV, os atos típicos de lançamento, arrecadação, controle e fiscalização das taxas instituídas por esta Lei, sem prejuízo do exercício da competência originária dos fiscais de Tributação Municipal para a prática dos atos de lançamento e fiscalização dos demais tributos de competência do Município.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. O SIM deve dispor de meios para registro de dados dos estabelecimentos e poderá solicitar a compilação de dados referentes à produção, industrialização e outros que porventura se tornem necessários.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29. O SIM deverá dispor de espaço físico, recursos e equipamentos necessários à execução das atribuições.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "## CAPÍTULO IX DAS DISPOSIÇÕES FINAIS\nArt. 30. Para fins do disposto nesta Lei, o Departamento de Inspeção Municipal contará com as seguintes instruções de trabalho, disponíveis no Site Oficial do Município, junto à Secretaria Municipal de Agricultura, Pecuária e Abastecimento - SEMAGRIC:\nI - inspeção e fiscalização;\nII - registro de estabelecimento;\nIII - registro de produtos e rótulos;\nIV - auto de infração e termos correlatos;\nV - análise físico-química de alimentos e água;\nVI - autocontrole;\nVII - cálculo de risco; e\nVIII - gestão de documentos.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. Os níveis de classificação de risco de estabelecimento do Serviço de Inspeção Municipal serão remetidos à Portaria no 196, de 8 de janeiro de 2021, do Ministério da Agricultura, Pecuária e Abastecimento e suas atualizações até regularização de norma municipal interna.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. Os produtos industrializados serão devidamente rotulados, conforme as determinações do SIM e no caso de cancelamento do registro ou do relacionamento será apreendida a rotulagem e recolhidos os materiais pertencentes ao SIM, além de documentos oficiais.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. Todos os ingredientes, aditivos e outros produtos que venham a compor os produtos elaborados deverão ter aprovação nos órgãos competentes do Ministério da Saúde.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34. As formulações utilizadas nos Produtos de Origem Vegetal deverão ser previamente aprovadas pelo SIM, seguindo os Regulamentos Técnicos de Identidade e Qualidade dos Produtos, estabelecidos pelo MAPA, ou conforme aprovação prévia do Serviço de Inspeção.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35. Sempre que possível, o Serviço de Inspeção Municipal dos Produtos de Origem Vegetal - SIMPOV deve facilitar a seus técnicos a realização de estágios e cursos, participação em seminários, fóruns e congressos relacionados com os objetivos desta Lei.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "Art. 36. De acordo com a necessidade e a gravidade da situação, o SIM poderá organizar, em conjunto com outros órgãos públicos, os serviços de fiscalização em nível de consumo.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37. A fiscalização exigirá a comprovação e a documentação da origem, bem como as condições de higiene das instalações, operações e equipamentos do estabelecimento.\nParágrafo único. Para rastreabilidade dos produtos e de acordo com a demanda de produção poderão ser solicitados relatórios de expedição.\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "Art. 38. Em casos de fraudes, adulterações e falsificações ou outras situações que julgar necessário, o SIM poderá solicitar um regime especial de fiscalização.\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "Art. 39. Sempre que necessário, o presente regulamento poderá ser revisto e modificado, de acordo com as atualizações do MAPA.\n"
+      },
+      "art-0040": {
+       "label": "Art. 40",
+       "kind": "article",
+       "text": "Art. 40. Os estabelecimentos que na data da publicação estiverem funcionando de forma irregular terão prazo de 90 (noventa) dias para apresentar a documentação necessária ao seu registro.\n"
+      },
+      "art-0041": {
+       "label": "Art. 41",
+       "kind": "article",
+       "text": "Art. 41. As despesas decorrentes desta Lei serão atendidas através de dotações orçamentárias próprias.\n"
+      },
+      "art-0042": {
+       "label": "Art. 42",
+       "kind": "article",
+       "text": "Art. 42. Ato do Poder Executivo poderá regulamentar a matéria no que for necessário.\n"
+      },
+      "art-0043": {
+       "label": "Art. 43",
+       "kind": "article",
+       "text": "Art. 43. Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 24/11/2025, às 10:22, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.340, de 19 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-01039",
+   "short": "LC 1039/2025",
+   "title": "Lei Complementar nº 1.039, de 19 de novembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28588",
+   "first_law": "lc-2025-01039",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-24",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28588/lei_complementar_no_1.039_de_19_de_novembro_de_2025.pdf",
+     "sha256": "d6cdc3eb09256f8e4ed989c6705447e2db1f98d979a2e788bf955312a8572142",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 1.039, DE 19 DE NOVEMBRO DE 2025.\nCria a Corregedoria e Ouvidoria da Guarda Municipal de Porto Velho e altera a Lei Complementar nº 1.012, de 12 de maio de 2025, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida nos arts.\n87, inciso IV, art. 106, caput, §§ 1º a 4º, e art. 104 da Lei Orgânica do Município de Porto Velho e com fundamento na Lei Federal nº 13.022, de 8 de agosto de 2014.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar nº 1.012, de 12 de maio de 2025, passa a vigorar com as seguintes alterações:\n\"Art.\n1º .................................................................................................................\n..............................................................................................................................\n§ 4º A Guarda Municipal de Porto Velho terá como dirigente máximo o Comandante da Guarda Municipal, subordinado ao Secretário Municipal de Segurança, Transporte e Mobilidade, indicado e nomeado em cargo comissionado pelo Prefeito Municipal, cujo vencimento corresponderá ao DAS-12 do Anexo III da Lei Complementar 1.000, de 07 de janeiro de 2025, de livre nomeação e exoneração pelos primeiros quatro anos de atividades da Guarda Municipal, após o que obedecerá ao disposto no art. 15 da Lei nº 13.022 de 8 de agosto de 2014 quanto ao provimento por membro efetivo do quadro de carreira. (NR) ..........................................................................................................\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O ingresso no cargo de Guarda Municipal dar-se-á exclusivamente por meio de concurso público de provas e títulos, conforme definido em edital, observando-se o disposto nesta Lei Complementar. (NR) ……………………………………………………………………………………………\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º …………………………………………………………….……………………..\n§ 12. Para ocupação dos cargos em todos os níveis de carreira da Guarda Municipal, deverá ser observado o percentual mínimo para o sexo feminino, nunca inferior a 10% (dez por cento) das vagas disponíveis. (NR)\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. .................................................................................................................\nI - um representante da Corregedoria da Guarda Municipal, que a presidirá; (NR) ……………………………………………………………………………………………\nIII - um representante do Comando da Guarda Municipal. (NR) ……………………………………………………………………………………………\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. .................................................................................................................\n§ 1º A lista com os profissionais aptos à progressão funcional será elaborada pelo Corregedor da Guarda Municipal e encaminhada à Secretaria Municipal de Administração (SEMAD), que homologará as promoções no prazo máximo de 60 (sessenta) dias. (NR) ……………………………………………………………………………………………\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. O vencimento dos Guardas Municipais será fixado conforme tabela constante no Anexo Único desta Lei Complementar, observando-se o quantitativo máximo de 500 vagas. (NR)\nParágrafo único. As progressões salariais e promoções dentro da carreira da Guarda Municipal obedecerão a critérios de tempo de serviço, capacitação profissional e desempenho individual, conforme estabelecido em regulamento próprio. (NR) ……………………………………………………………………………………………\n"
+      },
+      "art-0040": {
+       "label": "Art. 40",
+       "kind": "article",
+       "text": "## CAPÍTULO XIII DA CORREGEDORIA DA GUARDA MUNICIPAL PORTO VELHO\nArt. 40. A Corregedoria da Guarda Municipal de Porto Velho, órgão, próprio, permanente, autônomo e com atribuições de investigação e auditoria, destinado à apuração de infrações disciplinares atribuídas aos servidores integrantes do quadro da Guarda Municipal de Porto Velho, ficando subordinada diretamente ao Secretário Municipal de Segurança, Trânsito e Mobilidade. (NR) ……………………………………………………………………………………………\n"
+      },
+      "art-0041": {
+       "label": "Art. 41",
+       "kind": "article",
+       "text": "Art. 41. O cargo de Corregedor da Guarda Municipal de Porto Velho, lotado na SEMTRAN - Secretaria Municipal de Segurança, Trânsito e Mobilidade do Município de Porto Velho, do Estado de Rondônia, é indicado e nomeado em cargo comissionado pelo Prefeito Municipal, dependente de prévia aprovação da Câmara de Vereadores, cujo vencimento corresponderá ao DAS-12 do Anexo III da Lei Complementar 1.000, de 07 de janeiro de 2025, devendo ser brasileiro de reputação ilibada, com formação em segurança, defesa social ou Direito com experiência profissional comprovada de 03 (três) anos. (NR)\n"
+      },
+      "art-0042": {
+       "label": "Art. 42",
+       "kind": "article",
+       "text": "Art. 42. O Corregedor da Guarda Municipal terá mandato de dois anos, permitidas duas reconduções. (NR)\n§ 1º A perda do cargo de Corregedor, no curso do mandato, somente poderá ocorrer em decorrência de renúncia, de sentença judicial transitada em julgado ou de decisão definitiva em processo administrativo disciplinar. (NR)\n§ 2º Será considerada justa causa para a perda de cargo a inobservância dos deveres e proibições funcionais, bem como a comprovada prática de ato de improbidade administrativa ou crime contra a Administração Pública durante a vigência do mandato. (NR)\n§ 3º Para fins do disposto neste artigo, cabe ao Prefeito determinar a instauração de processo administrativo disciplinar a ser conduzido por comissão especial e determinar, por decreto, o afastamento preventivo e, por fim, a perda do mandato, se for o caso. (NR)\n§ 4º O Corregedor poderá solicitar a exoneração da função a qualquer tempo. § 5º O Corregedor-Geral será auxiliado por 02 (dois) servidores efetivos da Secretaria Municipal de Segurança, Trânsito e Mobilidade de sua indicação, um dos quais, na qualidade de substituto em seus impedimentos ou ausências legais, deverá ser estável no serviço público. (NR)\n"
+      },
+      "art-0043": {
+       "label": "Art. 43",
+       "kind": "article",
+       "text": "Art. 43. O Corregedor da Guarda Municipal de Porto Velho é autoridade competente para determinar a instauração de processo disciplinar destinado a apurar a responsabilidade de servidor efetivo do quadro da Guarda Municipal de Porto Velho, por infração praticada no exercício de suas atribuições ou que tenha relação com as atribuições do cargo em que se encontre investido, a quem compete ainda: (NR)\nI - exercer a chefia da Corregedoria da Guarda Municipal de Porto Velho com atribuições de orientação e fiscalização das atividades funcionais e conduta dos membros, bem como designar a composição das comissões sindicante e processante; (NR)\nII - dirigir, planejar, coordenar e supervisionar as atividades, assim como distribuir os serviços da Corregedoria da Guarda Municipal; (NR)\nIII - apurar as infrações disciplinares atribuídas aos guardas municipais integrantes da Guarda Municipal de Porto Velho; (NR)\nIV - arquivar e manter sob sua guarda todas as sindicâncias e processos administrativos disciplinares instaurados no âmbito da Guarda Municipal concluso, após as providências cabíveis, para referências quando necessários; (NR)\nV - promover estudos e propor sugestões em colaboração com os demais órgãos da administração, objetivando aprimorar o serviço da Guarda Municipal de Porto Velho; (NR)\nVI - elaborar e publicar, anualmente, relatório de suas atividades; (NR)\nVII - realizar seminários, pesquisas, cursos e instruções acerca de assuntos de interesses da Guarda Municipal, no que tange às questões de ética e condutas disciplinares; (NR)\nVIII - decidir, preliminarmente, sobre as representações ou denúncias fundamentadas que receber, indicando as providências cabíveis; (NR)\nIX - manifestar-se sobre assuntos de natureza disciplinar que devam ser submetidos à apreciação do Secretário Municipal de Segurança, Trânsito e Mobilidade; (NR)\nX - apreciar as representações que lhe forem dirigidas relativamente à atuação irregular de guardas municipais integrantes da Guarda Municipal de Porto Velho, e, do mesmo modo, aos Guardas Municipais cedidos a outros órgãos; (NR)\nXI - promover, quando as circunstâncias assim o exigirem, a realização de diligências, levantamento e investigações dos integrantes da Guarda Municipal que estiverem envolvidos em qualquer situação que contrarie as legislações as quais estejam subordinados; (NR)\nXII - avocar, excepcional e fundamentadamente, processos administrativos disciplinares e sindicâncias administrativas instauradas para a apuração de infrações administrativas atribuídas a guardas municipais integrantes da Guarda Municipal de Porto Velho; (NR)\nXIII - responder às consultas formuladas pelos órgãos da administração pública sobre assuntos de sua competência; (NR)\nXIV - aplicar penalidades disciplinares quando se tratar de suspensão de até 30 (trinta) dias ou repreensão;(NR)\nXV - propor ao Comandante Geral da Guarda Municipal correições a respeito das condutas e procedimentos dos guardas municipais; (NR)\nXVI - proceder, pessoalmente, às correições nas comissões sindicante e processante que lhe são subordinadas; (NR)\nXVII - solicitar pedidos de perícia, laudos técnicos e outros procedimentos que se fizerem necessários junto aos órgãos competentes inclusive fora do âmbito da administração municipal; e (NR)\nXVIII - requisitar, junto às demais secretarias do Município ou qualquer outro órgão, entidade ou instituições privadas, informações e documentos necessários ao desenvolvimento dos trabalhos da Corregedoria. (NR)\nParágrafo único. Aplica-se à Corregedoria da Guarda Municipal de Porto Velho as disposições gerais dos procedimentos administrativos apuratórios a que se refere o Capítulo I do Título V da Complementar nº 385 de 01 de julho de 2010. (NR)\n"
+      },
+      "art-0044": {
+       "label": "Art. 44",
+       "kind": "article",
+       "text": "Art. 44. As comissões sindicante e processante serão presididas pelo Corregedor Geral ou por 1 (um) dos servidores municipais, auxiliares da Corregedoria e integrada por mais 2 (dois) Guardas Municipais, de classe igual ou superior à do indiciado. (NR)\n§ 1º Os membros da Comissão exercerão tais funções sem prejuízo das atribuições de seus cargos, respeitando sempre, como prioritário, o tempo dedicado às reuniões e audiências designadas pelo presidente. (NR)\n§ 2º A Comissão somente poderá funcionar com a presença de todos os seus membros.(NR)\n§ 3º A comissão processante terá como secretário servidor designado pelo seu presidente, podendo a indicação recair em um de seus membros. (NR)\n§ 4º Não poderá participar da comissão de sindicância ou do processo disciplinar: (NR)\nI - cônjuge, companheiro ou parente de membros da mesma comissão, consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau. (NR)\nII - cônjuge, companheiro ou parente do indiciado ou sindicado, consanguíneo. (NR)\n§ 5º É defeso ao membro da comissão processante exercer suas funções em procedimento disciplinar, quando houver atuado na sindicância ou no inquérito administrativo relativo ao procedimento do exercício de pretensão punitiva, sendo designados outros membros para esse fim.\n(NR)\n"
+      },
+      "art-0045": {
+       "label": "Art. 45",
+       "kind": "article",
+       "text": "Art. 45. A apuração das infrações será feita mediante sindicância ou processo administrativo, assegurados o contraditório e a ampla defesa. (NR)\n§ 1º Será instaurada sindicância quando a falta disciplinar, por sua natureza, possa determinar as penas de repreensão e suspensão de até 30 (trinta) dias. (NR)\n§ 2º Será obrigatório o processo administrativo quando a falta disciplinar, por sua natureza, possa determinar as penas de suspensão por período superior a 30 (trinta) dias, demissão, cassação de aposentadoria ou disponibilidade e destituição do cargo em comissão ou função comissionada. (NR)\n"
+      },
+      "art-0046": {
+       "label": "Art. 46",
+       "kind": "article",
+       "text": "Art. 46. A comissão exercerá suas atividades com independência e imparcialidade, assegurado o sigilo necessário à elucidação do fato ou exigido pelo interesse da administração. (NR)\n§ 1º As reuniões e as audiências das comissões terão caráter reservado. (NR)\n§ 2º As reuniões da comissão serão registradas em atas que deverão detalhar as deliberações adotadas. (NR)\n"
+      },
+      "art-0047": {
+       "label": "Art. 47",
+       "kind": "article",
+       "text": "Art. 47. É assegurado ao servidor o direito de acompanhar a sindicância ou o processo disciplinar pessoalmente ou por intermédio de procurador, arrolar e reinquirir testemunhas, produzir provas e contraprovas e formular quesitos, quando se tratar de prova pericial. (NR)\n§ 1º O presidente da comissão poderá denegar pedidos considerados impertinentes, meramente protelatórios, ou de nenhum interesse para o esclarecimento dos fatos. (NR)\n§ 2º Será indeferido o pedido de prova pericial, quando a comprovação do fato independer de conhecimento especial de perito. (NR)\n"
+      },
+      "art-0048": {
+       "label": "Art. 48",
+       "kind": "article",
+       "text": "Art. 48. As testemunhas serão intimadas a depor mediante mandado expedido pelo presidente da comissão, devendo 1(uma) via, com o ciente do interessado, ser juntada aos autos. (NR)\nParágrafo único. Se a testemunha for servidor público, a expedição do mandado será imediatamente comunicada ao chefe da repartição onde serve, com a indicação do dia e hora marcados para inquirição. (NR)\n"
+      },
+      "art-0049": {
+       "label": "Art. 49",
+       "kind": "article",
+       "text": "Art. 49. O depoimento será prestado oralmente e reduzido a termo, não sendo lícito à testemunha trazê-lo por escrito. (NR)\n§ 1º As testemunhas serão inquiridas separadamente. (NR)\n§ 2º Na hipótese de depoimentos contraditórios ou que se infirmem, proceder-se-á à acareação entre os depoentes, se houver relevância para esclarecimento dos fatos, a juízo da comissão processante.\n(NR)\n"
+      },
+      "art-0050": {
+       "label": "Art. 50",
+       "kind": "article",
+       "text": "Art. 50. Quando houver dúvida sobre a sanidade mental do acusado, a comissão proporá à autoridade competente que ele seja submetido a exame por junta médica oficial, da qual participe pelo menos um médico psiquiatra. (NR)\n§ 1º O incidente de sanidade mental será processado em autos apartados e apensos ao processo principal, após a expedição do laudo pericial. (NR)\n§ 2º A sindicância ou o processo disciplinar ficará suspenso, sem que corram quaisquer prazos, até o recebimento pela comissão do laudo expedido pela junta médica, salvo quanto às diligências e perícias que possam ser prejudicadas pelo adiamento e os demais atos que independem do resultado do exame médico. (NR)\n§ 3º Se a junta médica concluir que o acusado ou indiciado era, ao tempo da infração, imputável nos termos do art. 26 do Código Penal Brasileiro, o processo administrativo disciplinar será encerrado e arquivado os autos. (NR)\n§ 4º Continuando o estado de insanidade mental do acusado, a autoridade instauradora adotará as providências necessárias para o encaminhamento do mesmo ao serviço médico para fins de exame para concessão de licença para tratamento de saúde, por período não excedente a 24 (vinte e quatro) meses. (NR)\n§ 5º Se a Junta Médica concluir que a doença mental sobreveio à infração, o processo continuará suspenso até que o servidor se restabeleça, quando então retomará o seu curso, ficando assegurada a faculdade de o acusado reinquirir as testemunhas que porventura houverem prestado depoimento sem a sua presença. (NR)\n"
+      },
+      "art-0051": {
+       "label": "Art. 51",
+       "kind": "article",
+       "text": "Art. 51. Na hipótese de o relatório da sindicância ou do processo disciplinar concluir que a infração está capitulada como ilícito penal, a autoridade competente deverá encaminhar cópia integral dos autos ao Ministério Público, ficando trasladado na repartição. (NR)\n"
+      },
+      "art-0052": {
+       "label": "Art. 52",
+       "kind": "article",
+       "text": "Art. 52. A sindicância, de caráter contraditório, como meio sumário de verificação de infração disciplinar, se desenvolverá da seguinte forma: (NR)\nI - instauração da Comissão Sindicante por ato do Corregedor da Guarda Municipal; (NR)\nII - citação do sindicado para interrogatório, oportunidade em que oferecerá defesa prévia, na qual poderá arrolar testemunhas, e indicar as provas que pretender produzir; (NR)\nIII - oitiva de testemunhas da denúncia e da defesa, até o máximo de 3 (três) para cada uma;(NR)\nIV - prazo de 5 (cinco) dias para a apresentação de razões finais; (NR)\nV - relatório da Comissão Sindicante, com sugestão sobre a solução que entender adequada; e (NR)\nVI - julgamento pela autoridade competente, que proferirá decisão no prazo de 15 (quinze) dias.\n(NR)\n"
+      },
+      "art-0053": {
+       "label": "Art. 53",
+       "kind": "article",
+       "text": "Art. 53. Verificada na fase de julgamento a existência de falta punível com penalidade mais grave do que aquela prevista no art. 43, XV, o Corregedor, em despacho, determinará a providência constante no art. 45 § 2º, expedindo a respectiva portaria. (NR)\n"
+      },
+      "art-0054": {
+       "label": "Art. 54",
+       "kind": "article",
+       "text": "Art. 54. Da sindicância poderá resultar: (NR)\nI - arquivamento do processo; (NR)\nII - aplicação de penalidade de repreensão ou suspensão por período igual ou\nIII - instauração de processo disciplinar. (NR)\n§ 1º A sindicância precederá ao processo administrativo disciplinar no caso de não haver elemento de convicção suficiente para a imediata instauração do segundo procedimento. (NR)\n§ 2º O prazo para conclusão da sindicância não excederá 30 (trinta) dias, podendo ser prorrogado por igual período, a critério da autoridade instauradora. (NR)\n§ 3º Ocorrendo a situação prevista no § 1º deste artigo, os autos da sindicância integrarão o processo administrativo disciplinar como peça informativa. (NR)\n§ 4º Aplica-se à sindicância, no que couber, as disposições do processo administrativo disciplinar previstas nesta Lei Complementar. (NR)\n"
+      },
+      "art-0055": {
+       "label": "Art. 55",
+       "kind": "article",
+       "text": "Art. 55. O processo disciplinar é o instrumento destinado a apurar responsabilidade de servidor por infração praticada no exercício de suas atribuições, ou que tenha relação com as atribuições do cargo em que se encontre investido. (NR)\n"
+      },
+      "art-0056": {
+       "label": "Art. 56",
+       "kind": "article",
+       "text": "Art. 56. O processo disciplinar se desenvolve nas seguintes fases: (NR)\nI - instauração, com a publicação do ato que constituir a comissão; (NR)\nII - inquérito administrativo, que compreende instrução, indiciação, defesa e relatório; (NR)\nIII - julgamento. (NR)\n"
+      },
+      "art-0057": {
+       "label": "Art. 57",
+       "kind": "article",
+       "text": "Art. 57. O prazo para a conclusão do processo administrativo disciplinar não excederá 60 (sessenta) dias, contados da data de publicação do ato que constituir a comissão, admitida a sua prorrogação por igual prazo, quando as circunstâncias o exigirem. (NR)\n"
+      },
+      "art-0058": {
+       "label": "Art. 58",
+       "kind": "article",
+       "text": "Art. 58. O processo disciplinar poderá ser suspenso, a pedido ou de ofício, por decisão do Corregedor da Guarda Municipal até a conclusão da instrução do processo criminal ou civil conduzida pelo Poder Judiciário em primeira instância, quando imprescindível para o resguardo do interesse público municipal. (NR)\n§ 1º A suspensão do processo se dará sem prejuízo da realização antecipada de perícias, diligências e coletas de outras provas. (NR)\n§ 2º As provas do processo judicial poderão ser utilizadas no processo administrativo disciplinar.\n(NR)\n"
+      },
+      "art-0059": {
+       "label": "Art. 59",
+       "kind": "article",
+       "text": "Art. 59. Aplica-se aos procedimentos administrativos instaurados pela Corregedoria da Guarda Municipal de Porto Velho o Título V da Lei Complementar nº 385 de 01 de julho de 2010, no que couber. (NR)\n"
+      },
+      "art-0060": {
+       "label": "Art. 60",
+       "kind": "article",
+       "text": "## CAPÍTULO XIV DA OUVIDORIA DA GUARDA MUNICIPAL DE PORTO VELHO (NR)\nArt. 60. A Ouvidoria da Guarda Municipal de Porto Velho, órgão permanente, autônomo e independente em relação ao Comando da Guarda Municipal, com atribuições de receber, examinar e encaminhar reclamações, sugestões, elogios e denúncias acerca da conduta de seus dirigentes e integrantes e das atividades do órgão, propor soluções, oferecer recomendações e informar os resultados aos interessados, garantindo-lhes orientação, informação e resposta. (NR)\n"
+      },
+      "art-0061": {
+       "label": "Art. 61",
+       "kind": "article",
+       "text": "Art. 61. O cargo de Ouvidor da Guarda Municipal de Porto Velho, lotado na SEMTRAN - Secretaria Municipal de Segurança, Trânsito e Mobilidade do Município de Porto Velho, do Estado de Rondônia, é indicado e nomeado em cargo comissionado pelo Prefeito Municipal, dependente de prévia aprovação da Câmara de Vereadores, cujo vencimento corresponderá ao DAS-10 do Anexo III da Lei Complementar 1.000, de 07 de janeiro de 2025, devendo ser brasileiro de reputação ilibada, com formação de nível superior e experiência profissional comprovada de 03 (três) anos. (NR)\n"
+      },
+      "art-0062": {
+       "label": "Art. 62",
+       "kind": "article",
+       "text": "Art. 62. O Ouvidor da Guarda Municipal terá mandato de dois anos, permitidas duas reconduções.\n(NR)\n§ 1º A perda do cargo de Ouvidor no curso do mandato, somente poderá ocorrer em decorrência de renúncia, de sentença judicial transitada em julgado ou de decisão definitiva em processo administrativo disciplinar. (NR)\n§ 2º Será considerada justa causa para a perda de cargo a inobservância dos deveres e proibições funcionais, bem como a comprovada prática de ato de improbidade administrativa ou crime contra a Administração Pública durante a vigência do mandato. (NR)\n§ 3º Para fins do disposto neste artigo, cabe ao Prefeito determinar a instauração de processo administrativo disciplinar a ser conduzido por comissão especial e determinar, por decreto, o afastamento preventivo e, por fim, a perda do mandato, se for o caso. (NR)\n§ 4º O Ouvidor poderá solicitar a exoneração da função a qualquer tempo. (NR)\n§ 5º No caso de licença ou afastamento temporário do Ouvidor, deverá assumir suas atribuições um servidor indicado pelo Ouvidor, com anuência do Secretário Municipal de Segurança, Trânsito e Mobilidade. (NR)\n"
+      },
+      "art-0063": {
+       "label": "Art. 63",
+       "kind": "article",
+       "text": "Art. 63. Ao Ouvidor da Guarda Municipal de Porto Velho compete: (NR)\nI - receber, examinar e encaminhar reclamações, sugestões, elogios e denúncias acerca da conduta dos dirigentes e integrantes da Guarda Municipal e das atividades do órgão; (NR)\nII - propor soluções, oferecer recomendações e informar os resultados aos interessados, garantindo-lhes orientação, informação e resposta;\nIII - realizar diligências na Guarda Municipal, conjuntamente com o Corregedor da Guarda, sempre que necessário para o desenvolvimento de seus trabalhos; (NR)\nIV - manter sigilo sobre denúncias e reclamações, bem como sobre sua fonte; (NR)\nV - disponibilizar serviço gratuito, por meio de telefone ou internet, destinado a receber denúncias ou reclamações relacionadas à Guarda Municipal; (NR)\nVI - sugerir e propor ao Secretário Municipal de Segurança, Trânsito e Mobilidade a realização de apurações de toda e qualquer denúncia que possa caracterizar, ao menos em tese, atos ilegais; (NR)\nVII - encaminhar as denúncias dos guardas municipais diretamente à Corregedoria da Guarda Municipal para as providências cabíveis; (NR)\nVIII - apoiar tecnicamente a representação da Secretaria Municipal de Segurança, Trânsito e Mobilidade junto aos sistemas administrativos de ouvidoria; (NR)\nIX - realizar, promover e participar de seminários, pesquisas e cursos versando assuntos de interesse da ouvidoria; e (NR)\nX - manter atualizado arquivo de documentação relativa às reclamações, denúncias e sugestões recebidas.(NR)\n"
+      },
+      "art-0064": {
+       "label": "Art. 64",
+       "kind": "article",
+       "text": "## CAPÍTULO XV DAS DISPOSIÇÕES FINAIS\nArt. 64. Aplicam-se aos Guardas Municipais, no que couber, as disposições do Estatuto dos Servidores Municipais de Porto Velho, bem como as normas específicas desta Lei Complementar e regulamentos complementares expedidos pelo Comando da Guarda Municipal, sendo-lhes imperativa a observância ao Regime Disciplinar instituído no Título IV da Lei Complementar nº 385 de 01 de julho de 2010. (NR)\nParágrafo único. Em caso de conflito normativo, prevalecerão as disposições específicas desta Lei Complementar, desde que compatíveis com a regulamentação geral de criação, organização e competências da Guarda Municipal de Porto Velho. (NR)\n"
+      },
+      "art-0065": {
+       "label": "Art. 65",
+       "kind": "article",
+       "text": "Art. 65. Aplica-se à Guarda Municipal de Porto Velho o prescrito no art. 15 da Lei Federal nº 13.022, de 8 de agosto de 2014. (NR)\n"
+      },
+      "art-0066": {
+       "label": "Art. 66",
+       "kind": "article",
+       "text": "Art. 66. O Chefe do Poder Executivo poderá expedir regulamentos complementares para assegurar o fiel cumprimento das disposições desta Lei Complementar, incluindo normas sobre avaliação de desempenho, critérios de progressão funcional e atividades relacionadas à formação e capacitação dos integrantes. (NR)\n"
+      },
+      "art-0067": {
+       "label": "Art. 67",
+       "kind": "article",
+       "text": "Art. 67. Os valores previstos nesta Lei Complementar serão objeto de reajuste nas mesmas datas e índices da revisão geral prevista no art. 37, inciso X, da Constituição Federal. (NR)\n"
+      },
+      "art-0068": {
+       "label": "Art. 68",
+       "kind": "article",
+       "text": "Art. 68. Fica o Poder Executivo autorizado a abrir créditos adicionais na forma dos Arts. 41 a 43, ambos da Lei Federal nº 4.320, de 17 de março de 1964, bem como a proceder alterações orçamentárias nas leis do plano plurianual, diretrizes orçamentárias e orçamento anual, para atender às disposições constitucionais e infralegais previstas na Constituição Federal, de 05 de outubro de 1988, e para atender as despesas decorrentes da aplicação desta Lei Complementar.\n(NR)\n"
+      },
+      "art-0069": {
+       "label": "Art. 69",
+       "kind": "article",
+       "text": "Art. 69. A aplicação desta Lei Complementar não poderá acarretar incremento de despesa que supere o disposto no limite legal de gastos com pessoal definido no parágrafo único do art. 22 da Lei Complementar Federal nº 101, de 4 de maio de 2000 - Lei de Responsabilidade Fiscal (LRF). (NR)\n"
+      },
+      "art-0070": {
+       "label": "Art. 70",
+       "kind": "article",
+       "text": "Art. 70. Esta Lei Complementar entra em vigor na data de sua publicação. (NR)\"\nArt. 2º O Anexo Único da Lei Complementar nº 1.012, de 12 de maio de 2025, passa a vigorar com a redação constante no Anexo Único desta Lei Complementar.\nArt. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito ANEXO ÚNICO (Anexo Único da Lei Complementar nº 1.012, de 12 de maio de 2025) QUADRO DE NÍVEIS E REMUNERAÇÃO Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 24/11/2025, às 10:26, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 1.039, de 19 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-01037",
+   "short": "LC 1037/2025",
+   "title": "Lei Complementar nº 1.037, de 19 de novembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28586",
+   "first_law": "lc-2025-01037",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-24",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28586/lei_complementar_no_1.037_de_19_de_novembro_de_2025..pdf",
+     "sha256": "7ebac27fadd09922a1241be16f5590a6b15296fcf8a2a16f8266ba9c142d86a1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 1.037, DE 19 DE NOVEMBRO DE 2025.\nAcrescenta a alínea \"g\" ao inciso I do Art. 272 da Lei Complementar nº 878, de 17 de dezembro de 2021, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte:\nLEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica acrescido ao inciso I do Art. 272 da Lei Complementar nº 878, de 17 de dezembro de 2021, a alínea \"g\", que passa a vigorar com a seguinte redação:\n"
+      },
+      "art-0272": {
+       "label": "Art. 272",
+       "kind": "article",
+       "text": "Art. 272. .......................................................................................\nI- ..................................................................................................\n......................................................................................................\ng) os serviços diálise e nefrologia, destinados ao tratamento de pacientes com insuficiência renal crônica nas modalidades de hemodiálise e diálise peritoneal, desde que atividade econômica correspondente principal seja registrada sob o CNAE 8640-2/03.\nArt. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei Complementar nº 1415/2025 Autoria: Vereador Dr. Breno Mendes Documento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 24/11/2025, às 10:26, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 1.037, de 19 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03335",
+   "short": "Lei 3335/2025",
+   "title": "Lei nº 3.335, de 3 de novembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28520",
+   "first_law": "lei-2025-03335",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-05",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28520/lei_no_3.335_de_03_de_novembro_de_2025.pdf",
+     "sha256": "55ea0c16ad925c236cd62864cd2d07ad9a71adeed747dca81e4239db5e14045e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.335, DE 03 DE NOVEMBRO DE 2025.\nAutoriza o uso de drones nas ações de prevenção e combate ao mosquito Aedes aegypti no Município de Porto Velho e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a utilizar Veículos Aéreos Não Tripulados (VANTs), popularmente denominados drones, nas ações de prevenção e combate ao mosquito Aedes aegypti, transmissor da dengue, zika e chikungunya, no âmbito do Município de Porto Velho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os drones poderão ser utilizados para as seguintes finalidades:\nI - Mapeamento aéreo de imóveis fechados, terrenos baldios, áreas muradas, telhados e regiões de difícil acesso;\nII - Identificação remota de focos de proliferação do mosquito, tais como reservatórios de água, calhas, piscinas abandonadas e recipientes acumuladores de água; e\nIII - Apoio à aplicação de larvicidas biológicos e produtos autorizados pela vigilância sanitária, em locais previamente identificados.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As operações de drones deverão observar integralmente as normas da Agência Nacional de Aviação Civil (ANAC), do Departamento de Controle do Espaço Aéreo (DECEA) e da legislação vigente quanto à proteção de dados pessoais, à privacidade e à responsabilidade administrativa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo poderá firmar convênios, parcerias ou termos de cooperação com universidades, órgãos públicos, empresas privadas e organizações da sociedade civil, visando à implementação das ações previstas nesta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4814/2025.\nAutoria: Vereador Dr. Breno Mendes.\nDocumento assinado eletronicamente por Sergio Murilo Lemos Paraguassu Filho, Chefe de Gabinete, em 05/11/2025, às 17:19, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 05/11/2025, às 17:26, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.335, de 3 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03334",
+   "short": "Lei 3334/2025",
+   "title": "Lei nº 3.334, de 3 de novembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28519",
+   "first_law": "lei-2025-03334",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-05",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28519/lei_no_3.334_de_03_de_novembro_de_2025.pdf",
+     "sha256": "a696c116d5a13b48d14cd2675023f3da9ca4e77f5225f7285872251b4a5cc4eb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.334, DE 03 DE NOVEMBRO DE 2025.\nInstitui o dia municipal do(a) Farmacêutico(a) a ser comemorado anualmente no dia 20 de janeiro, no âmbito do município de Porto Velho.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Dia Municipal do Farmacêutico a ser comemorado anualmente no dia 20 de janeiro.\nParágrafo único. A data mencionada passará a constar no Calendário Oficial de eventos do Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A data de que trata o artigo anterior será comemorada anualmente com reuniões, palestras, seminários e outros eventos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4922/2025.\nAutoria: Vereador Dr. Breno Mendes.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 05/11/2025, às 17:22, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.334, de 3 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03333",
+   "short": "Lei 3333/2025",
+   "title": "Lei nº 3.333, de 3 de novembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28518",
+   "first_law": "lei-2025-03333",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-05",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28518/lei_no_3.333_de_03_de_novembro_de_2025..pdf",
+     "sha256": "74df30c302a49527abb185ae16694cc56234dc8d4a47dc5fea4ae906f7947566",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.333, DE 03 DE NOVEMBRO DE 2025.\nInstitui a Campanha Municipal de Conscientização: Criança Não Namora! Nem de Brincadeira!\", e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Campanha Municipal de Conscientização: Criança Não Namora! Nem de Brincadeira!\", a ser realizada anualmente na semana do dia 12 de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Campanha Municipal de Conscientização: Criança Não Namora! Nem de Brincadeira!\", tem como objetivos, dentre outros:\nI - Conscientizar a população em geral, em particular crianças, pais e educadores, sobre a importância de entender a necessidade da criança aproveitar sua infância com plenitude;\nII - Alertar pais, professores e a sociedade como um todo sobre os riscos de expor as crianças a condutas próprias da idade adulta, especialmente, quando o assunto são as relações amorosas;\nIII - Orientar as famílias, educadores e alunos a reconhecerem que a relação entre meninos e meninas menores de idade, deve ser de amizade;\nIV - VETADO.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º VETADO.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º VETADO.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4849/2025.\nAutoria: Vereador Nilton Souza.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 05/11/2025, às 17:23, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.333, de 3 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03332",
+   "short": "Lei 3332/2025",
+   "title": "Lei nº 3.332, de 3 de novembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28517",
+   "first_law": "lei-2025-03332",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-05",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28517/lei_no_3.332_de_03_de_novembro_de_2025..pdf",
+     "sha256": "d42c4724ca68fe08343a7a5bb7b7cb69da27fc44c4ac4697ee42ab2fc9e6eea1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.332, DE 03 DE NOVEMBRO DE 2025.\nInstitui o Ceasa Digital no Município de Porto Velho como plataforma de comercialização agropecuária e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Porto Velho, o Ceasa Digital, plataforma eletrônica destinada à comercialização direta de produtos agropecuários entre produtores locais e consumidores finais, com objetivo de fomentar a economia local, reduzir intermediários e promover o acesso tecnológico no setor rural.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Ceasa Digital terá as seguintes finalidades:\nI - Incentivar a venda direta de produtos agrícolas, promovendo preços justos e competitividade local;\nII - Fortalecer os pequenos produtores e agricultores familiares do município;\nIII - Promover a digitalização do comércio agropecuário por meio de site e aplicativo móvel;\nIV - Integrar serviços de entrega, informações de safra e apoio técnico à cadeia de produção;\nV - Garantir segurança e transparência nas operações realizadas pela plataforma.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º VETADO:\nI - VETADO;\nII - VETADO;\nIII - VETADO.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º VETADO.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Ceasa Digital deverá seguir os padrões da Lei Geral de Proteção de Dados (Lei nº 13.709/2018), garantindo a privacidade e a segurança das informações dos usuários.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4832/2025.\nAutoria: Vereador Dr. Breno Mendes da Silva Farias (Fiscal do Povo).\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 05/11/2025, às 17:37, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.332, de 3 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03331",
+   "short": "Lei 3331/2025",
+   "title": "Lei nº 3.331, de 3 de novembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28515",
+   "first_law": "lei-2025-03331",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-03",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28515/lei_no_3.331_03_de_novembro_de_2025..pdf",
+     "sha256": "fc01f0a93e0db3e228333d4362a6a6fb0b41cbddaff20f88a484c9abfb2748c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.331, 03 DE NOVEMBRO DE 2025.\nFica autorizada a criação de Política de Prevenção e Combate às Amputações em Pacientes Diabéticos no município de Porto Velho e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizada a criação no âmbito do município de Porto Velho, a Política de Prevenção e Combate às Amputações em Pacientes Diabéticos, decorrentes do diabetes, que será desenvolvida nos termos desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Política de Prevenção e Combate às Amputações em Pacientes Diabéticos tem como diretrizes:\nI - instituir o direito ao portador de diabetes, em toda a rede de saúde pública, privada e filantrópica do município, de ter os pés examinados em toda consulta médica, independente da especialidade com encaminhamento a um especialista no caso de pé de risco, inclusive crianças;\nII - desenvolver ações fundamentais de divulgação para difundir a prevenção e detecção continua de lesões em fase inicial nos pés de pacientes diabéticos que possam levar ao risco de infecções e amputações;\nIII - assistir a pessoa acometida de diabetes, com acompanhamento sistemático da evolução e do controle do diabetes nesses pacientes;\nIV - treinar os profissionais de saúde que atuam na atenção primária para realizarem o exame no pé diabético, promover a disseminação de informação e o debate a respeito da importância de cuidar dos pés juntamente com setores civis organizados e voltados para o controle da incidência de amputações decorrentes do diabetes;\nV - estimular por meio de campanhas anuais a necessidade do autoexame dos pés e de realização de exames especializados nas unidades e centros especializados de atenção a saúde visando a detecção do diabetes;\nVI - afixar cartazes informativos nas unidades de saúde, escolas, igrejas, pontos de atendimento ao público da administração pública de maneira permanente, destacando quais cuidados devem ser dispensados aos pés rotineiramente, especialmente nos pacientes portadores de diabetes;\nVII - realizar uma campanha de conscientização anual, com material de divulgação, realização de palestras, debates, inserção de conteúdo escolar e ações de abordagem para exames dos pés em toda a rede municipal, incluindo pais e familiares de alunos das escolas públicas e privadas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As iniciativas voltadas para a prevenção e detecção do pé diabético serão organizadas juntamente com entidades da sociedade civil organizada de tal forma que as campanhas possam atingir o maior número possível de pessoas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º VETADO.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4827/2025.\nAutoria: Vereadora Ellis Regina.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 05/11/2025, às 17:39, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.331, de 3 de novembro de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03330",
+   "short": "Lei 3330/2025",
+   "title": "Lei nº 3.330, de 3 de novembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28510",
+   "first_law": "lei-2025-03330",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-05",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28510/lei_no_3.330_de_03_de_novembro_de_2025.pdf",
+     "sha256": "15ed4bb158d51d5810ffef2d62602660f603e1aadef0493bb423bf72076a97f8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.330, DE 03 DE NOVEMBRO DE 2025.\nInstitui o Programa \"Conhecendo Minha Cidade\" no âmbito do Município de Porto Velho - RO, com o objetivo de promover a valorização do patrimônio histórico, cultural e ambiental local junto aos estudantes da rede pública municipal de ensino, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Porto Velho - RO, o Programa \"Conhecendo Minha Cidade\", destinado a promover a valorização do patrimônio histórico, cultural e ambiental local junto aos estudantes da rede pública municipal de ensino.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O programa terá como objetivos:\nI - proporcionar aos alunos o conhecimento da história, cultura e geografia de Porto Velho;\nII - estimular o sentimento de pertencimento e identidade local;\nIII - fomentar a conscientização ambiental e a sustentabilidade;\nIV - integrar os estudantes aos espaços históricos, culturais e naturais do município; e\nV - Viabilizar visitas educativas a pontos relevantes como a Estrada de Ferro Madeira-Mamoré, o Palácio Presidente Vargas, o Prédio do Relógio, o Casarão de Santo Antônio (Casarão dos Ingleses), as Três Caixas d'Água, entre outros.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O programa será regido pelos seguintes princípios:\nI - promoção da articulação entre as secretarias de Educação, Cultura e Meio Ambiente, respeitadas suas competências administrativas e autonomia;\nII - acessibilidade e inclusão de todos os estudantes;\nIII - metodologia participativa e interativa;\nIV - valoração da identidade amazônica e dos povos tradicionais;\nV - participação comunitária e colaboração com entidades culturais e educacionais.\nEstabelecimento de parcerias interinstitucionais com universidades, ONGs, instituições culturais e outras entidades que possam agregar conhecimento ao programa;\nVII - envolvimento da comunidade local, incluindo moradores, comerciantes e lideranças, para ampliar a vivência educativa dos alunos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, podendo ser suplementadas, se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4844/2025.\nAutoria: Vereador Pastor Bruno Luciano.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 05/11/2025, às 17:43, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.330, de 3 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03329",
+   "short": "Lei 3329/2025",
+   "title": "Lei nº 3.329, de 3 de novembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28509",
+   "first_law": "lei-2025-03329",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-05",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28509/lei_no_3.329_de_03_de_novembro_de_2025.pdf",
+     "sha256": "6081f999785c97eeaa533532db86172385fc36338a6ebadf61f25ab7a0829ce5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.329, DE 03 DE NOVEMBRO DE 2025.\nDispõe sobre a prioridade no atendimento às mulheres vítimas de violência de qualquer natureza no âmbito do Município de Porto Velho e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica assegurada, no âmbito do Município de Porto Velho, prioridade no atendimento às mulheres vítimas de violência de qualquer natureza, nos órgãos públicos, unidades de saúde, serviços de assistência social, atendimento psicossocial, jurídico e demais serviços públicos municipais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os efeitos desta Lei, considera-se violência de qualquer natureza toda ação ou omissão baseada no gênero que cause morte, lesão, sofrimento físico, sexual, psicológico, moral, patrimonial ou qualquer forma de opressão ou constrangimento à mulher, independentemente do local em que ocorra.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A prioridade no atendimento de que trata esta Lei compreende:\nI - Atendimento célere, preferencial e humanizado;\nII - Prioridade no acolhimento nas unidades de Saúde, nos Centros de Referência da Assistência Social (CRAS), Centros de Referência Especializados de Assistência Social (CREAS) e demais equipamentos públicos municipais;\nIII - Prioridade na tramitação de processos administrativos que tenham relação direta com a condição de vítima;\nIV - Encaminhamento facilitado para serviços de apoio psicológico, jurídico, social e de saúde;\nV - Inclusão preferencial em programas de geração de renda, qualificação profissional, moradia e proteção social, quando aplicável.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os órgãos e entidades da Administração Pública Municipal poderão firmar parcerias, convênios e termos de cooperação com órgãos estaduais, federais, entidades privadas e organizações da sociedade civil, com vistas à implementação dos objetivos desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O descumprimento injustificado do disposto nesta Lei por parte dos servidores públicos municipais poderá ensejar apuração de responsabilidade administrativa, nos termos da legislação aplicável.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Poder Executivo regulamentará esta Lei, no que couber, no prazo de 90 (noventa) dias, contados da data de sua publicação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4837/2025.\nAutoria: Vereador Nilton Souza.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 05/11/2025, às 17:43, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.329, de 3 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03328",
+   "short": "Lei 3328/2025",
+   "title": "Lei nº 3.328, de 3 de novembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28508",
+   "first_law": "lei-2025-03328",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-05",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28508/lei_no_3.328_de_03_de_novembro_de_2025..pdf",
+     "sha256": "6c50e38583736f815e1991cc30c91aea8fa2bd1d771939bc8b9de987e2a2f805",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.328, DE 03 DE NOVEMBRO DE 2025.\nEstabelece a obrigatoriedade de reserva de percentual mínimo de 15% (quinze por cento) do quadro de empregados das empresas contratadas pela Administração Pública Municipal de Porto Velho para a contratação de homens e mulheres de meia-idade desempregados, e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam obrigadas as empresas que firmarem contrato de prestação de serviços com a Administração Pública Direta ou Indireta do Município de Porto Velho a destinar, no mínimo, 15% (quinze por cento) de seu quadro de pessoal contratado à inclusão de homens e mulheres de meia-idade que se encontrem em situação de desemprego.\n§ 1º Para os fins desta Lei, considera-se pessoa de meia-idade aquela com idade igual ou superior a 45 (quarenta e cinco) anos.\n§ 2º A comprovação da situação de desemprego deverá ser realizada mediante documentação idônea, conforme regulamento a ser expedido pelo Poder Executivo Municipal.\n§ 3º O percentual estabelecido no caput deverá ser arredondado para o número inteiro mais próximo, considerando a totalidade de funcionários vinculados à execução do contrato.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O não cumprimento do disposto nesta Lei poderá acarretar, conforme a gravidade da infração e mediante processo administrativo, penalidades previstas na legislação vigente, inclusive a rescisão contratual.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica autorizado o Poder Executivo a regulamentar a presente Lei, no que for necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Revogam-se as disposições em contrário.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4792/2025.\nAutoria: Vereador Dr. Santana.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 05/11/2025, às 17:42, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.328, de 3 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03326",
+   "short": "Lei 3326/2025",
+   "title": "Lei nº 3.326, de 3 de novembro de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28498",
+   "first_law": "lei-2025-03326",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-05",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28498/lei_no_3.326_de_03_de_novembro_de_2025..pdf",
+     "sha256": "44b1b6269bd24eaf55ed47eea2e4f9351483972209c3846adcec2a1a6a6dbe75",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.326, DE 03 DE NOVEMBRO DE 2025.\nInstitui a Semana Municipal da Leitura no âmbito do Município de Porto Velho e dá outras providências.\nO PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da atribuição que lhe é conferida no inciso IV, do artigo 87, da Lei Orgânica do Município de Porto Velho.\nFaço saber que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou e eu sanciono a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituída, no calendário oficial de eventos do Município de Porto Velho, a Semana Municipal da Leitura, a ser realizada anualmente na terceira semana do mês de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Municipal da Leitura tem como objetivos:\nI - incentivar a prática da leitura entre crianças, adolescentes, jovens, adultos e idosos;\nII - valorizar e divulgar a produção literária local e regional;\nIII - contribuir para a formação de leitores críticos, conscientes e participativos;\nIV - fomentar ações culturais e educacionais relacionadas à leitura, tais como rodas de leitura, contação de histórias, oficinas literárias, saraus e palestras com escritores e especialistas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As atividades alusivas à Semana Municipal da Leitura poderão ser realizadas em escolas, bibliotecas, centros culturais, unidades básicas de saúde, praças públicas e demais equipamentos do Município, com a participação de escritores, educadores, artistas, servidores públicos e representantes da sociedade civil.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A coordenação das ações será de responsabilidade da Secretaria Municipal de Educação (SEMED), podendo contar com o apoio de outras secretarias, entidades da sociedade civil organizada, instituições de ensino, coletivos culturais e demais interessados.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nLEONARDO BARRETO DE MORAES Prefeito Projeto de Lei nº 4812/2025 Autoria: Vereador Dr. Breno Mendes.\nDocumento assinado eletronicamente por Leonardo Barreto de Moraes, Prefeito(a), em 05/11/2025, às 17:26, conforme art. 17, § 1º, do Decreto nº 21.393, de 07 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.326, de 3 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03295",
+   "short": "Lei 3295/2025",
+   "title": "Lei nº 3.295, de 28 de agosto de 2025",
+   "url": "https://sapl.portovelho.ro.leg.br/norma/28314",
+   "first_law": "lei-2025-03295",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-24",
+     "source_url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2025/28314/leinaa3.295de28deagostode2025ver.pedrogeovar.pdf",
+     "sha256": "8e1945085785f2d98d324f59b8f3b0691bb43dfd2616de47534114495721fd7f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.295 DE 28 DE AGOSTO DE 2025 \"Dispõe sobre a criação do Programa Acolhimento Escolar, voltado à capacitação específica em Análise do Comportamento Aplicada (ABA) para professores, cuidadores, acompanhantes e motoristas que atendem alunos com Transtorno do Espectro Autista (TEA) no Município de Porto Velho.\"\nFAÇO SABER que a CÂMARA MUNICIPAL DE PORTO VELHO aprovou, e eu, Vereador FRANCISCO GEDEÃO BESSA HOLANDA DE NEGREIROS, Presidente da Câmara Municipal, promulgo, nos termos do § 6º, do art. 72 da Lei Orgânica do Município, a seguinte:\nL E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I - DISPOSIÇÕES GERAIS\nArt. 1º Fica instituído, no âmbito do Município de Porto Velho, o Programa Acolhimento Escolar, destinado à capacitação contínua de profissionais da educação e transporte escolar para o atendimento especializado a alunos diagnosticados com Transtorno do Espectro Autista (TEA), com base na metodologia da Análise do Comportamento Aplicada (ABA).\n§ 1º O programa abrangerá a capacitação obrigatória e contínua dos seguintes profissionais:\nI - professores e pedagogos da rede pública municipal de ensino;\nII - cuidadores e acompanhantes escolares;\nIII - motoristas do transporte escolar municipal.\n§ 2º A capacitação será promovida pela Secretaria Municipal de Educação em parceria com instituições especializadas na metodologia ABA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São objetivos do Programa Acolhimento Escolar:\nI - promover a inclusão efetiva dos alunos com TEA no ambiente escolar;\nII - capacitar os profissionais diretamente envolvidos no atendimento desses alunos;\nIII - sensibilizar a comunidade escolar sobre as necessidades específicas dos alunos com TEA;\nIV - implementar metodologias baseadas em evidências científicas para o desenvolvimento educacional e comportamental dos estudantes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO II - DA ESTRUTURA DA CAPACITAÇÃO\nArt. 3º A capacitação oferecida pelo programa será obrigatória para todos os profissionais que atuam diretamente no atendimento dos alunos com TEA e terá módulos específicos conforme a categoria profissional.\n§ 1º A capacitação dos professores e pedagogos:\nI - fundamentos teóricos da Análise do Comportamento Aplicada (ABA);\nII - técnicas de ensino por Tentativas Discretas (DTT) e ensino naturalístico;\nIII - estratégias de reforçamento positivo e manejo comportamental;\nIV - desenvolvimento e aplicação do Plano de Ensino Individualizado (PEI);\nV - aplicação do modelo de Avaliação Funcional do Comportamento (AFC).\n§ 2º A capacitação dos cuidadores e acompanhantes escolares:\nI - fundamentos da ABA aplicados à rotina escolar;\nII - apoio no desenvolvimento da autonomia do aluno com TEA;\nIII - técnicas para identificar e intervir em comportamentos-problema;\nIV - comunicação alternativa e estratégias para generalização de habilidades;\nV - reforçamento diferencial para incentivar comportamentos adequados.\n§ 3º A capacitação dos motoristas do transporte escolar:\nI - noções básicas sobre TEA e suas características comportamentais;\nII - protocolos de segurança e procedimentos emergenciais adaptados;\nIII - estratégias de comunicação e interação com os alunos com TEA;\nIV - técnicas para lidar com comportamentos inesperados durante o transporte.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPÍTULO III - DA IMPLEMENTAÇÃO E AVALIAÇÃO\nArt. 4º O Programa Acolhimento Escolar será implementado por meio de parcerias com instituições de ensino superior, organizações da sociedade civil e profissionais especializados em Análise do Comportamento Aplicada (ABA).\n§ 1º A Secretaria Municipal de Educação será responsável por:\nI - organizar os cursos de capacitação e definir sua periodicidade;\nII - garantir que os profissionais envolvidos realizem a capacitação obrigatória;\nIII - disponibilizar material didático e suporte técnico aos participantes;\nIV - monitorar e avaliar a eficácia da capacitação por meio de relatórios anuais.\n§ 2º A avaliação da eficácia do programa será realizada anualmente, considerando os seguintes indicadores:\nI - desempenho dos alunos com TEA na rede municipal de ensino;\nII - nível de adaptação dos profissionais às diretrizes da metodologia ABA;\nIII - relatos de professores, cuidadores, motoristas e familiares sobre a aplicação prática do aprendizado.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os recursos necessários para a execução do programa serão oriundos do orçamento municipal destinado à educação especial, podendo ser complementados por:\nI - parcerias público-privadas;\nII - convênios estaduais e federais;\nIII - outras fontes de financiamento compatíveis com a finalidade do programa.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV - DISPOSIÇÕES FINAIS\nArt. 6º A certificação da capacitação será fornecida pela Secretaria Municipal de Educação, sendo condição obrigatória para o exercício das funções mencionadas nesta Lei no âmbito da rede municipal de ensino.\n§ 1º O profissional que não participar da capacitação estará impedido de exercer suas funções junto aos alunos com TEA até a regularização da formação exigida.\n§ 2º A carga horária dos cursos será renovada periodicamente, de acordo com a evolução das pesquisas na área da Análise do Comportamento Aplicada.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O descumprimento das disposições desta Lei por parte dos gestores escolares e demais responsáveis poderá implicar sanções administrativas, nos termos da legislação vigente.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCâmara Municipal de Porto Velho, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.295, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
