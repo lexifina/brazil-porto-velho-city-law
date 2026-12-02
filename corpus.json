@@ -1,0 +1,21 @@
+{
+ "corpus": "br/rondonia/porto-velho/acts",
+ "path": "brazil/rondonia/porto-velho/acts",
+ "acts": 313,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Porto Velho (SAPL)",
+ "name": "Porto Velho",
+ "code": "BR-RO-PORTO-VELHO",
+ "language": "pt",
+ "coverage": "313 acts, 388 dated versions from 1990-03-27 to 2026-10-26",
+ "history": "in-force",
+ "history_from": "1990-03-27",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmara Municipal de Porto Velho (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
